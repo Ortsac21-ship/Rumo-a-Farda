@@ -38,14 +38,14 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
 <section id="inicio" class="tab">
  <div class="panel">
   <div class="section-head"><h3>Missão de hoje</h3><span class="pill">15–20 min</span></div>
-  <div id="todayTask"></div><button onclick="go('estudar')">Começar estudo</button>
+  <div id="todayTask"></div><button onclick="startToday()">Começar estudo</button>
  </div>
  <div class="panel"><h3>Primeira semana</h3><div id="weekList"></div><div class="progress"><i id="weekBar"></i></div><small class="muted" id="weekText">0 de 7 dias concluídos</small></div>
  <div class="panel"><h3>Uma regra para sua jornada</h3><p class="muted">Você está começando do zero e também tem a faculdade de Enfermagem. Faça o possível hoje, sem transformar o estudo em peso. Se perder um dia, retome no seguinte.</p></div>
 </section>
 <section id="estudar" class="tab hidden">
  <div class="panel"><h3>Biblioteca de estudos</h3><p class="muted">Selecione uma matéria para abrir a primeira aula. O conteúdo será ampliado gradualmente.</p><div class="subjects" id="subjectGrid"></div></div>
- <div class="panel hidden" id="lessonPanel"><div class="section-head"><h3 id="lessonTitle"></h3><span class="pill">Aula inicial</span></div><div id="lessonBody"></div><button onclick="go('registro')">Registrar esta sessão</button></div>
+ <div class="panel hidden" id="lessonPanel"><div class="section-head"><h3 id="lessonTitle"></h3><span class="pill">Aula inicial</span></div><div id="lessonBody"></div><p class="muted" id="lessonChannel"></p><a id="youtubeLesson" class="btn" href="#" target="_blank" rel="noopener">▶ Assistir aula gratuita no YouTube</a> <button class="secondary" onclick="go('registro')">Registrar esta sessão</button></div>
 </section>
 <section id="questoes" class="tab hidden">
  <div class="panel"><h3>Treino rápido</h3><p class="muted">Responda sem consultar o material. Ao finalizar, veja a correção.</p><div id="quiz"></div><button onclick="gradeQuiz()">Corrigir respostas</button><div id="quizResult"></div></div>
@@ -69,7 +69,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
  <div class="panel"><h3>As oito áreas do planejamento</h3><div id="allSubjects"></div></div>
  <div class="panel"><h3>Backup dos seus dados</h3><p class="muted">Exporte seu progresso para guardar uma cópia ou transferir para outro aparelho.</p><button class="secondary" onclick="exportData()">Exportar meus dados</button><label>Importar backup JSON</label><input type="file" id="importFile" accept="application/json"><button class="secondary" onclick="importData()">Importar backup</button><div id="backupMsg"></div></div>
 </section>
-<footer>Rumo à Farda • Projeto de estudos independente • Seus registros ficam no dispositivo.</footer>
+<footer>Rumo à Farda • Versão 1.1 • Projeto independente • Seus registros ficam neste navegador.</footer>
 </main>
 <script>
 const subjects=[
@@ -82,6 +82,17 @@ const subjects=[
 {name:"Geografia",icon:"🌎",lesson:"Noções de cartografia",body:"<p>Cartografia é a área que representa a superfície terrestre por mapas, cartas e plantas.</p><ul><li><b>Escala:</b> relação entre a distância no mapa e a distância real.</li><li><b>Legenda:</b> explica símbolos e cores.</li><li><b>Orientação:</b> indica direções, geralmente com referência ao norte.</li></ul><p>Escala 1:100.000 significa que 1 cm no mapa representa 100.000 cm na realidade (1 km).</p>"},
 {name:"Inglês / Espanhol",icon:"🌐",lesson:"Estratégias de leitura",body:"<p>Em língua estrangeira, comece pelo contexto. Observe título, imagens, palavras semelhantes ao português e conectivos.</p><p>Não é necessário traduzir cada palavra. Identifique o assunto geral, procure palavras-chave e use o restante da frase para inferir o sentido.</p>"}
 ];
+const channels=[
+{channel:"Professor Noslen",query:"interpretação de texto"},
+{channel:"Professor Ferretto",query:"quatro operações matemática básica"},
+{channel:"Professor Paulo Jubilut",query:"célula biologia"},
+{channel:"Professor Boaro",query:"grandezas físicas unidades"},
+{channel:"Marcelão da Química",query:"matéria e átomo"},
+{channel:"Débora Aladim",query:"introdução ao estudo da História"},
+{channel:"YouTube Edu",query:"cartografia escala legenda orientação geografia"},
+{channel:"English in Brazil",query:"estratégias de leitura inglês"}
+];
+function localDate(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 const week=[["SEG","Português","Interpretação de texto"],["TER","Matemática","Quatro operações"],["QUA","Biologia","A célula"],["QUI","Física","Grandezas e unidades"],["SEX","Química","Matéria e átomo"],["SÁB","Geografia","Cartografia"],["DOM","Revisão","5 questões da semana"]];
 const questions=[
 {q:"Em uma interpretação de texto, a ideia central é:",a:["Um detalhe isolado","A mensagem principal do texto","A opinião do leitor"],c:1,e:"A ideia central resume o que o autor comunica sobre o tema."},
@@ -99,14 +110,15 @@ function renderWeek(){document.getElementById("weekList").innerHTML=week.map((w,
 function todayIndex(){let d=new Date().getDay();return d===0?6:d-1}
 function renderToday(){let i=todayIndex(),w=week[i];document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b></p><small>${w[2]}</small></div></div>`}
 function renderSubjects(){document.getElementById("subjectGrid").innerHTML=subjects.map((s,i)=>`<button class="tile" onclick="openLesson(${i})"><b>${s.icon} ${s.name}</b><small>${s.lesson}</small></button>`).join("");document.getElementById("allSubjects").innerHTML=subjects.map(s=>`<div class="task"><div>${s.icon}</div><div><b>${s.name}</b><br><small class="muted">${s.lesson}</small></div></div>`).join("");document.getElementById("studySubject").innerHTML=subjects.map(s=>`<option>${s.name}</option>`).join("")}
-function openLesson(i){let s=subjects[i];document.getElementById("lessonPanel").classList.remove("hidden");document.getElementById("lessonTitle").textContent=s.icon+" "+s.lesson;document.getElementById("lessonBody").innerHTML=s.body;document.getElementById("lessonPanel").scrollIntoView({behavior:"smooth"})}
+function openLesson(i){let s=subjects[i],c=channels[i];document.getElementById("lessonPanel").classList.remove("hidden");document.getElementById("lessonTitle").textContent=s.icon+" "+s.lesson;document.getElementById("lessonBody").innerHTML=s.body;document.getElementById("lessonChannel").textContent="Canal recomendado: "+c.channel+". O link abre resultados de aulas desse canal para o assunto; escolha o vídeo que melhor acompanha a explicação.";document.getElementById("youtubeLesson").href="https://www.youtube.com/results?search_query="+encodeURIComponent(c.query+" "+c.channel);document.getElementById("lessonPanel").scrollIntoView({behavior:"smooth"})}
+function startToday(){const i=todayIndex();if(i===6){go("questoes");return}const subjectIndex=[0,1,2,3,4,6][i];go("estudar");openLesson(subjectIndex)}
 function renderQuiz(){document.getElementById("quiz").innerHTML=questions.map((q,i)=>`<div class="question"><b>${i+1}. ${q.q}</b>${q.a.map((a,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}">${a}</label>`).join("")}<div id="fb${i}"></div></div>`).join("");document.getElementById("quizResult").innerHTML=""}
-function gradeQuiz(){let correct=0;questions.forEach((q,i)=>{let v=document.querySelector(`input[name=q${i}]:checked`),ok=v&&+v.value===q.c;if(ok)correct++;document.getElementById("fb"+i).innerHTML=`<div class="feedback">${ok?"<b>Correto!</b>":"<b>Vamos revisar.</b>"} ${q.e}</div>`});state.scores.push({date:new Date().toISOString().slice(0,10),correct,total:questions.length});persist();document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Resultado: ${correct} de ${questions.length}.</b> ${correct===5?"Excelente!": "Revise as explicações e tente novamente."}</div>`}
+function gradeQuiz(){let correct=0;questions.forEach((q,i)=>{let v=document.querySelector(`input[name=q${i}]:checked`),ok=v&&+v.value===q.c;if(ok)correct++;document.getElementById("fb"+i).innerHTML=`<div class="feedback">${ok?"<b>Correto!</b>":"<b>Vamos revisar.</b>"} ${q.e}</div>`});state.scores.push({date:localDate(),correct,total:questions.length});persist();document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Resultado: ${correct} de ${questions.length}.</b> ${correct===5?"Excelente!": "Revise as explicações e tente novamente."}</div>`}
 function saveLog(){let date=document.getElementById("studyDate").value;if(!date){alert("Informe a data.");return}let mins=+document.getElementById("studyMinutes").value;if(mins<1){alert("Informe ao menos 1 minuto.");return}let d=new Date(date+"T12:00:00").getDay(),weekday=d===0?6:d-1;state.logs.push({date,subject:document.getElementById("studySubject").value,learned:document.getElementById("learned").value,doubt:document.getElementById("doubt").value,minutes:mins,correct:+document.getElementById("correct").value||0,weekday});persist();renderWeek();renderHistory();let m=document.getElementById("saveMsg");m.textContent="Progresso salvo neste dispositivo. Continue assim!";m.classList.remove("hidden")}
 function renderHistory(){let el=document.getElementById("history");el.innerHTML=state.logs.length?state.logs.slice().reverse().map(l=>`<div class="task"><div class="day">${l.date.slice(5).replace("-","/")}</div><div><b>${l.subject}</b><br><small>${l.minutes} min • ${l.learned||"Sem anotações"} ${l.doubt?"<br>Dúvida: "+l.doubt:""}</small></div></div>`).join(""):'<p class="muted">Seu primeiro registro aparecerá aqui.</p>'}
 function exportData(){let blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="meu-progresso-rumo-a-farda.json";a.click();URL.revokeObjectURL(a.href)}
 function importData(){let f=document.getElementById("importFile").files[0];if(!f){alert("Escolha um arquivo de backup.");return}let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.logs)||!Array.isArray(x.scores))throw 0;state=x;persist();renderWeek();renderHistory();document.getElementById("backupMsg").textContent="Backup importado com sucesso."}catch(e){alert("Arquivo de backup inválido.")}};r.readAsText(f)}
-document.getElementById("studyDate").value=new Date().toISOString().slice(0,10);
+document.getElementById("studyDate").value=localDate();
 document.getElementById("hello").textContent=(new Date().getHours()<12?"Bom dia!":new Date().getHours()<18?"Boa tarde!":"Boa noite!")+" Vamos avançar rumo à farda.";
 renderSubjects();renderWeek();renderToday();renderQuiz();renderStats();renderHistory();
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});

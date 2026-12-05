@@ -1,20 +1,24 @@
-RUMO À FARDA — MVP GRATUIT
+RUMO À FARDA — VERSÃO 1.1
 
-Conteúdo:
+Arquivos:
 - index.html: aplicativo
-- manifest.json e sw.js: suporte PWA/offline quando hospedado em HTTPS
+- manifest.json e sw.js: suporte PWA/offline em hospedagem HTTPS
 
-Como testar:
-1. Extraia o ZIP.
-2. Abra index.html em um navegador moderno.
-3. Os registros ficam salvos no armazenamento local desse navegador.
+Novidades desta versão:
+- O botão "Começar estudo" abre a aula prevista para o dia.
+- Cada matéria tem um botão para buscar uma aula gratuita no YouTube, com indicação de canal recomendado.
+- No domingo, "Começar estudo" abre o treino de questões.
+- Ajuste da data local para evitar diferenças de dia causadas pelo fuso horário.
 
-Para instalar como aplicativo na tela inicial e habilitar cache offline:
-- Publique estes arquivos em um host HTTPS gratuito (por exemplo, GitHub Pages).
-- Abra o endereço HTTPS no Chrome Android.
-- Menu ⋮ > Adicionar à tela inicial / Instalar app.
+Como atualizar no GitHub:
+1. Extraia este ZIP.
+2. No repositório GitHub, abra "Add file" > "Upload files".
+3. Envie os arquivos de dentro da pasta rumo_a_farda para a raiz do repositório, substituindo os arquivos existentes.
+4. Confirme em "Commit changes".
+5. Aguarde o GitHub Pages atualizar. Se o celular mostrar a versão antiga, feche e abra o site novamente ou limpe os dados/cache do site.
 
 Importante:
-- O progresso fica neste aparelho/neste navegador. Use "Exportar meus dados" para backup.
-- Para sincronização entre aparelhos será necessário configurar uma base de dados online.
-- O conteúdo é uma base inicial de estudos, não substitui o edital oficial vigente.
+- Os links do YouTube abrem resultados de busca direcionados ao assunto e ao canal sugerido; não são vídeos individuais previamente verificados.
+- Os registros continuam salvos localmente no navegador/dispositivo.
+- Não há ainda login, sincronização em nuvem ou perfis separados.
+- O conteúdo inicial é uma base de estudos e deve ser ajustado ao edital oficial vigente.

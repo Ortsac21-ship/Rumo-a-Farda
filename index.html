@@ -2,9 +2,9 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080a0d"><meta name="description" content="Preparação personalizada para carreiras militares e policiais brasileiras.">
+<meta name="theme-color" content="#080e13"><meta name="description" content="Preparação personalizada para carreiras militares e policiais brasileiras.">
 <link rel="manifest" href="manifest.json">
-<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Rumo à Farda | Preparação por carreira</title>
 <style>
 :root{--bg:#f3f5f2;--card:#fff;--ink:#18231e;--muted:#69766f;--green:#153d2e;--gold:#c69b43;--line:#e2e8e3;--soft:#eaf1ec}
@@ -254,6 +254,63 @@ footer{margin-top:26px;border-top:1px solid #293741;padding-top:18px!important;l
 @media(max-width:720px){.rf-top{align-items:flex-start;flex-direction:column}.rf-header-meta{font-size:8px}.rf-command{padding:24px 20px;min-height:190px}.rf-command-emblem{width:125px;height:125px;flex-basis:125px}.rf-command-emblem img{width:104px;height:104px}.rf-dashboard-grid{grid-template-columns:1fr}.rf-stat{min-height:104px}}
 @media(max-width:480px){.rf-header{padding:17px 15px 0!important}.rf-brand-lockup{gap:10px}.rf-brand-lockup .brand-mark{width:50px;height:50px;flex-basis:50px}.rf-brand-lockup .brand{font-size:23px!important}.rf-brand-lockup .eyebrow{font-size:7px;letter-spacing:1.5px}.rf-brand-lockup .sub{font-size:7px}.rf-header-meta{font-size:7px;letter-spacing:1px}.rf-header-rule{margin-top:15px}main{padding:0 12px 38px!important;margin-top:17px!important}.rf-command{min-height:190px;padding:21px 17px}.rf-command h1{font-size:27px;max-width:260px}.rf-command-copy p{font-size:12px;max-width:245px}.rf-command-tags{gap:5px;margin-top:15px}.rf-command-tags span{font-size:7px;padding:5px 6px}.rf-command-emblem{position:absolute;right:-22px;top:26px;width:115px;height:115px;opacity:.55}.rf-command-emblem img{width:95px;height:95px}.rf-command-index{right:12px;bottom:9px}.rf-stat{padding:12px!important}.rf-stat strong{font-size:26px!important}.rf-principle{gap:10px;padding:16px!important}.rf-principle-mark{font-size:48px}.rf-principle-seal{flex-basis:58px;font-size:6px}.rf-principle p{font-size:11px}}
 
+
+/* RUMO À FARDA 4.3 — SISTEMA VISUAL INTEGRADO */
+:root{--rf-bg:#080e13;--rf-surface:#111b23;--rf-surface2:#17232c;--rf-stroke:#344550;--rf-gold:#d7b765;--rf-gold2:#f0d991;--rf-white:#eef2f4;--rf-muted:#a5b0b8}
+body{color:var(--rf-white)!important}
+main{width:min(100% - 28px,1120px)!important}
+.nav{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,#0b1218f5,#0b1218e8)!important;backdrop-filter:blur(14px);padding:10px 2px!important;margin:20px 0 16px!important;border-bottom:1px solid #52616b!important}
+.nav button{flex:0 0 auto;min-height:36px;text-transform:uppercase;font-weight:850!important}
+.nav button:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--rf-gold2)!important;outline-offset:3px}
+.tab{animation:rf-enter .22s ease both}
+@keyframes rf-enter{from{opacity:.45;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.tab>.panel:first-child{margin-top:4px!important}
+.tab>.panel:first-child>h2,.tab>.panel:first-child>h3{font-size:clamp(20px,3vw,25px)!important;letter-spacing:-.02em!important;margin:0 0 8px!important}
+.tab>.panel:first-child>h2:after,.tab>.panel:first-child>h3:after{content:"";display:block;width:46px;height:2px;margin-top:10px;background:linear-gradient(90deg,#e5c776,transparent)}
+.panel{position:relative;overflow:hidden}
+.panel h2,.panel h3{font-weight:850!important}
+.panel p{line-height:1.65}
+.panel ol,.panel ul{padding-left:22px}
+.panel li{padding:4px 0;color:#d6dfe4}
+.panel a{font-weight:800;text-decoration:none}
+.panel a:hover{text-decoration:underline}
+.tab .panel+.panel{margin-top:13px!important}
+.section-head{display:flex;flex-wrap:wrap}
+.pill{display:inline-flex;align-items:center;gap:5px;text-transform:uppercase;letter-spacing:.7px;font-weight:900!important}
+.task{border-bottom:1px solid #34434d!important}
+.task p{color:#e8edf0}
+.task small{color:#a5b0b8!important;line-height:1.55}
+.subjects{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))!important}
+.tile{min-height:104px!important;padding:15px!important;border-radius:9px!important;display:flex;flex-direction:column;justify-content:center;gap:5px}
+.tile b{font-size:14px;letter-spacing:.01em}
+.tile small{font-size:11px;line-height:1.4}
+button,.btn{cursor:pointer;min-height:40px;text-transform:uppercase;font-size:10px!important;letter-spacing:1px!important}
+button.secondary,.btn.secondary{border:1px solid #52616b!important}
+button:disabled{opacity:.5;cursor:not-allowed;transform:none!important}
+label{font-size:11px!important;letter-spacing:.25px;font-weight:800!important}
+input,textarea,select{min-height:43px;padding:11px 12px!important}
+textarea{min-height:100px}
+input[type=checkbox],input[type=radio]{accent-color:#d7b765}
+.option{padding:12px!important;line-height:1.45}
+.question{padding:15px 0!important}
+.question b{display:block;line-height:1.55;color:#f1f3f4}
+.feedback{border-radius:7px!important;line-height:1.6}
+#daysPicker{gap:7px!important}
+#daysPicker label{display:flex;align-items:center;gap:7px;border-radius:6px!important;padding:10px!important;font-size:10px!important}
+#daysPicker input{min-height:0}
+.stat{border-radius:9px!important}
+.stat strong{font-variant-numeric:tabular-nums}
+#history>*,#tafHistory>*,#communityFeed>*{margin:9px 0}
+#communityFeed .feedback{padding:14px!important}
+#lessonBody{color:#d8e0e5;line-height:1.75}
+#lessonBody h4{color:#f0d78d}
+#cfoQuiz .question{margin:0}
+#noticeBoard a{overflow-wrap:anywhere}
+footer{font-size:9px!important;letter-spacing:1px!important;text-transform:uppercase}
+@media(min-width:900px){.tab .panel{padding:22px!important}.tab .grid{gap:13px}}
+@media(max-width:600px){main{width:calc(100% - 22px)!important;padding-left:0!important;padding-right:0!important}.nav{top:0;margin-left:-1px!important;margin-right:-1px!important}.nav button{font-size:8px!important;padding:9px 10px!important}.subjects{grid-template-columns:repeat(2,minmax(0,1fr))!important}.tab .panel{padding:15px!important}.tab>.panel:first-child>h2,.tab>.panel:first-child>h3{font-size:20px!important}.question{padding:12px 0!important}}
+@media(prefers-reduced-motion:reduce){.tab{animation:none!important}}
+
 </style>
 </head>
 <body>
@@ -331,7 +388,7 @@ footer{margin-top:26px;border-top:1px solid #293741;padding-top:18px!important;l
   <div class="panel"><h3>Preparação física — em desenvolvimento</h3><p class="muted">Futuramente: planos de TAF por carreira, estado, cargo e edital, com metas de corrida, força, resistência e acompanhamento. Os índices serão configurados conforme o edital oficial de cada seleção.</p><span class="pill">Próxima expansão</span></div>
  <div class="panel"><h3>Perfil de concurso</h3><label>Minha carreira</label><select id="career"><option>CFO CBMERJ — Oficial Combatente</option><option>Polícia Federal — trilha geral</option><option>Polícia Civil — trilha geral</option><option>Outro concurso policial</option></select><p class="muted">A seleção de carreira será usada para personalizar matérias e metas nas próximas atualizações.</p><button class="secondary" onclick="saveCareer()">Salvar carreira</button></div>
 </section>
-<footer>Rumo à Farda • Versão 4.2 • Projeto independente • Seus registros ficam neste navegador.</footer>
+<footer>Rumo à Farda • Versão 4.3 • Preparação gratuita • Projeto independente • Seus registros ficam neste navegador.</footer>
 </main>
 
 <section id="carreira" class="tab hidden">

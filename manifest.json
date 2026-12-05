@@ -3,8 +3,8 @@
   "short_name": "Rumo à Farda",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#050608",
-  "theme_color": "#090b0e",
+  "background_color": "#080a0d",
+  "theme_color": "#080a0d",
   "description": "Preparação personalizada para carreiras militares e policiais brasileiras.",
   "icons": [
     {

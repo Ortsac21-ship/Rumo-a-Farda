@@ -2,9 +2,9 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10251e"><meta name="description" content="Sua preparação diária para o CFO do CBMERJ.">
+<meta name="theme-color" content="#10251e"><meta name="description" content="Preparação personalizada para carreiras militares e policiais brasileiras.">
 <link rel="manifest" href="manifest.json">
-<title>Rumo à Farda | CFO CBMERJ</title>
+<title>Rumo à Farda | Preparação por carreira</title>
 <style>
 :root{--bg:#f3f5f2;--card:#fff;--ink:#18231e;--muted:#69766f;--green:#153d2e;--gold:#c69b43;--line:#e2e8e3;--soft:#eaf1ec}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
@@ -24,7 +24,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
 </style>
 </head>
 <body>
-<header><div class="top"><div class="eyebrow">PREPARAÇÃO • OFICIAL COMBATENTE</div><div class="brand">RUMO À FARDA</div><div class="sub">Sua jornada começa com um passo por dia. CFO • CBMERJ</div></div></header>
+<header><div class="top"><div class="eyebrow">PREPARAÇÃO BRASILEIRA • PRIVACIDADE INSPIRADA EM BOAS PRÁTICAS AMERICANAS</div><div class="brand">RUMO À FARDA</div><div class="sub">Sua carreira. Seu edital. Sua missão. Do Recruta ao General.</div></div></header>
 <main>
 <section class="welcome"><h2 id="hello">Vamos começar?</h2><div class="muted">Constância vale mais que estudar muitas horas de uma vez.</div></section>
 <div class="grid">
@@ -34,7 +34,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
  <div class="stat"><strong id="accuracy">—</strong><span>aproveitamento nos quizzes</span></div>
 </div>
 <div class="nav">
- <button class="active" data-tab="inicio">Início</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="plano">Plano</button><button data-tab="jornada">Minha jornada</button>
+ <button class="active" data-tab="inicio">Início</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="plano">Plano</button><button data-tab="jornada">Minha jornada</button><button data-tab="carreira">Minha carreira</button><button data-tab="guerreiro">Passo a passo</button><button data-tab="cfo">Trilha CFO CBMERJ</button><button data-tab="taf">Personal TAF</button><button data-tab="editais">Inteligência de Editais</button><button data-tab="confraria">Confraria</button>
 </div>
 <section id="inicio" class="tab">
  <div class="panel">
@@ -86,8 +86,86 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
   <div class="panel"><h3>Preparação física — em desenvolvimento</h3><p class="muted">Futuramente: planos de TAF por carreira, estado, cargo e edital, com metas de corrida, força, resistência e acompanhamento. Os índices serão configurados conforme o edital oficial de cada seleção.</p><span class="pill">Próxima expansão</span></div>
  <div class="panel"><h3>Perfil de concurso</h3><label>Minha carreira</label><select id="career"><option>CFO CBMERJ — Oficial Combatente</option><option>Polícia Federal — trilha geral</option><option>Polícia Civil — trilha geral</option><option>Outro concurso policial</option></select><p class="muted">A seleção de carreira será usada para personalizar matérias e metas nas próximas atualizações.</p><button class="secondary" onclick="saveCareer()">Salvar carreira</button></div>
 </section>
-<footer>Rumo à Farda • Versão 2.1 • Projeto independente • Seus registros ficam neste navegador.</footer>
+<footer>Rumo à Farda • Versão 3.4 • Projeto independente • Seus registros ficam neste navegador.</footer>
 </main>
+
+<section id="carreira" class="tab hidden">
+ <div class="panel">
+  <h2>Inteligência de Editais</h2>
+  <p class="muted">Escolha sua carreira e região. O plano deve seguir o edital oficial da seleção, não um conteúdo genérico.</p>
+  <label>Área</label><select id="careerArea"><option>Militar estadual</option><option>Forças Armadas</option><option>Polícia Civil</option><option>Polícia Federal</option><option>Polícia Rodoviária Federal</option><option>Guardas Municipais</option><option>Corpos de Bombeiros</option></select>
+  <label>Estado ou abrangência</label><select id="careerState"><option value="Nacional">Nacional</option><option>DF</option><option>MG</option><option>RJ</option><option>SP</option></select>
+  <label>Instituição / concurso específico</label><input id="careerName" placeholder="Ex.: Polícia Militar do Piauí, Escola Naval, CBMERJ">
+  <label>Cargo ou quadro desejado</label><input id="careerRole" placeholder="Ex.: Oficial, Soldado, Fuzileiro Naval">
+  <button onclick="saveCareerV3()">Salvar minha missão</button>
+  <div id="careerSaved" class="feedback">A seleção ainda não foi configurada.</div>
+ </div>
+ <div class="panel"><h3>Central de editais</h3><p>O aplicativo deve apresentar edital vigente, provas anteriores, gabaritos, disciplinas, requisitos e etapas físicas/médicas apenas quando houver fonte oficial identificada.</p><p class="pill">Status inicial: aguardando curadoria de fontes oficiais</p><p class="muted">Não há previsão automática de próximo edital. Uma previsão só será exibida com fonte, data de consulta e indicação clara de que não é confirmação oficial.</p></div>
+</section>
+<section id="editais" class="tab hidden">
+ <div class="panel"><h2>Inteligência de Editais</h2><p class="muted">Central regional de concursos de segurança pública. Curadoria inicial: RJ, SP, MG e DF, além das carreiras federais.</p>
+ <div class="feedback"><b>Como ler os status:</b> “Edital publicado” significa que existe documento oficial; “em andamento” indica fases do certame, não necessariamente inscrições abertas; “anunciado/planejamento” não substitui edital. Sempre confira a publicação mais recente na fonte oficial.</div>
+ <label>Estado ou abrangência</label><select id="noticeState" onchange="renderNoticeBoard()"><option value="Todos">Todos os estados incluídos</option><option value="RJ">Rio de Janeiro</option><option value="SP">São Paulo</option><option value="MG">Minas Gerais</option><option value="DF">Distrito Federal</option><option value="Nacional">Federal / Nacional</option></select>
+ <label>Área</label><select id="noticeArea" onchange="renderNoticeBoard()"><option value="Todas">Todas as áreas</option><option value="PM">Polícia Militar</option><option value="Bombeiros">Corpo de Bombeiros</option><option value="Civil">Polícia Civil</option><option value="Penal">Polícia Penal</option><option value="Federal">Polícia Federal / PRF</option><option value="ForçasArmadas">Forças Armadas</option><option value="ForçaNacional">Força Nacional</option><option value="Portal">Portal geral de concursos</option></select>
+ <p class="muted" id="noticeCount">Carregando fontes oficiais…</p></div><div id="noticeBoard"></div>
+ <div class="panel"><h3>O que esta versão oferece</h3><ul><li>Organiza links oficiais por estado, instituição e carreira.</li><li>Diferencia edital publicado de anúncio ou planejamento.</li><li>Abre os portais oficiais para consultar edital, retificações, cronograma, provas e resultados.</li><li>Prepara a estrutura para extrair disciplinas, requisitos, etapas e conteúdo programático dos PDFs.</li></ul><p class="muted"><b>Limite:</b> esta central não monitora sites automaticamente em segundo plano. A página oficial da instituição sempre prevalece. Não exibimos previsões como se fossem editais publicados.</p><p class="muted">Última curadoria inicial: 05/12/2026.</p></div>
+</section>
+
+<section id="cfo" class="tab hidden">
+ <div class="panel">
+  <div class="section-head"><h2>Trilha CFO CBMERJ</h2><span class="pill">Edital de referência 2026</span></div>
+  <p class="muted">Trilha construída a partir do Edital CFO/2026 da ABMDP II/CBMERJ e do Anexo II. O concurso de 2026 já passou pela fase de resultados; este material é uma base de preparação e não significa que exista inscrição aberta ou novo edital publicado.</p>
+  <p><b>Como era a prova acadêmica:</b> 80 questões objetivas, 10 por disciplina, mais redação de 20 a 30 linhas. A objetiva valia 80 pontos e a redação até 20 pontos.</p>
+  <p><b>Disciplinas:</b> Biologia, Física, Geografia, História, Inglês ou Espanhol, Língua Portuguesa/Literatura, Matemática e Química.</p>
+  <a class="btn" href="https://www.cbmerj.rj.gov.br/wp-content/uploads/2025/12/Edital-CFO-2026.pdf" target="_blank" rel="noopener">Abrir edital oficial completo</a>
+  <a class="btn secondary" href="https://cbmerj.dsea.uerj.br/" target="_blank" rel="noopener">Portal oficial DSEA/UERJ</a>
+ </div>
+ <div class="panel"><h3>Mapa do conteúdo programático — Anexo II</h3>
+  <details open><summary><b>Biologia</b></summary><p>Composição química dos seres vivos; célula e metabolismo; genética e evolução; diversidade dos seres vivos; ecologia; fisiologia animal e vegetal; homeostase; sistema nervoso; imunidade; doenças infecciosas, parasitárias e carenciais; prevenção, higiene e vacinação.</p></details>
+  <details><summary><b>Física</b></summary><p>Mecânica: equilíbrio, movimento, leis de Newton, energia, quantidade de movimento e fluidos. Termologia: temperatura, calor, dilatação, gases, calorimetria e termodinâmica. Eletromagnetismo: cargas, campos, circuitos, leis de Ohm e Kirchhoff. Ondulatória e óptica.</p></details>
+  <details><summary><b>Geografia</b></summary><p>Natureza e meio ambiente; relevo, clima, solos, hidrografia e biomas; sociedade-natureza e impactos ambientais; cartografia, escalas, coordenadas e fusos; população e dinâmica demográfica; espaço urbano e rural; indústria, energia, transportes, globalização, geopolítica e conflitos contemporâneos.</p></details>
+  <details><summary><b>História</b></summary><p>Antigo Regime e revoluções; colonização e independências nas Américas; formação do Estado brasileiro e Império; escravidão e cidadania; industrialização e imperialismo; guerras mundiais; revoluções e Guerra Fria; ditaduras e redemocratização; mundo contemporâneo e globalização.</p></details>
+  <details><summary><b>Inglês ou Espanhol</b></summary><p>Uma língua estrangeira à escolha na inscrição. Leitura e interpretação, vocabulário em contexto, gêneros textuais, conectores, inferência, referência pronominal e compreensão global e específica.</p></details>
+  <details><summary><b>Língua Portuguesa e Literatura</b></summary><p>Leitura e interpretação; gêneros e tipos textuais; coesão e coerência; semântica; enunciação e implícitos; classes e formação de palavras; sintaxe, concordância, regência e vozes verbais; pontuação; literatura, contextos históricos, narrativas e recursos expressivos.</p></details>
+  <details><summary><b>Matemática</b></summary><p>Conjuntos e números; divisibilidade; razões, proporções e porcentagens; funções afim, quadrática, modular, exponencial e logarítmica; progressões e juros; combinatória; polinômios; geometria plana e espacial; trigonometria; probabilidade, estatística, matrizes, sistemas lineares e geometria analítica.</p></details>
+  <details><summary><b>Química</b></summary><p>Estrutura atômica e tabela periódica; ligações e funções inorgânicas; reações e balanceamento; cálculos químicos e estequiometria; gases e soluções; termoquímica; cinética e equilíbrio; pH; eletroquímica; química orgânica, funções, isomeria e reações orgânicas.</p></details>
+  <details><summary><b>Redação</b></summary><p>Texto dissertativo-argumentativo em prosa, de 20 a 30 linhas. Treinar leitura do tema, tese clara, argumentos sustentados, progressão lógica, coesão, conclusão e domínio da norma-padrão. No edital de 2026, a redação valia até 20 pontos e nota inferior a 10 reprovava.</p></details>
+ </div>
+ <div class="panel"><h3>Etapas após a prova acadêmica</h3><ol><li>Prova objetiva e redação (UERJ/DSEA).</li><li>TAF: corrida de 2.400 m em até 12 min; natação de 100 m em até 2 min; 3 trações na barra fixa; 42 abdominais em 1 min.</li><li>Teste de Habilidades Específicas: subida em corda lisa de 5 m; muro de 2,75 m em até 30 s; trilho baixo de 10 m em até 50 s; transposição de ambiente confinado de 9,45 m.</li><li>Inspeção de saúde.</li><li>Exame documental e pesquisa social.</li></ol><p class="muted">Os índices acima são os do edital CFO/2026 consultado. Eles não devem ser tratados como regra de um próximo concurso sem conferir o novo edital e suas retificações.</p></div>
+ <div class="panel"><h3>Diagnóstico do edital — 10 questões</h3><p class="muted">Treino autoral de compreensão das regras do edital 2026; não são questões oficiais da UERJ.</p><div id="cfoQuiz"></div><button onclick="gradeCfoQuiz()">Corrigir diagnóstico</button><div id="cfoQuizResult"></div></div>
+ <div class="panel"><h3>Plano de aprofundamento</h3><p>Esta primeira entrega organiza o programa oficial e as etapas. Próxima camada de conteúdo: aulas completas por tópico, cada uma com vídeo/recurso específico, resumo, exemplos resolvidos e 10 questões autorais comentadas. Não vamos chamar um resumo de aula completa nem apresentar questões autorais como prova oficial.</p></div>
+</section>
+\n<section id="guerreiro" class="tab hidden">
+ <div class="panel"><h2>Passo a Passo do Guerreiro</h2><p class="muted">A patente representa domínio de estudo, não posto militar real. A preparação física começa conforme os requisitos e a condição individual, sem esperar uma patente.</p>
+ <div class="task"><span class="day">R1</span><p><b>Recruta — Diagnóstico</b><br><small>Escolher carreira, localizar edital e identificar matérias e requisitos.</small></p></div>
+ <div class="task"><span class="day">S1</span><p><b>Soldado — Fundamentos</b><br><small>Construir base teórica e rotina sustentável.</small></p></div>
+ <div class="task"><span class="day">C1</span><p><b>Cabo — Consolidação</b><br><small>Questões por assunto, revisão e registro de erros.</small></p></div>
+ <div class="task"><span class="day">SGT</span><p><b>Sargento — Preparação integrada</b><br><small>Intensificar simulados e iniciar preparação específica para TAF e demais etapas, conforme edital e orientação adequada.</small></p></div>
+ <div class="task"><span class="day">ST</span><p><b>Subtenente — Desempenho</b><br><small>Provas anteriores, simulados completos e acompanhamento de índices.</small></p></div>
+ <div class="task"><span class="day">ASP</span><p><b>Aspirante / Tenente — Prontidão</b><br><small>Revisão estratégica e treino das etapas da seleção.</small></p></div>
+ <div class="task"><span class="day">CAP+</span><p><b>Capitão em diante — Excelência</b><br><small>Manutenção, refinamento e preparação final.</small></p></div>
+ </div>
+</section>
+<section id="taf" class="tab hidden">
+ <div class="panel"><h2>Personal TAF</h2><p class="muted">Cronômetros e registros de treino. Os índices oficiais variam por carreira, edital, sexo/faixa etária quando aplicável e etapa; confirme sempre o documento da sua seleção.</p>
+ <label>Exercício</label><select id="tafExercise"><option>Corrida</option><option>Flexão</option><option>Abdominal</option><option>Barra</option><option>Natação</option><option>Outro</option></select>
+ <div class="grid"><div class="stat"><strong id="tafClock">00:00</strong><span>cronômetro</span></div><div class="stat"><strong id="restClock">00:00</strong><span>descanso</span></div></div>
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button onclick="tafStart()">Iniciar</button><button class="secondary" onclick="tafPause()">Pausar treino</button><button class="secondary" onclick="restPause()">Pausar descanso</button><button class="secondary" onclick="tafReset()">Zerar</button><button class="gold" onclick="restStart()">Iniciar descanso</button></div>
+ <label>Resultado / observações</label><input id="tafResult" placeholder="Ex.: 2.000 m em 12 min ou 25 repetições">
+ <button class="secondary" onclick="tafSave()">Registrar treino</button><div id="tafHistory" class="feedback">Nenhum treino registrado neste aparelho.</div>
+ <p class="muted">Antes de iniciar treinamento intenso, especialmente após sedentarismo ou lesão, procure avaliação profissional. Vídeos e protocolos específicos serão vinculados somente após validação do edital.</p>
+ </div>
+</section>
+<section id="confraria" class="tab hidden">
+ <div class="panel"><h2>CONFRARIA</h2><p>Organize suas conquistas e rascunhos. A Confraria ainda funciona somente neste aparelho.</p>
+ <label>Visibilidade do perfil (preferência local)</label><select id="profilePrivacy"><option value="private">Privado (padrão)</option><option value="public">Público (apenas preferência)</option></select><p class="muted" id="profilePrivacyStatus">Perfil privado neste aparelho.</p>
+ <label>Visibilidade desta publicação</label><select id="postPrivacy"><option value="private">Somente eu</option><option value="followers">Seguidores aprovados</option><option value="public">Público</option></select>
+ <label>Sua publicação (até 500 caracteres)</label><textarea id="communityPost" maxlength="500" placeholder="Conquista, dúvida ou dica de estudo..."></textarea>
+ <button onclick="publishLocal()">Publicar neste aparelho</button><div id="communityFeed"></div>
+ <p class="muted"><b>Importante:</b> esta edição inicial guarda publicações apenas neste navegador. Ela não é uma rede social conectada entre pessoas. Login, seguidores, bloqueio, denúncia e feed compartilhado exigem backend seguro e ainda precisam ser configurados antes de ativar a comunidade pública.</p>
+ </div>
+ <div class="panel"><h3>Privacidade e proteção</h3><p>E-mail, telefone e dados cadastrais não devem ser exibidos em publicações. O padrão é perfil privado e publicação privada. A plataforma deve observar a LGPD e adotar proteções inspiradas em boas práticas americanas; isso não significa certificação ou conformidade automática com leis dos EUA.</p></div>
+</section>
 <script>
 const subjects=[
 {name:"Português e Literatura",icon:"📘",lesson:"Interpretação de texto",body:"<p><b>Objetivo:</b> identificar a ideia central e as informações explícitas de um texto.</p><p><b>Como começar:</b> leia o texto inteiro uma vez. Depois, pergunte: sobre o que ele fala? Qual é a mensagem principal? Volte ao trecho que comprova sua resposta.</p><ul><li><b>Tema:</b> assunto geral.</li><li><b>Ideia central:</b> o que o autor afirma sobre o tema.</li><li><b>Inferência:</b> conclusão apoiada por pistas do texto, não por opinião pessoal.</li></ul><p><b>Prática:</b> ao ler uma notícia curta, resuma em uma frase e sublinhe a informação que sustenta seu resumo.</p>"},
@@ -116,7 +194,12 @@ const questions=[
 {q:"Quanto é 48 ÷ 6?",a:["6","7","8"],c:2,e:"48 dividido por 6 é igual a 8."},
 {q:"Qual estrutura controla a entrada e saída de substâncias na célula?",a:["Membrana plasmática","Núcleo","Parede óssea"],c:0,e:"A membrana plasmática regula as trocas com o meio."},
 {q:"Qual é a unidade SI de tempo?",a:["Metro","Segundo","Quilograma"],c:1,e:"A unidade básica de tempo no SI é o segundo."},
-{q:"O número atômico corresponde à quantidade de:",a:["Nêutrons","Elétrons da última camada","Prótons"],c:2,e:"O número atômico (Z) é definido pelo número de prótons."}
+{q:"O número atômico corresponde à quantidade de:",a:["Nêutrons","Elétrons da última camada","Prótons"],c:2,e:"O número atômico (Z) é definido pelo número de prótons."},
+{q:"Qual é a unidade SI de comprimento?",a:["Metro","Segundo","Quilograma"],c:0,e:"O metro é a unidade básica de comprimento no Sistema Internacional."},
+{q:"Em um mapa, a escala indica:",a:["A relação entre distância no mapa e distância real","A temperatura do local","A população total"],c:0,e:"A escala relaciona a medida representada à distância real."},
+{q:"Em interpretação de texto, uma inferência é:",a:["Uma conclusão apoiada em pistas do texto","Uma informação inventada","A cópia do título"],c:0,e:"Inferir é concluir algo com base em indícios do texto."},
+{q:"Na leitura em língua estrangeira, scanning é usado para:",a:["Localizar uma informação específica","Traduzir todas as palavras","Ler apenas o último parágrafo"],c:0,e:"Scanning é a busca rápida por dados específicos."},
+{q:"A História utiliza fontes para:",a:["Investigar e interpretar experiências humanas","Prever exatamente o futuro","Substituir toda análise por datas"],c:0,e:"Fontes históricas são vestígios analisados para compreender o passado."}
 ];
 let state=JSON.parse(localStorage.getItem("rumoFarda")||'{"logs":[],"scores":[]}');
 function persist(){localStorage.setItem("rumoFarda",JSON.stringify(state));renderStats()}
@@ -127,14 +210,29 @@ function renderWeek(){document.getElementById("weekList").innerHTML=week.map((w,
 function todayIndex(){let d=new Date().getDay();return d===0?6:d-1}
 function renderToday(){let i=todayIndex(),w=week[i];document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b></p><small>${w[2]}</small></div></div>`}
 function renderSubjects(){document.getElementById("subjectGrid").innerHTML=subjects.map((s,i)=>`<button class="tile" onclick="openLesson(${i})"><b>${s.icon} ${s.name}</b><small>${s.lesson}</small></button>`).join("");document.getElementById("allSubjects").innerHTML=subjects.map(s=>`<div class="task"><div>${s.icon}</div><div><b>${s.name}</b><br><small class="muted">${s.lesson}</small></div></div>`).join("");document.getElementById("studySubject").innerHTML=subjects.map(s=>`<option>${s.name}</option>`).join("")}
-function openLesson(i){let s=subjects[i],c=channels[i];document.getElementById("lessonPanel").classList.remove("hidden");document.getElementById("lessonTitle").textContent=s.icon+" "+s.lesson;document.getElementById("lessonBody").innerHTML=s.body;document.getElementById("lessonChannel").textContent="Canal recomendado: "+c.channel+". O link abre resultados de aulas desse canal para o assunto; escolha o vídeo que melhor acompanha a explicação.";document.getElementById("youtubeLesson").href="https://www.youtube.com/results?search_query="+encodeURIComponent(c.query+" "+c.channel);document.getElementById("lessonPanel").scrollIntoView({behavior:"smooth"})}
+function openLesson(i){
+  activeLessonIndex=i;
+  const s=subjects[i],c=channels[i];
+  document.getElementById("lessonPanel").classList.remove("hidden");
+  document.getElementById("lessonTitle").textContent=s.icon+" "+s.lesson;
+  document.getElementById("lessonBody").innerHTML=s.body;
+  document.getElementById("lessonChannel").textContent=
+    "Canal recomendado: "+c.channel+
+    ". Pesquise pelo conteúdo específico desta aula e confira se o vídeo corresponde ao tema estudado.";
+  const busca=s.lesson+" "+c.query+" "+c.channel+" aula completa";
+  document.getElementById("youtubeLesson").href=
+    "https://www.youtube.com/results?search_query="+encodeURIComponent(busca);
+  document.getElementById("lessonQuizPanel").classList.add("hidden");
+  document.getElementById("lessonPanel").scrollIntoView({behavior:"smooth"});
+}
 function startToday(){const i=todayIndex();if(i===6){go("questoes");return}const subjectIndex=[0,1,2,3,4,6][i];go("estudar");openLesson(subjectIndex)}
-function renderQuiz(){document.getElementById("quiz").innerHTML=questions.map((q,i)=>`<div class="question"><b>${i+1}. ${q.q}</b>${q.a.map((a,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}">${a}</label>`).join("")}<div id="fb${i}"></div></div>`).join("");document.getElementById("quizResult").innerHTML=""}
-function gradeQuiz(){let correct=0;questions.forEach((q,i)=>{let v=document.querySelector(`input[name=q${i}]:checked`),ok=v&&+v.value===q.c;if(ok)correct++;document.getElementById("fb"+i).innerHTML=`<div class="feedback">${ok?"<b>Correto!</b>":"<b>Vamos revisar.</b>"} ${q.e}</div>`});state.scores.push({date:localDate(),correct,total:questions.length});persist();document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Resultado: ${correct} de ${questions.length}.</b> ${correct===5?"Excelente!": "Revise as explicações e tente novamente."}</div>`}
+let quizAnswered=false;
+function renderQuiz(){quizAnswered=false;document.getElementById("quiz").innerHTML=questions.map((q,i)=>`<div class="question"><b>${i+1}. ${q.q}</b>${q.a.map((a,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}">${a}</label>`).join("")}<div id="fb${i}"></div></div>`).join("");document.getElementById("quizResult").innerHTML=""}
+function gradeQuiz(){if(quizAnswered)return;let missing=questions.filter((q,i)=>!document.querySelector(`input[name=q${i}]:checked`)).length;if(missing){alert("Responda as "+missing+" questão(ões) que faltam antes de corrigir.");return}let correct=0;questions.forEach((q,i)=>{let v=document.querySelector(`input[name=q${i}]:checked`),ok=+v.value===q.c;if(ok)correct++;document.getElementById("fb"+i).innerHTML=`<div class="feedback">${ok?"<b>Correto!</b>":"<b>Vamos revisar.</b>"} ${q.e}</div>`});state.scores.push({date:localDate(),correct,total:questions.length});persist();quizAnswered=true;document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Resultado: ${correct} de ${questions.length}.</b> ${correct>=8?"Excelente!": "Revise as explicações e tente novamente."} <button class="secondary" onclick="renderQuiz()">Refazer treino</button></div>`}
 function saveLog(){let date=document.getElementById("studyDate").value;if(!date){alert("Informe a data.");return}let mins=+document.getElementById("studyMinutes").value;if(mins<1){alert("Informe ao menos 1 minuto.");return}let d=new Date(date+"T12:00:00").getDay(),weekday=d===0?6:d-1;state.logs.push({date,subject:document.getElementById("studySubject").value,learned:document.getElementById("learned").value,doubt:document.getElementById("doubt").value,minutes:mins,correct:+document.getElementById("correct").value||0,weekday});persist();renderWeek();renderHistory();let m=document.getElementById("saveMsg");m.textContent="Progresso salvo neste dispositivo. Continue assim!";m.classList.remove("hidden")}
 function renderHistory(){let el=document.getElementById("history");el.innerHTML=state.logs.length?state.logs.slice().reverse().map(l=>`<div class="task"><div class="day">${l.date.slice(5).replace("-","/")}</div><div><b>${l.subject}</b><br><small>${l.minutes} min • ${l.learned||"Sem anotações"} ${l.doubt?"<br>Dúvida: "+l.doubt:""}</small></div></div>`).join(""):'<p class="muted">Seu primeiro registro aparecerá aqui.</p>'}
 function exportData(){let blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="meu-progresso-rumo-a-farda.json";a.click();URL.revokeObjectURL(a.href)}
-function importData(){let f=document.getElementById("importFile").files[0];if(!f){alert("Escolha um arquivo de backup.");return}let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.logs)||!Array.isArray(x.scores))throw 0;state=x;persist();renderWeek();renderHistory();document.getElementById("backupMsg").textContent="Backup importado com sucesso."}catch(e){alert("Arquivo de backup inválido.")}};r.readAsText(f)}
+function importData(){let f=document.getElementById("importFile").files[0];if(!f){alert("Escolha um arquivo de backup.");return}let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!x||!Array.isArray(x.logs)||!Array.isArray(x.scores)||x.logs.some(l=>!l||typeof l.date!=="string")||x.scores.some(s=>!s||!Number.isFinite(+s.total)||!Number.isFinite(+s.correct)))throw 0;state={...x,plan:x.plan||{minutes:20,time:"19:00",days:[1,2,3,4,5]},lessonScores:Array.isArray(x.lessonScores)?x.lessonScores:[],badges:Array.isArray(x.badges)?x.badges:[]};persist();renderWeek();renderHistory();renderJourney();document.getElementById("backupMsg").textContent="Backup importado com sucesso."}catch(e){alert("Arquivo de backup inválido ou incompatível. Seus dados atuais foram preservados.")}};r.readAsText(f)}
 document.getElementById("studyDate").value=localDate();
 document.getElementById("hello").textContent=(new Date().getHours()<12?"Bom dia!":new Date().getHours()<18?"Boa tarde!":"Boa noite!")+" Vamos avançar rumo à farda.";
 renderSubjects();renderWeek();renderToday();renderQuiz();renderStats();renderHistory();
@@ -190,7 +288,120 @@ Object.assign(lessonBanks, {"0":[{"q":"Qual é o tema de um texto?","a":["A opin
 const oldOpenLesson=openLesson;openLesson=function(i){activeLessonIndex=i;oldOpenLesson(i);document.getElementById('lessonQuizPanel').classList.add('hidden')};
 const oldSaveLog=saveLog;saveLog=function(){oldSaveLog();renderJourney()};
 const oldPersist=persist;persist=function(){oldPersist();renderJourney()};
-loadPlan();renderJourney();armReminder();
+loadPlan();renderJourney();armReminder();loadCommunitySettings();loadCareerV3();
+function nextPlannedWeekIndex(){
+ const chosen=state.plan.days||[1,2,3,4,5],today=new Date().getDay();
+ for(let offset=0;offset<7;offset++){const day=(today+offset)%7;if(chosen.includes(day))return day===0?6:day-1}
+ return 0;
+}
+renderToday=function(){
+ const chosen=state.plan.days||[1,2,3,4,5],today=new Date().getDay();
+ const selected=chosen.includes(today),idx=selected?(today===0?6:today-1):nextPlannedWeekIndex(),w=week[idx];
+ document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${selected?'HOJE':w[0]}</div><div><p><b>${w[1]}</b></p><small>${selected?w[2]:'Próxima sessão programada: '+w[2]}</small></div></div>`;
+};
+startToday=function(){
+ const chosen=state.plan.days||[1,2,3,4,5],today=new Date().getDay();
+ const day=chosen.includes(today)?today:((nextPlannedWeekIndex()+1)%7);
+ const idx=day===0?6:day-1;
+ if(idx===6){go("questoes");return}
+ const subjectIndex=[0,1,2,3,4,6][idx];
+ go("estudar");openLesson(subjectIndex);
+};
+renderToday();
+
+
+// Rumo à Farda 3.0 - módulos adicionais locais
+let tafSeconds=0, restSeconds=0, tafInterval=null, restInterval=null;
+function showTabV3(id){
+ document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));
+ const target=document.getElementById(id); if(target) target.classList.remove('hidden');
+ document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));
+ if(id==='taf') renderTafHistory(); if(id==='confraria'){renderLocalFeed();} if(id==='editais') renderNoticeBoard();
+}
+document.querySelectorAll('.nav button[data-tab]').forEach(b=>b.addEventListener('click',()=>showTabV3(b.dataset.tab)));
+function saveCareerV3(){
+ const data={area:document.getElementById('careerArea').value,state:document.getElementById('careerState').value,name:document.getElementById('careerName').value.trim(),role:document.getElementById('careerRole').value.trim()};
+ localStorage.setItem('rf_v3_career',JSON.stringify(data));
+ document.getElementById('careerSaved').textContent=`Missão salva neste aparelho: ${data.name||data.area} • ${data.state} • ${data.role||'cargo a definir'}. A curadoria do edital específico ainda precisa ser validada.`;
+}
+function loadCareerV3(){
+ try{const d=JSON.parse(localStorage.getItem('rf_v3_career')||'null');if(!d)return;
+ document.getElementById('careerArea').value=d.area||'Militar estadual';
+ document.getElementById('careerState').value=d.state||'Nacional';
+ document.getElementById('careerName').value=d.name||'';
+ document.getElementById('careerRole').value=d.role||'';
+ document.getElementById('careerSaved').textContent=`Missão carregada: ${d.name||d.area} • ${d.state} • ${d.role||'cargo a definir'}.`;
+ }catch(e){document.getElementById('careerSaved').textContent='Não foi possível carregar a missão salva.'}
+}
+
+const noticeSources=[
+{state:'RJ',area:'Bombeiros',name:'CBMERJ — CFO Oficial Combatente 2026',status:'Edital publicado • fases do certame',detail:'Edital oficial do Curso de Formação de Oficiais. Acompanhe retificações, prova, TAF, THE, saúde e exame documental. Não confundir com inscrições abertas.',url:'https://www.cbmerj.rj.gov.br/wp-content/uploads/2025/12/Edital-CFO-2026.pdf',portal:'https://www.cbmerj.rj.gov.br/cursos-e-concursos/'},
+{state:'RJ',area:'Bombeiros',name:'CBMERJ — Cursos e Concursos',status:'Portal oficial de editais e resultados',detail:'Reúne seleções temporárias, concursos de oficiais e praças, retificações, convocações e resultados.',url:'https://www.cbmerj.rj.gov.br/cursos-e-concursos/'},
+{state:'RJ',area:'PM',name:'PMERJ — informações oficiais',status:'Acompanhar publicação oficial',detail:'Use o portal institucional e a transparência estadual. Anúncios de novos concursos não equivalem a edital publicado.',url:'https://sepm.rj.gov.br/perguntas-frequentes/',portal:'https://www.transparencia.rj.gov.br/recursos-humanos/concursos/'},
+{state:'RJ',area:'Portal',name:'Governo do RJ — Portal da Transparência / Concursos',status:'Portal oficial estadual',detail:'Acesso às áreas de Polícia Militar, Polícia Civil e Defesa Civil/CBMERJ, entre outros órgãos.',url:'https://www.transparencia.rj.gov.br/recursos-humanos/concursos/'},
+{state:'SP',area:'PM',name:'PMESP — Soldado PM de 2ª Classe 2026',status:'Edital publicado • inscrições indicadas no portal',detail:'Portal oficial informa edital de abertura em 05/11/2026, 2.000 vagas e período de inscrição de 09/11 a 22/12/2026. Confira alterações antes de agir.',url:'https://www.concursopublico.sp.gov.br/PortalConcurso/noauth/PortalDeConcursos.do?acao=exibirConcurso&idConcurso=8513&tipo=concursoInscrAberta&tipoFlag=C'},
+{state:'SP',area:'Civil',name:'Polícia Civil de São Paulo — Concursos',status:'Portal oficial de concursos',detail:'Página institucional para comunicados e informações de concursos da Polícia Civil paulista.',url:'https://www.policiacivil.sp.gov.br/portal/faces/pages_home/concurso'},
+{state:'SP',area:'Portal',name:'São Paulo — Portal de Concursos Públicos',status:'Portal oficial estadual',detail:'Consulta de concursos, autorizações, editais, cargos, inscrições e publicações oficiais.',url:'https://www.concursopublico.sp.gov.br/'},
+{state:'MG',area:'Portal',name:'Minas Gerais — Concursos Públicos',status:'Portal oficial estadual',detail:'Página do Governo de Minas que direciona para concursos da PMMG, CBMMG e PCMG e para os certames em andamento.',url:'https://www.mg.gov.br/gabinetemilitar/pagina/concursos-publicos'},
+{state:'MG',area:'Bombeiros',name:'CBMMG — Concursos Públicos',status:'Portal oficial da corporação',detail:'Consulta de concursos em andamento, realizados, editais, cronogramas e documentos.',url:'https://www.bombeiros.mg.gov.br/concursos-publicos'},
+{state:'MG',area:'Civil',name:'PCMG — portal institucional',status:'Acompanhar comunicados oficiais',detail:'Use o portal oficial e a página estadual de concursos para validar edital, retificações e situação atual.',url:'https://www.policiacivil.mg.gov.br/'},
+{state:'MG',area:'PM',name:'PMMG — portal institucional',status:'Acompanhar publicações oficiais',detail:'Consulte o portal institucional e confirme a situação diretamente no documento oficial.',url:'https://www.policiamilitar.mg.gov.br/'},
+{state:'DF',area:'Civil',name:'PCDF — Concursos Públicos',status:'Editais e etapas no portal do GDF',detail:'Acompanhe os certames da Polícia Civil do DF, incluindo editais, retificações, inscrições e resultados.',url:'https://www.economia.df.gov.br/en/category/gestao-de-pessoas/concursos'},
+{state:'DF',area:'PM',name:'PMDF — Concursos',status:'CFO em planejamento / CFP com informações de certame anterior',detail:'A página institucional informa o estágio do Curso de Formação de Oficiais e mantém dados do concurso de praças. Confirme atualização e edital vigente.',url:'https://portal.pm.df.gov.br/concursos/'},
+{state:'DF',area:'Bombeiros',name:'CBMDF — Concursos',status:'Portal oficial de concursos',detail:'Acompanhe editais, retificações e resultados. A página consultada reúne documentos do Curso de Habilitação de Oficiais Bombeiros de 2025.',url:'https://www.cbm.df.gov.br/lai/concursos/'},
+{state:'DF',area:'Penal',name:'SEAPE/DF — Polícia Penal',status:'Portal institucional',detail:'Fonte oficial da Secretaria de Administração Penitenciária. O último concurso citado nas fontes consultadas já teve curso de formação e homologação; não tratar como edital aberto.',url:'https://www.seape.df.gov.br/'},
+{state:'Nacional',area:'Federal',name:'Polícia Federal — Concursos',status:'Portal oficial federal',detail:'Editais, provas, gabaritos, resultados e informações dos concursos da carreira policial federal.',url:'https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos'},
+{state:'Nacional',area:'Federal',name:'Polícia Federal — Editais e documentos',status:'Arquivo oficial de editais',detail:'Acesso a editais recentes e anteriores da carreira policial e de cargos administrativos.',url:'https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/edital'}
+
+,{state:'RJ',area:'Civil',name:'PCERJ — Polícia Civil do Estado do Rio de Janeiro',status:'Portal institucional e concursos',detail:'Acompanhe concursos, editais, comunicados, resultados e informações da Polícia Civil do RJ. Valide sempre a publicação no Diário Oficial e no edital.',url:'https://www.policiacivil.rj.gov.br/'}
+,{state:'RJ',area:'Penal',name:'SEAP/RJ — Administração Penitenciária',status:'Portal institucional da Polícia Penal',detail:'Canal oficial da Secretaria de Estado de Administração Penitenciária do RJ para notícias, estrutura e publicações relacionadas ao sistema penitenciário.',url:'https://www.rj.gov.br/seap/'}
+,{state:'SP',area:'Penal',name:'SAP/SP — Secretaria da Administração Penitenciária',status:'Concursos e processos seletivos',detail:'Fonte institucional para concursos e seleções do sistema penitenciário paulista; confira os editais e comunicados mais recentes.',url:'https://www.sap.sp.gov.br/'}
+,{state:'MG',area:'Penal',name:'SEJUSP/MG — Segurança Pública e Polícia Penal',status:'Portal institucional e concursos',detail:'Acompanhe publicações da Secretaria de Justiça e Segurança Pública, incluindo carreira e seleções do sistema prisional mineiro.',url:'https://www.seguranca.mg.gov.br/'}
+,{state:'DF',area:'Penal',name:'Polícia Penal do Distrito Federal — SEAPE',status:'Portal institucional e concursos',detail:'Acompanhe notícias, concursos, editais e atos da Secretaria de Administração Penitenciária do DF.',url:'https://www.seape.df.gov.br/'}
+,{state:'Nacional',area:'Federal',name:'Polícia Rodoviária Federal — Concursos',status:'Portal oficial federal',detail:'Editais, resultados, convocações e informações oficiais sobre ingresso na carreira da PRF.',url:'https://www.gov.br/prf/pt-br/acesso-a-informacao/concursos'}
+,{state:'Nacional',area:'ForçasArmadas',name:'Exército Brasileiro — Como ingressar',status:'Portal oficial de ingresso',detail:'Concursos e processos seletivos para escolas de formação, carreira de oficiais e sargentos e outras modalidades. Cada seleção tem edital e requisitos próprios.',url:'https://www.eb.mil.br/web/rp/junte-se-a-nos'}
+,{state:'Nacional',area:'ForçasArmadas',name:'Marinha do Brasil — Concursos',status:'Portal oficial de concursos',detail:'Portal de ingresso com escolas, quadros, concursos e serviço militar voluntário. Confira idade, escolaridade, etapas e avisos de cada seleção.',url:'https://concursos.marinha.mil.br/'}
+,{state:'Nacional',area:'ForçasArmadas',name:'Força Aérea Brasileira — Admissão',status:'Portal oficial de ingresso',detail:'Concursos e processos seletivos da Aeronáutica, com editais próprios para escolas e quadros.',url:'https://www.fab.mil.br/admissao/'}
+,{state:'Nacional',area:'ForçaNacional',name:'Força Nacional de Segurança Pública — Ministério da Justiça',status:'Mobilização de profissionais já vinculados aos órgãos de segurança',detail:'A Força Nacional não funciona como concurso público comum aberto diretamente a qualquer candidato. A mobilização ocorre conforme necessidade da União, com indicação pelos estados e seleção entre profissionais elegíveis, como policiais e bombeiros militares, policiais civis e peritos. Consulte os critérios oficiais.',url:'https://www.gov.br/mj/pt-br/assuntos/noticias/processo-de-mobilizacao-seleciona-novos-integrantes-para-a-forca-nacional',portal:'https://www.gov.br/mj/pt-br/acesso-a-informacao/perguntas-frequentes/seguranca_publica/forca-nacional-de-seguranca-publica/Forca_Nacional/'}
+];
+function renderNoticeBoard(){
+ const st=document.getElementById('noticeState').value,ar=document.getElementById('noticeArea').value;
+ const items=noticeSources.filter(x=>(st==='Todos'||x.state===st)&&(ar==='Todas'||x.area===ar));
+ document.getElementById('noticeCount').textContent=items.length+' fonte(s) oficial(is) nesta seleção.';
+ document.getElementById('noticeBoard').innerHTML=items.map(x=>'<div class="panel"><div class="section-head"><h3>'+x.name+'</h3><span class="pill">'+x.state+'</span></div><p><b>'+x.status+'</b></p><p class="muted">'+x.detail+'</p><a class="btn" href="'+x.url+'" target="_blank" rel="noopener">Abrir fonte oficial ↗</a>'+(x.portal?'<a class="btn secondary" style="margin-left:6px" href="'+x.portal+'" target="_blank" rel="noopener">Portal institucional ↗</a>':'')+'</div>').join('')||'<div class="panel">Nenhuma fonte encontrada para esse filtro.</div>';
+}
+
+function fmtTime(s){return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')}
+function tafStart(){if(tafInterval)return;tafInterval=setInterval(()=>{tafSeconds++;document.getElementById('tafClock').textContent=fmtTime(tafSeconds)},1000)}
+function tafPause(){clearInterval(tafInterval);tafInterval=null}
+function restPause(){clearInterval(restInterval);restInterval=null}
+function tafReset(){tafPause();restPause();tafSeconds=0;restSeconds=0;document.getElementById('tafClock').textContent='00:00';document.getElementById('restClock').textContent='00:00'}
+function restStart(){if(restInterval)return;restInterval=setInterval(()=>{restSeconds++;document.getElementById('restClock').textContent=fmtTime(restSeconds)},1000)}
+function tafSave(){const result=document.getElementById('tafResult').value.trim();if(!result){alert('Informe o resultado ou uma observação antes de salvar.');return}const item={exercise:document.getElementById('tafExercise').value,result,elapsed:fmtTime(tafSeconds),date:new Date().toLocaleDateString('pt-BR')};let a=JSON.parse(localStorage.getItem('rf_v3_taf')||'[]');a.unshift(item);localStorage.setItem('rf_v3_taf',JSON.stringify(a.slice(0,30)));document.getElementById('tafResult').value='';renderTafHistory()}
+function renderTafHistory(){const a=JSON.parse(localStorage.getItem('rf_v3_taf')||'[]');const box=document.getElementById('tafHistory');box.textContent='';if(!a.length){box.textContent='Nenhum treino registrado neste aparelho.';return}a.forEach(x=>{const p=document.createElement('p'),b=document.createElement('b');b.textContent=x.exercise;p.append(b,document.createTextNode(' • '+x.date+' • '+x.elapsed));const detail=document.createElement('div');detail.textContent=x.result||'';p.append(detail);box.append(p)})}
+function saveProfilePrivacy(){localStorage.setItem('rf_v3_profile_privacy',document.getElementById('profilePrivacy').value);document.getElementById('profilePrivacyStatus').textContent='Preferência salva neste aparelho. Ela não publica nem compartilha seu perfil.'}
+function publishLocal(){const text=document.getElementById('communityPost').value.trim();if(!text){alert('Escreva algo antes de publicar.');return}const item={text,privacy:document.getElementById('postPrivacy').value,date:new Date().toLocaleString('pt-BR')};let a=JSON.parse(localStorage.getItem('rf_v3_posts')||'[]');a.unshift(item);localStorage.setItem('rf_v3_posts',JSON.stringify(a.slice(0,50)));document.getElementById('communityPost').value='';renderLocalFeed()}
+function deleteLocalPost(index){let a=JSON.parse(localStorage.getItem('rf_v3_posts')||'[]');if(index<0||index>=a.length)return;a.splice(index,1);localStorage.setItem('rf_v3_posts',JSON.stringify(a));renderLocalFeed()}
+function renderLocalFeed(){const a=JSON.parse(localStorage.getItem('rf_v3_posts')||'[]');const feed=document.getElementById('communityFeed');feed.textContent='';if(!a.length){const p=document.createElement('p');p.className='muted';p.textContent='Nenhuma publicação neste aparelho.';feed.append(p);return}a.forEach((x,i)=>{const card=document.createElement('div');card.className='feedback';const small=document.createElement('small');small.textContent=x.date+' • '+(x.privacy==='public'?'Marcada como pública (local)':x.privacy==='followers'?'Marcada para seguidores (local)':'Somente neste aparelho');const p=document.createElement('p');p.textContent=x.text;const del=document.createElement('button');del.type='button';del.className='secondary';del.textContent='Excluir publicação';del.addEventListener('click',()=>deleteLocalPost(i));card.append(small,p,del);feed.append(card)})}
+function loadCommunitySettings(){const saved=localStorage.getItem('rf_v3_profile_privacy')||'private';document.getElementById('profilePrivacy').value=saved;document.getElementById('profilePrivacy').addEventListener('change',saveProfilePrivacy);document.getElementById('profilePrivacyStatus').textContent='Perfil '+(saved==='public'?'marcado como público':'mantido privado')+' neste aparelho. Nenhum dado é compartilhado.'}
+
+
+const cfoQuestions=[
+{q:"Quantas questões objetivas compunham a prova CFO/2026?",a:["40","60","80","100"],c:2,e:"O item 9.2 estabeleceu 80 questões objetivas, valendo um ponto cada."},
+{q:"Quantas questões eram previstas por disciplina?",a:["5","10","15","20"],c:1,e:"O item 9.6 estabeleceu 10 questões para cada uma das oito disciplinas."},
+{q:"Qual era o valor máximo da redação?",a:["10 pontos","15 pontos","20 pontos","30 pontos"],c:2,e:"A redação valia até 20 pontos."},
+{q:"Qual era o mínimo de acertos na objetiva para aprovação, além dos demais critérios?",a:["30","35","40","50"],c:2,e:"O edital exigia pelo menos 40 acertos, sem zerar disciplina e respeitando o limite classificatório."},
+{q:"Qual idioma estrangeiro o candidato poderia escolher?",a:["Francês ou alemão","Inglês ou espanhol","Italiano ou inglês","Espanhol ou francês"],c:1,e:"A inscrição permitia optar por Inglês ou Espanhol."},
+{q:"Qual era a distância da corrida do TAF?",a:["1.600 m","2.000 m","2.400 m","3.000 m"],c:2,e:"O índice publicado era 2.400 metros em até 12 minutos."},
+{q:"Qual era o índice de natação do TAF?",a:["50 m em 1 min","100 m em 2 min","200 m em 4 min","100 m em 3 min"],c:1,e:"O edital estabeleceu 100 metros em até 2 minutos."},
+{q:"Quantas trações na barra fixa eram exigidas?",a:["1","2","3","5"],c:2,e:"O índice mínimo era de três repetições, com execução conforme a descrição do edital."},
+{q:"Qual etapa fazia parte da segunda fase além do TAF?",a:["Prova oral de Direito","Teste de Habilidades Específicas","Curso de formação antes da classificação","Entrevista de emprego"],c:1,e:"A segunda fase incluía TAF, THE, inspeção de saúde e exame documental/pesquisa social."},
+{q:"Qual instituição executava a parte acadêmica?",a:["FGV","Instituto AOCP","UERJ por meio do DSEA","Fundação Cesgranrio"],c:2,e:"O edital atribuiu a parte acadêmica à UERJ, por meio do Departamento de Seleção Acadêmica."}
+];
+let cfoAnswered=false;
+function renderCfoQuiz(){cfoAnswered=false;document.getElementById('cfoQuiz').innerHTML=cfoQuestions.map((q,i)=>'<div class="question"><b>'+(i+1)+'. '+q.q+'</b>'+q.a.map((a,j)=>'<label class="option"><input type="radio" name="cfoq'+i+'" value="'+j+'">'+a+'</label>').join('')+'<div id="cfofb'+i+'"></div></div>').join('');document.getElementById('cfoQuizResult').innerHTML=''}
+function gradeCfoQuiz(){if(cfoAnswered)return;let missing=cfoQuestions.filter((q,i)=>!document.querySelector('input[name="cfoq'+i+'"]:checked')).length;if(missing){alert('Responda as '+missing+' questões que faltam.');return}let n=0;cfoQuestions.forEach((q,i)=>{let v=document.querySelector('input[name="cfoq'+i+'"]:checked'),ok=+v.value===q.c;if(ok)n++;document.getElementById('cfofb'+i).innerHTML='<div class="feedback">'+(ok?'Correto. ':'Revise. ')+q.e+'</div>'});cfoAnswered=true;document.getElementById('cfoQuizResult').innerHTML='<div class="feedback"><b>Resultado: '+n+'/10 ('+(n*10)+'%).</b> '+(n>=8?'Muito bem!':'Revise os pontos do edital e refaça o diagnóstico.')+'</div>';state.scores.push({date:localDate(),correct:n,total:10});persist()}
+renderCfoQuiz();
 
 </script>
 </body></html>

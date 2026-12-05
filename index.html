@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0b1210"><meta name="description" content="Preparação personalizada para carreiras militares e policiais brasileiras.">
+<meta name="theme-color" content="#080a0d"><meta name="description" content="Preparação personalizada para carreiras militares e policiais brasileiras.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
 <title>Rumo à Farda | Preparação por carreira</title>
@@ -74,10 +74,17 @@ a{color:#ff727c}
 @media(max-width:480px){header{padding:27px 17px 25px}.brand{font-size:30px}.nav{margin-top:15px}.panel{padding:15px}.stat{padding:14px}.stat strong{font-size:25px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
+
+/* Marca oficial e apresentação do cabeçalho */
+header .top{padding-left:82px;min-height:76px}
+.brand-mark{position:absolute;left:0;top:0;width:66px;height:66px;object-fit:contain;filter:drop-shadow(0 0 12px #ef334044)}
+header .eyebrow{max-width:100%;line-height:1.5}
+@media(max-width:480px){header .top{padding-left:66px;min-height:64px}.brand-mark{width:54px;height:54px}}
+
 </style>
 </head>
 <body>
-<header><div class="top"><div class="eyebrow">PREPARAÇÃO BRASILEIRA • PRIVACIDADE INSPIRADA EM BOAS PRÁTICAS AMERICANAS</div><div class="brand">RUMO À FARDA</div><div class="sub">Sua carreira. Seu edital. Sua missão. Do Recruta ao General.</div></div></header>
+<header><div class="top"><img class="brand-mark" src="icon.svg" alt="" aria-hidden="true"><div class="eyebrow">PREPARAÇÃO BRASILEIRA • PRIVACIDADE INSPIRADA EM BOAS PRÁTICAS AMERICANAS</div><div class="brand">RUMO À FARDA</div><div class="sub">Sua carreira. Seu edital. Sua missão. Do Recruta ao General.</div></div></header>
 <main>
 <section class="welcome"><h2 id="hello">Vamos começar?</h2><div class="muted">Constância vale mais que estudar muitas horas de uma vez.</div></section>
 <div class="grid">
@@ -289,7 +296,7 @@ function importData(){let f=document.getElementById("importFile").files[0];if(!f
 document.getElementById("studyDate").value=localDate();
 document.getElementById("hello").textContent=(new Date().getHours()<12?"Bom dia!":new Date().getHours()<18?"Boa tarde!":"Boa noite!")+" Vamos avançar rumo à farda.";
 renderSubjects();renderWeek();renderToday();renderQuiz();renderStats();renderHistory();
-if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{});
 
 // Rumo à Farda 2.0 — plano configurável, lembretes, progressão e insígnias
 state.plan=state.plan||{minutes:20,time:'19:00',days:[1,2,3,4,5]};

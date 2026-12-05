@@ -204,7 +204,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  </div>
 </section>
 <div class="nav">
- <button class="active" data-tab="inicio">Início</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="plano">Plano</button><button data-tab="jornada">Minha jornada</button><button data-tab="carreira">Minha carreira</button><button data-tab="guerreiro">Passo a passo</button><button data-tab="cfo">Trilha CFO CBMERJ</button><button data-tab="taf">Personal TAF</button><button data-tab="editais">Inteligência de Editais</button><button data-tab="confraria">Confraria</button>
+ <button class="active" data-tab="inicio">Início</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="plano">Plano</button><button data-tab="jornada">Minha jornada</button><button data-tab="carreira">Minha carreira</button><button data-tab="guerreiro">Passo a passo</button><button data-tab="cfo">Trilha CFO CBMERJ</button><button data-tab="taf">Personal TAF</button><button data-tab="editais">Inteligência de Editais</button><button data-tab="bancas">Inteligência de Bancas</button><button data-tab="confraria">Confraria</button>
 </div>
 <section id="inicio" class="tab rf-dashboard">
  <div class="rf-dashboard-grid">
@@ -288,6 +288,33 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  <div class="panel"><h3>O que esta versão oferece</h3><ul><li>Organiza links oficiais por estado, instituição e carreira.</li><li>Diferencia edital publicado de anúncio ou planejamento.</li><li>Abre os portais oficiais para consultar edital, retificações, cronograma, provas e resultados.</li><li>Prepara a estrutura para extrair disciplinas, requisitos, etapas e conteúdo programático dos PDFs.</li></ul><p class="muted"><b>Limite:</b> esta central não monitora sites automaticamente em segundo plano. A página oficial da instituição sempre prevalece. Não exibimos previsões como se fossem editais publicados.</p><p class="muted">Última curadoria inicial: 05/12/2026.</p></div>
 </section>
 
+<section id="bancas" class="tab hidden">
+ <div class="panel">
+  <div class="section-head"><h2>Inteligência de Bancas</h2><span class="pill">Preparação direcionada</span></div>
+  <p class="muted">Escolha um concurso e a organizadora. O edital determina o conteúdo; o perfil da banca orienta a forma de treinar. Tendências são referências qualitativas, não garantias de cobrança.</p>
+  <div class="feedback"><b>Transparência:</b> perfis iniciais são guias pedagógicos gerais. Frequências e estatísticas só serão exibidas quando houver provas identificadas, amostra verificável e fonte. Questões de treino deste módulo são autorais e não oficiais.</div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
+   <div><label for="ibState">Estado / abrangência</label><select id="ibState"><option>RJ</option><option>SP</option><option>MG</option><option>DF</option><option>Nacional</option></select></div>
+   <div><label for="ibOrg">Órgão / instituição</label><input id="ibOrg" placeholder="Ex.: CBMERJ, PMERJ, PF, PRF"></div>
+   <div><label for="ibRole">Cargo / carreira</label><input id="ibRole" placeholder="Ex.: Oficial, Soldado, Agente"></div>
+   <div><label for="ibNotice">Edital / ano</label><input id="ibNotice" placeholder="Ex.: Edital 01/2026"></div>
+   <div><label for="ibBoard">Banca organizadora</label><select id="ibBoard"><option value="">Ainda não definida</option><option>Cebraspe</option><option>FGV</option><option>FCC</option><option>Instituto AOCP</option><option>IBFC</option><option>Vunesp</option><option>Instituto Consulplan</option><option>IBADE</option><option>IDECAN</option><option>Quadrix</option><option>Outra / não listada</option></select></div>
+   <div><label for="ibBoardStatus">Situação da banca</label><select id="ibBoardStatus"><option value="nao-definida">Ainda não definida</option><option value="confirmada">Confirmada oficialmente</option><option value="prevista">Prevista / especulada</option></select></div>
+  </div>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px">
+   <div><label for="ibMinutes">Tempo diário disponível (min)</label><input id="ibMinutes" type="number" min="10" max="300" value="20"></div>
+   <div><label for="ibQuestions">Questões no simulado</label><select id="ibQuestions"><option value="5">5 questões</option><option value="10" selected>10 questões</option><option value="20">20 questões</option></select></div>
+  </div>
+  <label for="ibSyllabus">Conteúdo do edital / disciplinas (opcional)</label><textarea id="ibSyllabus" placeholder="Cole as disciplinas e tópicos do edital. Não inclua dados pessoais."></textarea>
+  <div class="section-head"><button onclick="ibSaveExam()">Salvar concurso ativo</button><button class="secondary" onclick="ibLoadExam()">Carregar dados salvos</button></div>
+  <div id="ibSaveStatus" class="muted" role="status" aria-live="polite"></div>
+ </div>
+ <div class="panel"><h3>Como esta banca orienta o treinamento</h3><p id="ibProfileIntro" class="muted">Selecione uma banca para visualizar seu perfil de preparação.</p><div id="ibProfile"></div><p class="muted">O perfil não substitui o edital, os critérios de correção e as provas do concurso específico.</p></div>
+ <div class="panel"><h3>Plano de estudo adaptativo</h3><p class="muted">Distribuição inicial baseada no conteúdo informado e nas dificuldades registradas. Sem edital ou desempenho suficiente, o sistema não inventa pesos nem incidência histórica.</p><div id="ibPlan"></div><label for="ibWeakTopic">Assunto que precisa reforçar</label><input id="ibWeakTopic" placeholder="Ex.: interpretação de texto, legislação..."><button class="secondary" onclick="ibAddWeakTopic()">Adicionar ponto de atenção</button></div>
+ <div class="panel"><div class="section-head"><h3>Centro de questões e simulados</h3><span class="pill">Questões autorais • não oficiais</span></div><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px"><div><label for="ibSubject">Disciplina</label><select id="ibSubject"><option value="Língua Portuguesa">Língua Portuguesa</option><option value="Matemática">Matemática</option><option value="Direito Constitucional">Direito Constitucional</option><option value="Direito Administrativo">Direito Administrativo</option><option value="Direito Penal">Direito Penal</option><option value="Legislação específica">Legislação específica</option><option value="Informática">Informática</option><option value="Conhecimentos gerais">Conhecimentos gerais</option></select></div><div><label for="ibFormat">Formato de treino</label><select id="ibFormat"><option value="misto">Misto / múltipla escolha</option><option value="certo-errado">Certo ou errado (treino adaptado)</option><option value="situacao">Situação-problema</option></select></div></div><p class="muted">Os exercícios demonstrativos são autorais. O formato muda conforme o perfil selecionado, mas não simula fielmente uma prova sem edital e provas de referência cadastradas.</p><button onclick="ibStartQuiz()">Gerar treino</button><div id="ibQuiz" class="hidden"></div><div id="ibQuizResult" aria-live="polite"></div></div>
+ <div class="panel"><h3>Provas anteriores e fontes verificáveis</h3><p class="muted">Cadastre links oficiais de editais, provas e gabaritos. A plataforma ainda não extrai nem valida automaticamente PDFs: confira a origem antes de usar os dados.</p><label for="ibSourceTitle">Nome da fonte</label><input id="ibSourceTitle" placeholder="Ex.: Prova objetiva — cargo e ano"><label for="ibSourceUrl">URL oficial</label><input id="ibSourceUrl" type="url" placeholder="https://..."><label for="ibSourceType">Tipo</label><select id="ibSourceType"><option>Edital</option><option>Prova anterior</option><option>Gabarito oficial</option><option>Retificação</option><option>Critério de correção</option></select><button class="secondary" onclick="ibAddSource()">Adicionar fonte</button><div id="ibSources"></div></div>
+ <div class="panel"><h3>Seu desempenho nesta preparação</h3><div id="ibPerformance"></div></div>
+</section>
 <section id="cfo" class="tab hidden">
  <div class="panel">
   <div class="section-head"><h2>Trilha CFO CBMERJ</h2><span class="pill">Edital de referência 2026</span></div>
@@ -583,6 +610,7 @@ function gradeCfoQuiz(){if(cfoAnswered)return;let missing=cfoQuestions.filter((q
 renderCfoQuiz();
 
 </script>
+<script src="bancas.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="supabase-config.js"></script>
 <script src="sync.js"></script>

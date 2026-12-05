@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720" role="img" aria-label="Insígnia geométrica brasileira original">
+<defs>
+ <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3f5f6"/><stop offset=".48" stop-color="#77838d"/><stop offset="1" stop-color="#222b34"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffe18a"/><stop offset="1" stop-color="#a87520"/></linearGradient>
+</defs>
+<g fill="none" stroke="url(#steel)" stroke-width="10" stroke-linejoin="round">
+ <path d="M300 26 520 112 500 390 300 665 100 390 80 112Z"/>
+ <path d="M300 64 478 133 460 374 300 592 140 374 122 133Z" stroke-width="4" opacity=".65"/>
+</g>
+<path d="M300 100 430 165 410 350 300 490 190 350 170 165Z" fill="#0c1716" stroke="#c8a04d" stroke-width="8"/>
+<path d="M190 220 300 165 410 220 300 278Z" fill="#17633e" opacity=".95"/>
+<path d="M210 292 300 248 390 292 300 340Z" fill="#e2b83f"/>
+<circle cx="300" cy="315" r="65" fill="#153b67" stroke="url(#gold)" stroke-width="8"/>
+<path d="M250 300 Q300 270 350 300 M245 325 Q300 295 355 325 M270 360 Q300 345 330 360" fill="none" stroke="#f5f7f8" stroke-width="5" opacity=".85"/>
+<path d="m300 35 17 38 41 4-31 27 9 40-36-21-36 21 9-40-31-27 41-4Z" fill="url(#gold)" stroke="#fff0c2" stroke-width="3"/>
+<path d="M210 430 300 480 390 430" fill="none" stroke="url(#gold)" stroke-width="12"/>
+<path d="M250 530 300 560 350 530" fill="none" stroke="#d9e0e6" stroke-width="7"/>
+</svg>

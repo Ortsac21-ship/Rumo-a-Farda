@@ -23,35 +23,55 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
 @media(min-width:650px){.grid{grid-template-columns:repeat(4,1fr)}.subjects{grid-template-columns:repeat(4,1fr)}}
 #daysPicker label{background:#f4f7f4;border-radius:9px;padding:8px;font-weight:600}#daysPicker input{width:auto}.tab .panel h2{margin:4px 0}.panel .gold{margin:8px 0}@media(max-width:480px){.nav{flex-wrap:nowrap}.nav button{font-size:12px;padding:9px 11px}}
 
-/* RUMO À FARDA 3.5 — identidade visual tática futurista */
-:root{color-scheme:dark;--bg:#090f0d;--card:#111b17;--ink:#edf4ee;--muted:#9aaba1;--green:#8fbf9e;--gold:#e3b85e;--line:#293a31;--soft:#1a2a21}
-html{scroll-behavior:smooth}
-body{background:radial-gradient(ellipse at 50% -15%,#1b3b2c 0,transparent 48%),linear-gradient(180deg,#0b1210 0%,#080d0b 100%);color:var(--ink);letter-spacing:.01em}
-header{position:relative;overflow:hidden;background:linear-gradient(112deg,rgba(7,18,13,.98),rgba(18,54,37,.96) 58%,rgba(12,29,22,.98));border-radius:0 0 26px 26px;border-bottom:1px solid #54745d;padding:30px 18px 27px;box-shadow:0 16px 42px #0008}
-header:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 22px,#ffffff08 23px 24px);opacity:.45;pointer-events:none}
-header:after{content:"";position:absolute;width:210px;height:210px;right:-65px;top:-105px;border:1px solid #d8b66a55;transform:rotate(45deg);box-shadow:0 0 0 18px #d8b66a0c,0 0 0 38px #d8b66a08;pointer-events:none}
-.top{position:relative;z-index:1;max-width:1080px}.eyebrow{color:#e8c77f;font-size:10px;letter-spacing:2.3px}.brand{font-size:clamp(28px,6vw,38px);letter-spacing:1.5px;font-weight:950;text-shadow:0 3px 18px #0008}.sub{color:#c5d8ca;font-size:13px}
-main{max-width:1080px;margin:22px auto;padding:0 15px 48px}.welcome{margin:18px 3px 19px}.welcome h2{font-size:22px;letter-spacing:.2px}.muted{color:var(--muted)}
-.grid{gap:11px}.stat,.panel,.tile{background:linear-gradient(145deg,#15221b,#101813);border:1px solid var(--line);border-radius:17px;box-shadow:0 8px 24px #0003}
-.stat{position:relative;overflow:hidden;padding:16px}.stat:after{content:"";position:absolute;right:-18px;top:-24px;width:70px;height:70px;border:1px solid #d6b35b33;transform:rotate(45deg)}.stat strong{color:#e8c46d;font-size:27px}.stat span{color:#aab9af}
-.panel{margin-top:14px;padding:17px}.panel h3{color:#f0f5ef;font-size:17px;letter-spacing:.2px}.section-head{align-items:center}
-button,.btn{border:1px solid #64866c;border-radius:10px;padding:11px 15px;background:linear-gradient(135deg,#28583d,#173b29);color:#f5fff6;font-weight:800;box-shadow:0 5px 14px #0003;transition:transform .16s ease,filter .16s ease,border-color .16s ease}
-button:hover,.btn:hover{filter:brightness(1.16);transform:translateY(-1px);border-color:#a4c6a7}
-button:active{transform:translateY(0)}.btn.secondary,button.secondary{background:#202e25;color:#d5e4d8;border-color:#394d40}button.gold{background:linear-gradient(135deg,#e8c675,#b98a35);color:#17170f;border-color:#f0d58c}
-.nav{gap:8px;margin:19px 0 14px;padding:5px 2px 9px;scrollbar-width:thin;scrollbar-color:#526c59 transparent}
-.nav button{background:#141e18;color:#b8c7bc;border:1px solid #2d3e33;border-radius:9px;box-shadow:none;font-size:12px}
-.nav button.active{background:linear-gradient(135deg,#d7b45e,#a77d31);color:#17170f;border-color:#f1d68e;box-shadow:0 4px 16px #c59c4433}
-.progress{height:10px;background:#26352c;border:1px solid #35483a}.progress i{background:linear-gradient(90deg,#799e78,#e3bd64);box-shadow:0 0 12px #d7b45e66}
-.task{border-color:#29382f}.day{background:#25372b;color:#e1c274;border:1px solid #405744}
-.subjects{gap:10px}.tile{background:linear-gradient(145deg,#19271f,#111a15);color:#edf4ee;min-height:92px;transition:transform .16s,border-color .16s,background .16s}.tile:hover{transform:translateY(-2px);border-color:#79977c;background:#203328}.tile small{color:#9eafa3}
-label{color:#dbe7dc}input,textarea,select{background:#0d1511;color:#edf4ee;border:1px solid #405246;border-radius:10px}input:focus,textarea:focus,select:focus{outline:2px solid #c6a14f66;border-color:#d4b45f}
-.question{border-color:#2a3b30}.option{background:#111c16;border-color:#35473a;color:#e3ece5}.option:has(input:checked){border-color:#c7a454;background:#263326}
-.feedback{background:#1d3024;border:1px solid #45664d;color:#e5efe6}.pill{background:#3b321e;color:#f0d18a;border:1px solid #76613a}
-#daysPicker label{background:#18251c;color:#dce9df}
-footer{color:#82958a}
-a{color:#e3c16f}
+/* RUMO À FARDA 3.6 — STEALTH / TITANIUM / SIGNAL RED */
+:root{color-scheme:dark;--bg:#080a0d;--card:#11151b;--ink:#f0f2f4;--muted:#9ba3ad;--green:#c7cbd1;--gold:#ef3340;--line:#2a3039;--soft:#1a2028}
+html{scroll-behavior:smooth;background:#080a0d}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#252b34 0%,#101319 38%,#080a0d 76%);background-attachment:fixed;color:#eef1f4;letter-spacing:.012em}
+header{position:relative;isolation:isolate;overflow:hidden;padding:34px 18px 30px;border-radius:0 0 24px 24px;border-bottom:1px solid #606975;background:linear-gradient(115deg,#050608 0%,#171c23 52%,#090b0f 100%);box-shadow:0 18px 50px #000b}
+header:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,transparent 0 68%,#ffffff08 68.2%,transparent 68.5%),repeating-linear-gradient(135deg,transparent 0 30px,#ffffff08 31px,#ffffff08 32px,transparent 33px 58px);opacity:.55}
+header:after{content:"";position:absolute;right:-60px;top:-120px;width:250px;height:250px;border:1px solid #ef334055;transform:rotate(45deg);box-shadow:0 0 0 16px #ef33400a,0 0 0 34px #ef334008,0 0 45px #ef334022;pointer-events:none}
+.top{position:relative;z-index:1;max-width:1080px;margin:auto}
+.eyebrow{display:inline-block;color:#ff5a64;font-size:10px;font-weight:900;letter-spacing:2.4px;text-transform:uppercase}
+.brand{font-size:clamp(30px,6vw,42px);font-weight:950;letter-spacing:2px;color:#f4f5f6;text-shadow:0 2px 24px #fff2}
+.sub{color:#aeb5be;font-size:13px;letter-spacing:.04em}
+main{max-width:1080px;margin:22px auto;padding:0 15px 50px}
+.welcome{margin:18px 3px 20px}.welcome h2{font-size:23px;letter-spacing:.01em;color:#f4f5f7}.muted{color:#9ba3ad!important}
+.grid{gap:12px}
+.stat,.panel,.tile{background:linear-gradient(145deg,#171c23 0%,#10141a 100%);border:1px solid #303741;border-radius:16px;box-shadow:0 10px 28px #0005}
+.stat{position:relative;overflow:hidden;padding:17px}.stat:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(180deg,#f04450,#8d1c28)}
+.stat:after{content:"";position:absolute;right:-22px;top:-30px;width:88px;height:88px;border:1px solid #cbd1d922;transform:rotate(45deg)}
+.stat strong{display:block;color:#f2f4f6;font-size:28px;font-weight:900}.stat span{color:#9da6b0;font-size:12px}
+.panel{margin-top:14px;padding:18px}.panel h2,.panel h3{color:#f1f3f5;letter-spacing:.015em}.panel h3{font-size:17px}
+.section-head{align-items:center}
+button,.btn{border:1px solid #ff5360;border-radius:9px;padding:11px 15px;background:linear-gradient(135deg,#e32b39,#9d1723);color:#fff;font-weight:850;letter-spacing:.02em;box-shadow:0 6px 18px #0006;transition:transform .16s ease,filter .16s ease,border-color .16s ease}
+button:hover,.btn:hover{filter:brightness(1.16);transform:translateY(-1px);border-color:#ff8b92}
+button:active{transform:translateY(0)}
+.btn.secondary,button.secondary{background:linear-gradient(135deg,#252b34,#171c23);color:#d9dee4;border-color:#515b67;box-shadow:none}
+button.gold{background:linear-gradient(135deg,#d9dde2,#929aa4);color:#101318;border-color:#e9edf1}
+.nav{display:flex;gap:8px;overflow:auto;margin:20px 0 15px;padding:6px 2px 10px;scrollbar-width:thin;scrollbar-color:#59616c transparent}
+.nav button{white-space:nowrap;background:#151a21;color:#b9c0c9;border:1px solid #343b46;border-radius:8px;box-shadow:none;font-size:12px}
+.nav button.active{background:linear-gradient(135deg,#e32b39,#a51a26);color:#fff;border-color:#ff5965;box-shadow:0 4px 18px #e32b3938}
+.progress{height:9px;background:#282e37;border:1px solid #3a424e;border-radius:20px;overflow:hidden}
+.progress i{background:linear-gradient(90deg,#9ca5b0,#f04450);box-shadow:0 0 13px #ef334066}
+.task{border-color:#303741}.day{background:#252b34;color:#f0f2f4;border:1px solid #4a535f;border-radius:8px}
+.subjects{gap:11px}
+.tile{background:linear-gradient(145deg,#1a2028,#10141a);color:#eef1f4;min-height:94px;transition:transform .16s,border-color .16s,background .16s}
+.tile:hover{transform:translateY(-2px);border-color:#e04450;background:linear-gradient(145deg,#242a33,#141920)}
+.tile small{color:#9ba3ad}
+label{color:#d6dbe1}
+input,textarea,select{background:#0c1015;color:#eef1f4;border:1px solid #3b444f;border-radius:9px}
+input:focus,textarea:focus,select:focus{outline:2px solid #ef334055;border-color:#ef5963}
+.question{border-color:#303741}.option{background:#141920;border:1px solid #353d48;color:#e4e8ed;border-radius:9px}
+.option:has(input:checked){border-color:#ef4854;background:#29191e}
+.feedback{background:#1c222b;border:1px solid #4a535f;color:#e7ebef}
+.pill{background:#2a1b20;color:#ff858d;border:1px solid #77313a;padding:4px 9px}
+#daysPicker label{background:#171d24;color:#d8dde3;border:1px solid #343c47}
+details{border-bottom:1px solid #303741;padding:10px 0}summary{cursor:pointer;color:#f0f2f4}
+footer{color:#7f8995}
+a{color:#ff727c}
+.tab .panel{backdrop-filter:blur(8px)}
 @media(min-width:650px){.grid{grid-template-columns:repeat(4,1fr)}.subjects{grid-template-columns:repeat(4,1fr)}}
-@media(max-width:480px){header{padding:25px 17px 23px}.brand{font-size:29px}.nav{margin-top:15px}.panel{padding:15px}.stat{padding:13px}.stat strong{font-size:24px}}
+@media(max-width:480px){header{padding:27px 17px 25px}.brand{font-size:30px}.nav{margin-top:15px}.panel{padding:15px}.stat{padding:14px}.stat strong{font-size:25px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
 </style>
@@ -119,7 +139,7 @@ a{color:#e3c16f}
   <div class="panel"><h3>Preparação física — em desenvolvimento</h3><p class="muted">Futuramente: planos de TAF por carreira, estado, cargo e edital, com metas de corrida, força, resistência e acompanhamento. Os índices serão configurados conforme o edital oficial de cada seleção.</p><span class="pill">Próxima expansão</span></div>
  <div class="panel"><h3>Perfil de concurso</h3><label>Minha carreira</label><select id="career"><option>CFO CBMERJ — Oficial Combatente</option><option>Polícia Federal — trilha geral</option><option>Polícia Civil — trilha geral</option><option>Outro concurso policial</option></select><p class="muted">A seleção de carreira será usada para personalizar matérias e metas nas próximas atualizações.</p><button class="secondary" onclick="saveCareer()">Salvar carreira</button></div>
 </section>
-<footer>Rumo à Farda • Versão 3.4 • Projeto independente • Seus registros ficam neste navegador.</footer>
+<footer>Rumo à Farda • Versão 3.6 • Projeto independente • Seus registros ficam neste navegador.</footer>
 </main>
 
 <section id="carreira" class="tab hidden">

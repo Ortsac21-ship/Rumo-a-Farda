@@ -1,21 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rumo à Farda">
 <defs>
- <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b5"/><stop offset=".34" stop-color="#e2bf67"/><stop offset=".7" stop-color="#9b702d"/><stop offset="1" stop-color="#f5df9c"/></linearGradient>
- <linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dce5e9"/><stop offset=".5" stop-color="#657782"/><stop offset="1" stop-color="#263640"/></linearGradient>
- <linearGradient id="c" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1c303a"/><stop offset="1" stop-color="#070d12"/></linearGradient>
- <filter id="f" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="8"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".6"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b2"/><stop offset=".28" stop-color="#e6c66d"/><stop offset=".62" stop-color="#9a6d25"/><stop offset="1" stop-color="#f8e3a0"/></linearGradient>
+ <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#edf2f3"/><stop offset=".45" stop-color="#7e9098"/><stop offset="1" stop-color="#253640"/></linearGradient>
+ <linearGradient id="carbon" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b2c35"/><stop offset="1" stop-color="#060b0f"/></linearGradient>
+ <pattern id="weave" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M0 0h6v6H0zM6 6h6v6H6z" fill="#fff" opacity=".035"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="9"/><feOffset dy="7"/><feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<rect width="512" height="512" rx="104" fill="#060b0f"/><rect x="12" y="12" width="488" height="488" rx="94" fill="url(#c)" stroke="url(#g)" stroke-width="7"/>
-<path d="M256 48 430 119 407 310Q389 424 256 469 123 424 105 310L82 119Z" fill="#0b151b" stroke="url(#s)" stroke-width="7" filter="url(#f)"/>
-<path d="M256 68 408 131 388 302Q370 400 256 448 142 400 124 302L104 131Z" fill="none" stroke="#d7b765" stroke-width="2" opacity=".85"/>
-<path d="M256 88 274 119 309 125 284 150 290 184 256 168 222 184 228 150 203 125 238 119Z" fill="url(#g)"/>
-<!-- capacete tático estilizado -->
-<path d="M157 265Q151 170 256 143Q361 170 355 265L333 283H179Z" fill="#263943" stroke="url(#s)" stroke-width="8"/>
-<path d="M143 250Q256 214 369 250L358 281Q256 248 154 281Z" fill="url(#s)" stroke="url(#g)" stroke-width="4"/>
-<path d="M202 190Q256 163 310 190L322 232H190Z" fill="#111d24" stroke="#82929a" stroke-width="4"/>
-<path d="M218 201H294L305 232H207Z" fill="#070c10" stroke="#d7b765" stroke-width="4"/>
-<path d="M181 286 256 320 331 286 318 355 256 389 194 355Z" fill="#0b4b32" stroke="url(#g)" stroke-width="4"/>
-<path d="M256 301 303 326 256 352 209 326Z" fill="#e4c05f"/><circle cx="256" cy="326" r="19" fill="#174c70" stroke="#f3df9e" stroke-width="2"/>
-<path d="M233 322Q256 311 279 322" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
-<path d="M175 405H337" stroke="#7b8a91" stroke-width="2" opacity=".7"/><text x="256" y="439" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="900" letter-spacing="8" fill="url(#g)">RF</text>
+<rect width="512" height="512" rx="104" fill="#05090c"/>
+<rect x="10" y="10" width="492" height="492" rx="94" fill="url(#carbon)" stroke="url(#gold)" stroke-width="7"/>
+<rect x="22" y="22" width="468" height="468" rx="84" fill="url(#weave)"/>
+<path d="M256 43 435 116 411 323Q390 430 256 472 122 430 101 323L77 116Z" fill="#0b151b" stroke="url(#steel)" stroke-width="8" filter="url(#shadow)"/>
+<path d="M256 62 414 128 393 315Q373 409 256 450 139 409 119 315L98 128Z" fill="none" stroke="url(#gold)" stroke-width="3"/>
+<path d="M256 79 274 112 311 118 284 145 290 183 256 165 222 183 228 145 201 118 238 112Z" fill="url(#gold)"/>
+<path d="M151 270Q145 165 256 139Q367 165 361 270L339 291H173Z" fill="#263a44" stroke="url(#steel)" stroke-width="9"/>
+<path d="M134 252Q256 211 378 252L366 289Q256 253 146 289Z" fill="url(#steel)" stroke="url(#gold)" stroke-width="5"/>
+<path d="M195 191Q256 162 317 191L329 235H183Z" fill="#0b1318" stroke="#83949b" stroke-width="4"/>
+<path d="M213 203H299L309 235H203Z" fill="#050a0e" stroke="url(#gold)" stroke-width="4"/>
+<path d="M177 298 256 333 335 298 319 373 256 408 193 373Z" fill="#0c5a39" stroke="url(#gold)" stroke-width="5"/>
+<path d="M256 306 307 337 256 367 205 337Z" fill="#e6c45e"/>
+<circle cx="256" cy="337" r="21" fill="#174b73" stroke="#f4dfa0" stroke-width="3"/>
+<path d="M231 331Q256 319 281 331M236 341Q256 334 276 341" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+<path d="M160 408Q256 465 352 408" fill="none" stroke="url(#gold)" stroke-width="7"/>
+<text x="256" y="454" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="900" letter-spacing="10" fill="url(#gold)">RF</text>
 </svg>

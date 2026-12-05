@@ -3,7 +3,7 @@
 (()=>{
  const cfg=window.RF_SUPABASE_CONFIG||{};
  const ready=!!(cfg.url&&cfg.anonKey&&window.supabase?.createClient);
- const KEYS=()=>Object.keys(localStorage).filter(k=>k==='rumoFarda'||k.startsWith('rf_v3_'));
+ const KEYS=()=>Object.keys(localStorage).filter(k=>k==='rumoFarda'||k==='rf_bancas_v1'||k.startsWith('rf_v3_'));
  let client=null,user=null,busy=false;
  const el=(tag,attrs={},txt='')=>{const n=document.createElement(tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(txt)n.textContent=txt;return n};
  function addStyles(){const st=el('style');st.textContent=`

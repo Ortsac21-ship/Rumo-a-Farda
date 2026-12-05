@@ -311,6 +311,94 @@ footer{font-size:9px!important;letter-spacing:1px!important;text-transform:upper
 @media(max-width:600px){main{width:calc(100% - 22px)!important;padding-left:0!important;padding-right:0!important}.nav{top:0;margin-left:-1px!important;margin-right:-1px!important}.nav button{font-size:8px!important;padding:9px 10px!important}.subjects{grid-template-columns:repeat(2,minmax(0,1fr))!important}.tab .panel{padding:15px!important}.tab>.panel:first-child>h2,.tab>.panel:first-child>h3{font-size:20px!important}.question{padding:12px 0!important}}
 @media(prefers-reduced-motion:reduce){.tab{animation:none!important}}
 
+
+/* RUMO À FARDA 5.0 — OPERAÇÕES / IDENTIDADE DE ELITE */
+:root{--rf-black:#070b0e;--rf-carbon:#0c1319;--rf-panel:#111c24;--rf-panel-hi:#192832;--rf-edge:#3b4c55;--rf-gold:#d9b45d;--rf-gold-bright:#f5dc91;--rf-green:#27744c;--rf-blue:#28527a}
+html{background:var(--rf-black)!important}
+body{
+ background:
+  radial-gradient(ellipse at 12% 14%,#1e684020 0,transparent 30%),
+  radial-gradient(ellipse at 88% 32%,#c59a3820 0,transparent 28%),
+  linear-gradient(145deg,#060a0d 0%,#101a21 48%,#070b0f 100%)!important;
+ background-attachment:fixed!important;
+}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.16;background:repeating-linear-gradient(135deg,transparent 0 42px,#c5a65b12 43px,#c5a65b12 44px,transparent 45px 86px)}
+.rf-header{padding-top:18px!important;background:linear-gradient(110deg,#05090c 0%,#14232b 52%,#09110f 100%)!important;border-bottom:1px solid #8f743c66!important}
+.rf-brand-lockup .brand-mark{width:72px!important;height:72px!important;filter:drop-shadow(0 0 13px #d7b76555)!important}
+.rf-brand-lockup .brand{font-size:clamp(26px,4.8vw,38px)!important;letter-spacing:.1em!important;text-shadow:0 2px 20px #000!important}
+.rf-brand-lockup .brand span{color:var(--rf-gold-bright)!important}
+.rf-header-meta{font-weight:800!important;letter-spacing:1.3px!important}
+.rf-live-dot{background:#43a66e!important;box-shadow:0 0 12px #43a66e!important}
+.rf-header-rule{height:4px!important;grid-template-columns:1fr 1.7fr 1fr!important;gap:0!important}
+.rf-command{
+ min-height:270px!important;padding:36px 38px!important;border:1px solid #77643d!important;border-radius:5px 22px 5px 22px!important;
+ background:linear-gradient(105deg,#17252d 0%,#101920 56%,#0b1218 100%)!important;
+ box-shadow:0 22px 55px #000a,inset 0 1px #ffffff18!important;
+}
+.rf-command:before{background:linear-gradient(90deg,#ffffff08 1px,transparent 1px),linear-gradient(#ffffff07 1px,transparent 1px)!important;background-size:28px 28px!important;mask-image:linear-gradient(90deg,#000,transparent 94%)!important}
+.rf-command:after{right:13%!important;top:-155px!important;width:410px!important;height:410px!important;border-color:#d7b76530!important;box-shadow:0 0 0 22px #d7b7650a,0 0 0 46px #d7b76508,0 0 75px #d7b7650c!important}
+.rf-command-copy{position:relative;z-index:2}
+.rf-kicker{color:#e4c779!important;font-size:9px!important;letter-spacing:2.2px!important}
+.rf-command h1{font-size:clamp(32px,5.2vw,48px)!important;max-width:650px;letter-spacing:-.045em!important;text-shadow:0 4px 20px #0009}
+.rf-command-copy p{font-size:15px!important;color:#c1cbd1!important}
+.rf-command-tags span{background:#080e13a8!important;border-color:#6c6249!important;color:#e8dfc4!important;letter-spacing:1.2px!important}
+.rf-command-emblem{width:190px!important;height:190px!important;flex-basis:190px!important;border:1px solid #d8b86677!important;background:radial-gradient(circle,#d1ad5b24,transparent 70%)!important;box-shadow:inset 0 0 38px #d1ad5b17,0 0 42px #0008!important}
+.rf-command-emblem img{width:158px!important;height:158px!important;filter:drop-shadow(0 10px 24px #000c)!important}
+.rf-command-index{color:#f0d58c!important}
+.rf-section-label{margin-top:27px!important}
+.rf-section-label>span{font-family:Georgia,serif!important;font-size:24px!important;color:#e3c36e!important}
+.rf-section-label b{font-size:10px!important;letter-spacing:2px!important}
+.rf-stat{border-radius:5px 13px 5px 13px!important;background:linear-gradient(145deg,#1b2a33,#101920 70%,#0b1217)!important;border-color:#46545b!important;box-shadow:0 14px 28px #0007,inset 0 1px #ffffff12!important}
+.rf-stat:before{width:3px!important;background:linear-gradient(#f4dc94,#a77a2d)!important}
+.rf-stat strong{font-size:32px!important;color:#fff!important}
+.rf-stat-icon{color:#e6c36c!important}
+.rf-dashboard .panel{border-radius:5px 14px 5px 14px!important;background:linear-gradient(145deg,#1a2932,#101920)!important;border-color:#45545e!important}
+.rf-card-heading h3{font-size:20px!important}
+.rf-week-mark{font-family:Georgia,serif!important;color:#e2c16b!important}
+.rf-primary-action{border-radius:3px 10px 3px 10px!important;min-height:48px!important;box-shadow:0 8px 22px #0008,inset 0 1px #fff9!important}
+.rf-principle{border-left:3px solid #d2ae5b!important;background:linear-gradient(100deg,#192a30,#10191f)!important}
+.rf-principle-seal{border-color:#a88b4b!important;color:#e5c977!important}
+.rf-launch-section{margin-top:28px}
+.rf-launch-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.rf-launch-card{
+ position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;
+ min-height:142px;padding:17px!important;border:1px solid #46545d!important;border-radius:5px 13px 5px 13px!important;
+ background:linear-gradient(145deg,#1a2932,#0e171e)!important;color:#f1f3f3!important;
+ box-shadow:0 12px 24px #0007,inset 0 1px #ffffff12!important;overflow:hidden;
+}
+.rf-launch-card:before{content:"";position:absolute;right:-26px;top:-28px;width:92px;height:92px;border:1px solid #d7b76528;transform:rotate(45deg)}
+.rf-launch-card:hover{border-color:#d9b765!important;transform:translateY(-3px);filter:brightness(1.12)}
+.rf-launch-icon{font-size:25px;color:#e6c875!important;line-height:1}
+.rf-launch-card b{font-size:9px;letter-spacing:1.1px;color:#f0d993!important}
+.rf-launch-card small{font-size:11px;color:#aab7be!important;text-transform:none;letter-spacing:0}
+.rf-launch-arrow{position:absolute;right:15px;bottom:13px;color:#d8b765;font-size:17px}
+.nav{border-bottom-color:#6c5a36!important}
+.nav button{border-radius:4px 9px 4px 9px!important}
+.nav button.active{box-shadow:0 5px 20px #c39a3d44!important}
+.panel,.tile{box-shadow:0 13px 30px #0006,inset 0 1px #ffffff0a!important}
+.tile{border-radius:5px 12px 5px 12px!important}
+button,.btn{border-radius:4px 9px 4px 9px!important}
+.pill{border-radius:3px 8px 3px 8px!important}
+.progress{border-radius:3px!important}
+.progress i{border-radius:3px!important}
+footer{color:#8d9aa2!important;border-top-color:#4a555a!important}
+@media(max-width:850px){.rf-launch-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+ .rf-header{padding-top:14px!important}
+ .rf-brand-lockup .brand-mark{width:58px!important;height:58px!important;flex-basis:58px!important}
+ .rf-brand-lockup .brand{font-size:24px!important}
+ .rf-command{min-height:222px!important;padding:25px 19px!important}
+ .rf-command h1{font-size:30px!important;max-width:270px}
+ .rf-command-copy p{max-width:255px;font-size:12px!important}
+ .rf-command-emblem{width:124px!important;height:124px!important;right:-17px!important;top:42px!important;opacity:.72!important}
+ .rf-command-emblem img{width:102px!important;height:102px!important}
+ .rf-command-index{right:12px!important;bottom:8px!important}
+ .rf-launch-grid{gap:8px}
+ .rf-launch-card{min-height:128px;padding:13px!important}
+ .rf-launch-card b{font-size:8px}
+}
+@media(prefers-reduced-motion:reduce){.rf-launch-card{transition:none!important}}
+
 </style>
 </head>
 <body>
@@ -343,6 +431,15 @@ footer{font-size:9px!important;letter-spacing:1px!important;text-transform:upper
  <div class="rf-dashboard-grid">
   <div class="panel rf-mission-panel"><div class="rf-card-heading"><div><span class="rf-kicker">02 / ORDEM DO DIA</span><h3>Missão de hoje</h3></div><span class="pill">15–20 MIN</span></div><div id="todayTask"></div><button class="rf-primary-action" onclick="startToday()">INICIAR MISSÃO <span>→</span></button></div>
   <div class="panel rf-week-panel"><div class="rf-card-heading"><div><span class="rf-kicker">03 / REGULARIDADE</span><h3>Primeira semana</h3></div><span class="rf-week-mark">07</span></div><div id="weekList"></div><div class="progress"><i id="weekBar"></i></div><small class="muted" id="weekText">0 de 7 dias concluídos</small></div>
+ </div>
+ <div class="rf-launch-section">
+  <div class="rf-section-label"><span>04</span><div><b>ACESSO OPERACIONAL</b><small>Entre direto na próxima etapa da sua preparação</small></div><i></i></div>
+  <div class="rf-launch-grid">
+   <button class="rf-launch-card" onclick="go('estudar')"><span class="rf-launch-icon">▤</span><b>BASE DE ESTUDOS</b><small>Aulas e disciplinas</small><span class="rf-launch-arrow">↗</span></button>
+   <button class="rf-launch-card" onclick="go('questoes')"><span class="rf-launch-icon">◎</span><b>CENTRO DE QUESTÕES</b><small>Treino e desempenho</small><span class="rf-launch-arrow">↗</span></button>
+   <button class="rf-launch-card" onclick="go('editais')"><span class="rf-launch-icon">⌑</span><b>INTELIGÊNCIA DE EDITAIS</b><small>Fontes oficiais e seleções</small><span class="rf-launch-arrow">↗</span></button>
+   <button class="rf-launch-card" onclick="go('taf')"><span class="rf-launch-icon">⚑</span><b>PREPARAÇÃO TAF</b><small>Condicionamento e registros</small><span class="rf-launch-arrow">↗</span></button>
+  </div>
  </div>
  <div class="panel rf-principle"><div class="rf-principle-mark">“</div><div><span class="rf-kicker">DIRETRIZ DO GUERREIRO</span><h3>Disciplina antes da intensidade.</h3><p class="muted">Faça o possível hoje, sem transformar o estudo em peso. Se perder um dia, retome no seguinte. A evolução é construída na constância.</p></div><div class="rf-principle-seal">HONRA<br><b>&</b><br>DISCIPLINA</div></div>
 </section>

@@ -47,6 +47,6 @@
  function renderPerformance(){const a=db.attempts,total=a.reduce((n,x)=>n+x.total,0),correct=a.reduce((n,x)=>n+x.correct,0);$("ibPerformance").innerHTML=a.length?"<p><b>"+a.length+" treino(s)</b> • "+correct+"/"+total+" acertos • "+Math.round(correct/total*100)+"% de aproveitamento</p><div class='progress'><i style='width:"+Math.round(correct/total*100)+"%'></i></div><p class='muted'>Os resultados são deste módulo e deste dispositivo. Ainda não representam uma previsão de aprovação.</p>":"<p class='muted'>Conclua um treino para começar a acompanhar seus resultados.</p>"}
  function renderAll(){renderProfile();renderPlan();renderSources();renderPerformance()}
  document.querySelectorAll('.nav button[data-tab="bancas"]').forEach(b=>b.addEventListener("click",renderAll));
- $("ibBoard").addEventListener("change",renderProfile);$("ibBoardStatus").addEventListener("change",renderProfile);
+ $("ibBoard").addEventListener("change",()=>{const b=$("ibBoard").value;if(b==="Cebraspe"||b==="Quadrix")$("ibFormat").value="certo-errado";else if(b==="FGV")$("ibFormat").value="situacao";else $("ibFormat").value="misto";renderProfile()});$("ibBoardStatus").addEventListener("change",renderProfile);
  if(db.exam)window.ibLoadExam();else renderAll();
 })();

@@ -81,6 +81,105 @@ header .top{padding-left:82px;min-height:76px}
 header .eyebrow{max-width:100%;line-height:1.5}
 @media(max-width:480px){header .top{padding-left:66px;min-height:64px}.brand-mark{width:54px;height:54px}}
 
+
+/* RUMO À FARDA — IDENTIDADE OFICIAL: BRASIL / FORÇA / AÇO */
+:root{
+ --bg:#090d11!important;--card:#111820!important;--ink:#edf1f4!important;
+ --muted:#a4afb9!important;--green:#d6ad4b!important;--gold:#e5bd59!important;
+ --line:#34414c!important;--soft:#1a242d!important;
+ color-scheme:dark;
+}
+html,body{background:#090d11!important;color:#edf1f4!important}
+body{
+ background:
+  radial-gradient(ellipse at 86% 8%,#173b3029 0,transparent 34%),
+  radial-gradient(ellipse at 8% 36%,#b58a3010 0,transparent 34%),
+  repeating-linear-gradient(132deg,#ffffff04 0 1px,transparent 1px 7px),
+  linear-gradient(145deg,#080b0e,#111820 54%,#080c10)!important;
+}
+header{
+ position:relative;isolation:isolate;overflow:hidden;
+ background:linear-gradient(112deg,#05080b 0%,#121b22 56%,#08100e 100%)!important;
+ border-bottom:1px solid #a9853b88;border-radius:0 0 18px 18px!important;
+ box-shadow:0 18px 42px #0009,inset 0 -1px #ffffff12;
+}
+header:before{
+ content:"";position:absolute;z-index:-1;right:-18px;top:-78px;width:min(58vw,390px);height:430px;
+ background:url('insignia-brasil.svg') center/contain no-repeat;
+ opacity:.23;filter:drop-shadow(0 0 22px #c79d4640);pointer-events:none;
+}
+header:after{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:3px;
+ background:linear-gradient(90deg,transparent,#1b754c 18%,#d8b34e 50%,#1d4774 82%,transparent)!important;
+ box-shadow:0 0 18px #d2ad4b55;pointer-events:none}
+header .top{position:relative;z-index:1}
+.brand{color:#f3f5f6!important;text-transform:uppercase;letter-spacing:.09em!important;
+ text-shadow:0 2px 18px #000!important;font-weight:950!important}
+.eyebrow{color:#e7c46e!important;letter-spacing:.22em!important}
+.sub{color:#c1cbd3!important}
+.brand-mark{filter:drop-shadow(0 0 10px #d3ad5740)!important}
+main{max-width:1120px!important}
+.welcome h2,.panel h2,.panel h3,.section-head,.tab h2,.tab h3{color:#f2f5f7!important}
+.muted,small,footer{color:#a4afb9!important}
+.stat,.panel,.tile{
+ background:linear-gradient(145deg,#18222b 0%,#10171e 58%,#0c1218 100%)!important;
+ border:1px solid #3a4854!important;border-radius:13px!important;
+ box-shadow:0 12px 28px #0007,inset 0 1px #ffffff0b!important;
+}
+.stat{overflow:hidden;position:relative}
+.stat:before{background:linear-gradient(180deg,#e9c76e,#92702d)!important}
+.stat:after{border-color:#d6b35b26!important}
+.stat strong{color:#f6f7f8!important}
+.stat span{color:#aab5bf!important}
+.panel{padding:18px!important}
+.tile{color:#f0f3f5!important}
+.tile:hover{border-color:#c5a24e!important;background:linear-gradient(145deg,#202d37,#111a21)!important}
+.tile small{color:#aab5bf!important}
+button,.btn{
+ color:#101419!important;background:linear-gradient(135deg,#f0d27e,#b88a32)!important;
+ border:1px solid #f5df9c!important;border-radius:8px!important;font-weight:900!important;
+ letter-spacing:.035em;box-shadow:0 7px 18px #0007,inset 0 1px #fff8!important;
+}
+button:hover,.btn:hover{filter:brightness(1.08)!important;transform:translateY(-1px)}
+.btn.secondary,button.secondary{
+ background:linear-gradient(145deg,#27333e,#151e26)!important;color:#e2e8ed!important;
+ border-color:#52616d!important;box-shadow:inset 0 1px #ffffff0b!important
+}
+button.gold{background:linear-gradient(135deg,#e8c76d,#9c712b)!important;color:#101419!important}
+.nav button{
+ background:linear-gradient(145deg,#18222b,#0d141a)!important;color:#b9c4cd!important;
+ border:1px solid #3a4854!important;border-radius:7px!important;box-shadow:none!important
+}
+.nav button.active{
+ background:linear-gradient(135deg,#e6c46d,#a87c31)!important;color:#111820!important;
+ border-color:#f0d990!important;box-shadow:0 5px 18px #c49a3b30!important
+}
+.progress{background:#26323c!important;border:1px solid #45515c!important}
+.progress i{background:linear-gradient(90deg,#1e754d,#d5b04f)!important;box-shadow:0 0 12px #d4ad4c55}
+.task,.question{background:#111a21!important;border-color:#3a4854!important;color:#edf1f4!important}
+.day{background:#26333e!important;color:#f1f4f6!important;border-color:#52616d!important}
+input,textarea,select{
+ background:#0b1117!important;color:#eef2f5!important;border:1px solid #46535e!important;border-radius:8px!important
+}
+input:focus,textarea:focus,select:focus{outline:2px solid #d7b45a55!important;border-color:#d7b45a!important}
+label{color:#dce3e8!important}
+.option{background:#17212a!important;border:1px solid #3d4a55!important;color:#e5ebef!important}
+.option:has(input:checked){border-color:#d4ae53!important;background:#2c281d!important}
+.feedback{background:#1b2a24!important;border:1px solid #4a765f!important;color:#e5f0e9!important}
+.pill{background:#30291a!important;color:#f0d17b!important;border:1px solid #80652f!important}
+#daysPicker label{background:#17212a!important;color:#e1e8ed!important;border:1px solid #3d4a55!important}
+details{border-bottom:1px solid #34414c!important}
+summary{color:#f0f3f5!important}
+a{color:#e8c76d!important}
+footer{border-top:1px solid #34414c!important}
+.tab .panel{backdrop-filter:blur(10px)}
+@media(max-width:600px){
+ header{padding:23px 15px 22px!important}
+ header:before{right:-70px;top:-48px;width:290px;height:330px;opacity:.17}
+ .brand{font-size:27px!important}
+ .panel{padding:15px!important}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
 </style>
 </head>
 <body>

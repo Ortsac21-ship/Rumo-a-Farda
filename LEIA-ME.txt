@@ -1,25 +1,63 @@
-RUMO À FARDA 2.1 — ATUALIZAÇÃO
+RUMO À FARDA — VERSÃO 3.2 (REPOSITÓRIO DE TESTE)
 
-Conteúdo desta atualização:
-- Avaliações específicas de 10 questões para as oito aulas introdutórias do aplicativo.
-- Correção comentada em cada questão.
-- A avaliação exige resposta a todas as questões antes de finalizar.
-- Corrigido o tratamento do resultado para não recorrer indevidamente ao banco de Química quando outra aula não tivesse banco.
-- Cache do service worker atualizado para evitar manter a versão anterior.
-- Informações transparentes sobre os recursos ainda dependentes de configuração externa.
+O QUE ESTÁ IMPLEMENTADO NESTA VERSÃO
+- Aplicação web responsiva, com instalação PWA e cache básico para uso offline após o primeiro carregamento.
+- Painel inicial, rotina semanal e missão de estudo.
+- Biblioteca com oito aulas introdutórias.
+- Oito avaliações específicas, com 10 questões cada e correção comentada.
+- Treino geral com 10 questões, correção e prevenção de pontuação duplicada.
+- Diário de estudos, histórico e estatísticas locais.
+- Plano configurável por dias, duração e horário preferido.
+- Progressão por pontos, patentes simbólicas e insígnias.
+- Escolha de carreira/estado/cargo salva localmente.
+- Personal TAF com cronômetros independentes e histórico local.
+- Confraria em modo local: rascunhos/publicações neste aparelho, preferência de privacidade local e exclusão de publicações.
+- Inteligência de Editais: central filtrável de 17 fontes oficiais para RJ, SP, MG, DF e carreiras federais, organizada por estado e área.
+- Exportação e importação de backup JSON com validação básica.
 
-IMPORTANTE — CONTAS E SINCRONIZAÇÃO:
-Esta atualização NÃO cria cadastro/login nem sincroniza dados entre aparelhos. Isso exige criar e configurar um backend (por exemplo, Supabase ou Firebase), políticas de segurança e autenticação. Nenhuma credencial foi inventada ou embutida no aplicativo.
+INTELIGÊNCIA DE EDITAIS — COBERTURA INICIAL
+- A central reúne links oficiais para CBMERJ, PMERJ/Transparência RJ, PMESP, PCSP, portais estaduais de SP e MG, CBMMG, PMMG, PCMG, PCDF/GDF, PMDF, CBMDF, SEAPE/DF e Polícia Federal.
+- O painel separa edital publicado, portal institucional e informação de planejamento. Um edital publicado não significa necessariamente inscrição aberta.
+- A curadoria inicial foi conferida em 05/12/2026. Os links abrem fontes oficiais; o usuário deve conferir retificações e atualizações no órgão responsável.
+- Não há rastreamento automático em segundo plano, leitura automática de PDFs, extração automática de matérias, previsão de editais ou notificações de novos concursos nesta versão.
+- Os dados específicos de cada edital (disciplinas, pesos, requisitos, etapas, TAF, provas e gabaritos) ainda precisam ser extraídos e validados edital por edital antes de alimentar cursos e simulados.
 
-IMPORTANTE — NOTIFICAÇÕES:
-O lembrete continua funcionando enquanto o app estiver aberto e o navegador permitir a execução. Push confiável com o app fechado exige serviço externo, chaves de push e configuração do servidor. Esta atualização não afirma que isso já está ativo.
+LIMITAÇÕES IMPORTANTES
+- Esta versão NÃO é uma rede social multiusuário. Publicações e preferências da Confraria não são transmitidas a outras pessoas.
+- Não há autenticação, sincronização entre aparelhos, seguidores reais, bloqueio, denúncia ou feed compartilhado. Isso requer backend, banco de dados, regras de acesso e testes de segurança.
+- A seleção de carreira é guardada localmente, mas a central ainda não contém curadoria completa de editais, provas, gabaritos, requisitos, matérias e índices de TAF para todas as instituições brasileiras.
+- Não há previsão automática de editais. Não tratar estimativas como informação oficial.
+- O Personal TAF registra tempos e resultados, mas não prescreve treinamento nem valida índices oficiais.
+- Notificações dependem do navegador e do aplicativo permanecer aberto; push em segundo plano não está configurado.
+- Os dados ficam no armazenamento local do navegador. Limpar dados do site pode apagá-los. Exporte backups periodicamente.
+- A frase sobre boas práticas americanas não representa certificação nem conformidade automática com leis dos EUA. O projeto deve observar a LGPD e receber revisão jurídica/técnica antes de uso público.
 
-COMO ATUALIZAR:
-1. Faça backup dos seus dados no app (Plano > Exportar meus dados).
-2. Extraia este ZIP.
-3. No GitHub, abra o repositório e escolha ... > Carregar arquivo.
-4. Envie index.html, manifest.json, sw.js e LEIA-ME.txt para a raiz.
-5. Confirme as alterações no branch principal.
-6. Abra o site e atualize a página. Se necessário, feche e reabra o navegador.
+PUBLICAÇÃO
+- Este é o repositório de TESTE: Rumo-a-Farda-v3-teste.
+- Não copiar para o repositório de produção sem autorização específica e testes.
+- Depois de atualizar o código, o GitHub Pages pode levar alguns instantes para publicar.
+- Para evitar arquivos antigos em cache, feche e reabra o app ou atualize a página. O service worker usa cache versionado.
 
-Os dados existentes ficam no armazenamento local do navegador. Ainda assim, faça backup antes de atualizar.
+
+
+VERSÃO 3.2
+- Incluída a central regional de Inteligência de Editais, com filtros por RJ, SP, MG, DF e Nacional, e por área de carreira.
+- A central usa fontes oficiais e apresenta o status com cautela; não substitui a leitura do edital e não promete monitoramento automático.
+
+
+VERSÃO 3.3 — AMPLIAÇÃO DE CARREIRAS
+- Cobertura por estado limitada a RJ, SP, MG e DF para carreiras estaduais.
+- Inclusão das Polícias Militares, Polícias Civis, Polícias Penais e Corpos de Bombeiros Militares desses quatro entes, com links institucionais de acompanhamento.
+- Inclusão das Forças Armadas: Exército Brasileiro, Marinha do Brasil e Força Aérea Brasileira.
+- Inclusão da Força Nacional de Segurança Pública, com aviso de que a mobilização não é concurso público comum aberto a qualquer pessoa; depende de elegibilidade, indicação/mobilização institucional e processo definido pelo MJSP.
+- Incluída a Polícia Rodoviária Federal e mantida a Polícia Federal na abrangência nacional.
+- Os links são portas de entrada oficiais, não confirmação de edital aberto. Situação, requisitos, etapas e prazos devem ser confirmados no edital vigente.
+
+
+VERSÃO 3.4 — TRILHA CFO CBMERJ
+- Incluído painel específico de preparação CFO CBMERJ baseado no edital oficial de referência 2026 e Anexo II.
+- Mapa resumido do conteúdo programático: Biologia, Física, Geografia, História, Inglês/Espanhol, Português/Literatura, Matemática, Química e Redação.
+- Registrada a estrutura da prova acadêmica e as etapas eliminatórias, incluindo índices do TAF e provas do Teste de Habilidades Específicas conforme o edital 2026.
+- Incluído diagnóstico autoral de 10 questões sobre as regras do edital; não são questões oficiais da UERJ.
+- O concurso CFO/2026 já teve etapas e resultados publicados; a trilha é referência de estudo, não anúncio de inscrições abertas nem garantia de regras para futuro edital.
+- Limite: este painel é o mapa inicial do programa, não uma coleção completa de aulas por tópico. As aulas aprofundadas e seus bancos individuais de 10 questões serão adicionados progressivamente.

@@ -1,0 +1,43 @@
+/* Rumo à Farda — conta e sincronização privada
+   Requer supabase-config.js preenchido com URL e chave anon/public. */
+(()=>{
+ const cfg=window.RF_SUPABASE_CONFIG||{};
+ const ready=!!(cfg.url&&cfg.anonKey&&window.supabase?.createClient);
+ const KEYS=()=>Object.keys(localStorage).filter(k=>k==='rumoFarda'||k.startsWith('rf_v3_'));
+ let client=null,user=null,busy=false;
+ const el=(tag,attrs={},txt='')=>{const n=document.createElement(tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(txt)n.textContent=txt;return n};
+ function addStyles(){const st=el('style');st.textContent=`
+ #rfAccountBtn{position:fixed;right:14px;bottom:16px;z-index:9998;background:#c6a45b;color:#10151b;border:1px solid #f0d58b;border-radius:999px;padding:12px 16px;font-weight:800;box-shadow:0 8px 28px #0008}
+ #rfAccountPanel{position:fixed;inset:0;z-index:9999;background:#02060bd9;display:none;align-items:center;justify-content:center;padding:16px}
+ #rfAccountPanel .rf-card{width:min(100%,440px);max-height:90vh;overflow:auto;background:#101820;color:#f4f1e9;border:1px solid #9d8248;border-radius:18px;padding:20px;box-shadow:0 20px 70px #000b;font:inherit}
+ #rfAccountPanel h2{margin:0 0 8px;color:#e4c477}#rfAccountPanel p{color:#bdc5ca;font-size:14px;line-height:1.5}
+ #rfAccountPanel input{display:block;width:100%;box-sizing:border-box;margin:8px 0;padding:12px;border-radius:9px;border:1px solid #53616c;background:#080e14;color:white;font:inherit}
+ #rfAccountPanel button{border:0;border-radius:9px;padding:11px 13px;margin:5px 4px 5px 0;background:#c6a45b;color:#10151b;font-weight:800}
+ #rfAccountPanel button.rf-secondary{background:#263541;color:#f4f1e9;border:1px solid #64727b}
+ #rfAccountPanel .rf-status{font-size:13px;min-height:22px;color:#e4c477;overflow-wrap:anywhere}
+ #rfAccountPanel .rf-hidden{display:none!important}
+ `;document.head.append(st)}
+ function status(msg){const n=document.querySelector('#rfSyncStatus');if(n)n.textContent=msg}
+ function localPayload(){const p={};KEYS().forEach(k=>{try{p[k]=JSON.parse(localStorage.getItem(k))}catch{p[k]=localStorage.getItem(k)}});return p}
+ function applyPayload(p){if(!p||typeof p!=='object')return;Object.entries(p).forEach(([k,v])=>{if(k==='rumoFarda'||k.startsWith('rf_v3_'))localStorage.setItem(k,typeof v==='string'?v:JSON.stringify(v))});location.reload()}
+ async function readCloud(){const {data,error}=await client.from('rf_user_data').select('payload,updated_at').eq('user_id',user.id).maybeSingle();if(error)throw error;return data}
+ async function writeCloud(payload){const {error}=await client.from('rf_user_data').upsert({user_id:user.id,payload,updated_at:new Date().toISOString()},{onConflict:'user_id'});if(error)throw error}
+ async function syncNow(direction){if(!user||busy)return;busy=true;status('Sincronizando…');try{if(direction==='cloud'){const row=await readCloud();if(!row){status('Ainda não há progresso na nuvem.');return}applyPayload(row.payload)}else{await writeCloud(localPayload());status('Progresso enviado à nuvem com segurança.');}}catch(e){status('Não foi possível sincronizar: '+(e.message||'verifique a configuração e a conexão.'))}finally{busy=false}}
+ function panel(){addStyles();const btn=el('button',{id:'rfAccountBtn',type:'button'},'☁ Minha conta');document.body.append(btn);const wrap=el('div',{id:'rfAccountPanel'}),card=el('div',{class:'rf-card'});wrap.append(card);document.body.append(wrap);
+ const title=el('h2',{},'Rumo à Farda | Conta');card.append(title,el('p',{},'Entre com sua conta para levar seu progresso entre celular e computador. Seus dados ficam privados.'));
+ const email=el('input',{type:'email',placeholder:'Seu e-mail',autocomplete:'email'}),pass=el('input',{type:'password',placeholder:'Senha (mínimo 8 caracteres)',autocomplete:'current-password'});card.append(email,pass);
+ const msg=el('div',{id:'rfSyncStatus',class:'rf-status'});card.append(msg);
+ const actions=el('div');card.append(actions);
+ const act=(label,fn,secondary=false)=>{const b=el('button',{type:'button',class:secondary?'rf-secondary':''},label);b.onclick=fn;actions.append(b)};
+ const close=()=>wrap.style.display='none';act('Fechar',close,true);
+ if(!ready){msg.textContent='Configuração pendente: conecte um projeto Supabase e preencha supabase-config.js. O login ainda não está ativo.';btn.onclick=()=>wrap.style.display='flex';return}
+ client=window.supabase.createClient(cfg.url,cfg.anonKey);
+ const auth=async mode=>{try{status('Aguarde…');const e=email.value.trim(),p=pass.value;if(!e||!p)throw new Error('Informe e-mail e senha.');let res;if(mode==='signup')res=await client.auth.signUp({email:e,password:p});else if(mode==='reset')res=await client.auth.resetPasswordForEmail(e,{redirectTo:location.origin+location.pathname});else res=await client.auth.signInWithPassword({email:e,password:p});if(res.error)throw res.error;status(mode==='signup'?'Cadastro enviado. Confira seu e-mail para confirmar a conta.':mode==='reset'?'Se o e-mail estiver cadastrado, você receberá instruções.':'Login realizado.');}catch(e){status(e.message||'Erro de autenticação.')}}; 
+ act('Entrar',()=>auth('login'));act('Criar conta',()=>auth('signup'),true);act('Recuperar senha',()=>auth('reset'),true);
+ const syncArea=el('div');card.append(syncArea);
+ const refresh=async()=>{const {data}=await client.auth.getUser();user=data.user||null;syncArea.innerHTML='';if(!user){status('Não conectado.');return}status('Conectado: '+user.email);const b1=el('button',{},'Enviar este aparelho para a nuvem');b1.onclick=()=>syncNow('local');const b2=el('button',{class:'rf-secondary'},'Baixar progresso da nuvem');b2.onclick=()=>{if(confirm('Isso substituirá os dados locais deste navegador pelos dados da nuvem. Deseja continuar?'))syncNow('cloud')};const b3=el('button',{class:'rf-secondary'},'Sair');b3.onclick=async()=>{await client.auth.signOut();user=null;refresh()};syncArea.append(el('p',{},'Escolha quando enviar ou baixar seu progresso. Não sobrescrevemos seus dados automaticamente.'),b1,b2,b3);};
+ client.auth.onAuthStateChange(()=>setTimeout(refresh,0));refresh();btn.onclick=()=>{wrap.style.display='flex';refresh()};
+ }
+ function start(){panel()}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
+})();

@@ -19,7 +19,7 @@
  `;document.head.append(st)}
  function status(msg){const n=document.querySelector('#rfSyncStatus');if(n)n.textContent=msg}
  function localPayload(){const p={};KEYS().forEach(k=>{try{p[k]=JSON.parse(localStorage.getItem(k))}catch{p[k]=localStorage.getItem(k)}});return p}
- function applyPayload(p){if(!p||typeof p!=='object')return;Object.entries(p).forEach(([k,v])=>{if(k==='rumoFarda'||k.startsWith('rf_v3_'))localStorage.setItem(k,typeof v==='string'?v:JSON.stringify(v))});location.reload()}
+ function applyPayload(p){if(!p||typeof p!=='object')return;Object.entries(p).forEach(([k,v])=>{if(k==='rumoFarda'||k==='rf_bancas_v1'||k.startsWith('rf_v3_'))localStorage.setItem(k,typeof v==='string'?v:JSON.stringify(v))});location.reload()}
  async function readCloud(){const {data,error}=await client.from('rf_user_data').select('payload,updated_at').eq('user_id',user.id).maybeSingle();if(error)throw error;return data}
  async function writeCloud(payload){const {error}=await client.from('rf_user_data').upsert({user_id:user.id,payload,updated_at:new Date().toISOString()},{onConflict:'user_id'});if(error)throw error}
  async function syncNow(direction){if(!user||busy)return;busy=true;status('Sincronizando…');try{if(direction==='cloud'){const row=await readCloud();if(!row){status('Ainda não há progresso na nuvem.');return}applyPayload(row.payload)}else{await writeCloud(localPayload());status('Progresso enviado à nuvem com segurança.');}}catch(e){status('Não foi possível sincronizar: '+(e.message||'verifique a configuração e a conexão.'))}finally{busy=false}}

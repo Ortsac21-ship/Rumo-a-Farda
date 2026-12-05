@@ -1,0 +1,20 @@
+RUMO À FARDA — MVP GRATUIT
+
+Conteúdo:
+- index.html: aplicativo
+- manifest.json e sw.js: suporte PWA/offline quando hospedado em HTTPS
+
+Como testar:
+1. Extraia o ZIP.
+2. Abra index.html em um navegador moderno.
+3. Os registros ficam salvos no armazenamento local desse navegador.
+
+Para instalar como aplicativo na tela inicial e habilitar cache offline:
+- Publique estes arquivos em um host HTTPS gratuito (por exemplo, GitHub Pages).
+- Abra o endereço HTTPS no Chrome Android.
+- Menu ⋮ > Adicionar à tela inicial / Instalar app.
+
+Importante:
+- O progresso fica neste aparelho/neste navegador. Use "Exportar meus dados" para backup.
+- Para sincronização entre aparelhos será necessário configurar uma base de dados online.
+- O conteúdo é uma base inicial de estudos, não substitui o edital oficial vigente.

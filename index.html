@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10251e"><meta name="description" content="Sua preparação diária para o CFO do CBMERJ.">
+<link rel="manifest" href="manifest.json">
+<title>Rumo à Farda | CFO CBMERJ</title>
+<style>
+:root{--bg:#f3f5f2;--card:#fff;--ink:#18231e;--muted:#69766f;--green:#153d2e;--gold:#c69b43;--line:#e2e8e3;--soft:#eaf1ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{background:linear-gradient(130deg,#10251e,#1e503c);color:#fff;padding:24px 18px 22px;border-radius:0 0 22px 22px}
+.top{max-width:900px;margin:auto}.eyebrow{color:#e3c477;font-size:11px;letter-spacing:2px;font-weight:800}.brand{font-size:25px;font-weight:850;margin:5px 0}.sub{color:#d4e0d8;font-size:13px}
+main{max-width:900px;margin:18px auto;padding:0 14px 40px}.welcome{margin:14px 2px 16px}.welcome h2{font-size:20px;margin:0 0 4px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stat,.panel,.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:15px}.stat strong{display:block;font-size:24px;color:var(--green)}.stat span{font-size:12px;color:var(--muted)}
+.panel{margin-top:13px}.panel h3{margin:0 0 10px;font-size:17px}.section-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
+button,.btn{border:0;border-radius:11px;padding:11px 14px;background:var(--green);color:#fff;font-weight:700;cursor:pointer;font-size:14px}.btn.secondary,button.secondary{background:var(--soft);color:var(--green)}button.gold{background:var(--gold);color:#18231e}.nav{display:flex;gap:7px;overflow:auto;margin:16px 0 12px;padding-bottom:3px}.nav button{white-space:nowrap;background:#e5ebe6;color:#34443a}.nav button.active{background:var(--green);color:#fff}
+.progress{height:9px;background:#e7ece8;border-radius:20px;overflow:hidden;margin:8px 0}.progress i{display:block;height:100%;background:var(--gold);width:0}
+.task{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}.day{background:var(--soft);color:var(--green);border-radius:9px;padding:6px 8px;font-weight:800;font-size:12px;min-width:42px;text-align:center}.task p{margin:0}.task small{color:var(--muted)}
+.subjects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.tile{cursor:pointer;text-align:left;color:var(--ink)}.tile b{display:block}.tile small{color:var(--muted)}
+label{display:block;font-size:13px;font-weight:700;margin:10px 0 5px}input,textarea,select{width:100%;padding:11px;border:1px solid #ccd7ce;border-radius:10px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:85px;resize:vertical}.question{padding:12px 0;border-bottom:1px solid var(--line)}.option{display:block;padding:9px;border:1px solid var(--line);border-radius:10px;margin:7px 0;cursor:pointer}.option input{width:auto;margin-right:8px}.feedback{padding:10px;border-radius:10px;margin-top:8px;background:var(--soft)}.hidden{display:none!important}.pill{font-size:11px;background:#f5eddc;color:#765719;padding:4px 8px;border-radius:20px;font-weight:800}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:18px}
+@media(min-width:650px){.grid{grid-template-columns:repeat(4,1fr)}.subjects{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="top"><div class="eyebrow">PREPARAÇÃO • OFICIAL COMBATENTE</div><div class="brand">RUMO À FARDA</div><div class="sub">Sua jornada começa com um passo por dia. CFO • CBMERJ</div></div></header>
+<main>
+<section class="welcome"><h2 id="hello">Vamos começar?</h2><div class="muted">Constância vale mais que estudar muitas horas de uma vez.</div></section>
+<div class="grid">
+ <div class="stat"><strong id="days">0</strong><span>dias de estudo registrados</span></div>
+ <div class="stat"><strong id="minutes">0</strong><span>minutos estudados</span></div>
+ <div class="stat"><strong id="done">0%</strong><span>da primeira semana concluída</span></div>
+ <div class="stat"><strong id="accuracy">—</strong><span>aproveitamento nos quizzes</span></div>
+</div>
+<div class="nav">
+ <button class="active" data-tab="inicio">Início</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="plano">Plano</button>
+</div>
+<section id="inicio" class="tab">
+ <div class="panel">
+  <div class="section-head"><h3>Missão de hoje</h3><span class="pill">15–20 min</span></div>
+  <div id="todayTask"></div><button onclick="go('estudar')">Começar estudo</button>
+ </div>
+ <div class="panel"><h3>Primeira semana</h3><div id="weekList"></div><div class="progress"><i id="weekBar"></i></div><small class="muted" id="weekText">0 de 7 dias concluídos</small></div>
+ <div class="panel"><h3>Uma regra para sua jornada</h3><p class="muted">Você está começando do zero e também tem a faculdade de Enfermagem. Faça o possível hoje, sem transformar o estudo em peso. Se perder um dia, retome no seguinte.</p></div>
+</section>
+<section id="estudar" class="tab hidden">
+ <div class="panel"><h3>Biblioteca de estudos</h3><p class="muted">Selecione uma matéria para abrir a primeira aula. O conteúdo será ampliado gradualmente.</p><div class="subjects" id="subjectGrid"></div></div>
+ <div class="panel hidden" id="lessonPanel"><div class="section-head"><h3 id="lessonTitle"></h3><span class="pill">Aula inicial</span></div><div id="lessonBody"></div><button onclick="go('registro')">Registrar esta sessão</button></div>
+</section>
+<section id="questoes" class="tab hidden">
+ <div class="panel"><h3>Treino rápido</h3><p class="muted">Responda sem consultar o material. Ao finalizar, veja a correção.</p><div id="quiz"></div><button onclick="gradeQuiz()">Corrigir respostas</button><div id="quizResult"></div></div>
+</section>
+<section id="registro" class="tab hidden">
+ <div class="panel"><h3>Diário de estudos</h3><p class="muted">Registre o que você estudou. Seus dados ficam salvos neste navegador.</p>
+ <label>Data</label><input type="date" id="studyDate">
+ <label>Matéria</label><select id="studySubject"></select>
+ <label>O que aprendi? (3 pontos)</label><textarea id="learned" placeholder="1. ...&#10;2. ...&#10;3. ..."></textarea>
+ <label>Minha dúvida</label><textarea id="doubt" placeholder="O que ainda não ficou claro?"></textarea>
+ <label>Tempo estudado (minutos)</label><input type="number" id="studyMinutes" min="1" max="300" value="20">
+ <label>Questões certas (se fez questões)</label><input type="number" id="correct" min="0" value="0">
+ <button onclick="saveLog()">Salvar meu progresso</button><div id="saveMsg" class="feedback hidden"></div>
+ </div>
+ <div class="panel"><h3>Histórico</h3><div id="history"></div></div>
+</section>
+<section id="plano" class="tab hidden">
+ <div class="panel"><h3>Seu plano inicial</h3><p>Rotina curta para criar base sem atrapalhar a faculdade de Enfermagem.</p>
+ <ol><li>15–20 minutos por dia.</li><li>Leia a aula e anote três aprendizados.</li><li>Resolva algumas questões.</li><li>Registre sua dúvida.</li><li>No domingo, revise a semana.</li></ol>
+ <p class="muted">A distribuição abaixo é um ponto de partida, não substitui o edital oficial vigente. Quando houver novo edital, ajustaremos o plano ao conteúdo e às regras publicados pelo CBMERJ.</p></div>
+ <div class="panel"><h3>As oito áreas do planejamento</h3><div id="allSubjects"></div></div>
+ <div class="panel"><h3>Backup dos seus dados</h3><p class="muted">Exporte seu progresso para guardar uma cópia ou transferir para outro aparelho.</p><button class="secondary" onclick="exportData()">Exportar meus dados</button><label>Importar backup JSON</label><input type="file" id="importFile" accept="application/json"><button class="secondary" onclick="importData()">Importar backup</button><div id="backupMsg"></div></div>
+</section>
+<footer>Rumo à Farda • Projeto de estudos independente • Seus registros ficam no dispositivo.</footer>
+</main>
+<script>
+const subjects=[
+{name:"Português e Literatura",icon:"📘",lesson:"Interpretação de texto",body:"<p><b>Objetivo:</b> identificar a ideia central e as informações explícitas de um texto.</p><p><b>Como começar:</b> leia o texto inteiro uma vez. Depois, pergunte: sobre o que ele fala? Qual é a mensagem principal? Volte ao trecho que comprova sua resposta.</p><ul><li><b>Tema:</b> assunto geral.</li><li><b>Ideia central:</b> o que o autor afirma sobre o tema.</li><li><b>Inferência:</b> conclusão apoiada por pistas do texto, não por opinião pessoal.</li></ul><p><b>Prática:</b> ao ler uma notícia curta, resuma em uma frase e sublinhe a informação que sustenta seu resumo.</p>"},
+{name:"Matemática",icon:"➗",lesson:"As quatro operações",body:"<p><b>Adição:</b> juntar quantidades. <b>Subtração:</b> calcular diferença. <b>Multiplicação:</b> somar parcelas iguais. <b>Divisão:</b> repartir em partes iguais.</p><p>Exemplo: 24 + 16 = 40; 50 − 18 = 32; 6 × 7 = 42; 48 ÷ 6 = 8.</p><p><b>Dica:</b> faça a operação inversa para conferir: se 48 ÷ 6 = 8, então 8 × 6 = 48.</p>"},
+{name:"Biologia",icon:"🧬",lesson:"A célula",body:"<p>A célula é a unidade estrutural e funcional dos seres vivos.</p><ul><li><b>Membrana plasmática:</b> delimita a célula e controla a entrada e saída de substâncias.</li><li><b>Citoplasma:</b> região onde ficam as estruturas celulares.</li><li><b>Núcleo:</b> contém a maior parte do material genético das células eucarióticas.</li></ul><p>Bactérias são procariontes: não possuem núcleo delimitado por membrana. Animais e plantas são eucariontes.</p>"},
+{name:"Física",icon:"📏",lesson:"Grandezas e unidades",body:"<p>Grandeza física é algo que pode ser medido. Toda medida é expressa por um número e uma unidade.</p><ul><li>Comprimento: metro (m).</li><li>Massa: quilograma (kg).</li><li>Tempo: segundo (s).</li><li>Temperatura: kelvin (K), no SI.</li></ul><p>Exemplo: 2 km = 2.000 m. Antes de calcular, confira se as unidades são compatíveis.</p>"},
+{name:"Química",icon:"⚗️",lesson:"Matéria e átomo",body:"<p><b>Matéria</b> é tudo que tem massa e ocupa lugar no espaço. Ela é formada por átomos e moléculas.</p><ul><li><b>Prótons:</b> carga positiva, no núcleo.</li><li><b>Nêutrons:</b> sem carga elétrica, no núcleo.</li><li><b>Elétrons:</b> carga negativa, na região ao redor do núcleo.</li></ul><p>O número atômico (Z) corresponde ao número de prótons.</p>"},
+{name:"História",icon:"🏛️",lesson:"Como estudar História",body:"<p>História investiga as ações humanas no tempo. Para analisar um acontecimento, identifique contexto, causas, agentes, desenvolvimento e consequências.</p><p>Não decore apenas datas: relacione processos históricos e observe diferentes perspectivas sobre o mesmo fato.</p>"},
+{name:"Geografia",icon:"🌎",lesson:"Noções de cartografia",body:"<p>Cartografia é a área que representa a superfície terrestre por mapas, cartas e plantas.</p><ul><li><b>Escala:</b> relação entre a distância no mapa e a distância real.</li><li><b>Legenda:</b> explica símbolos e cores.</li><li><b>Orientação:</b> indica direções, geralmente com referência ao norte.</li></ul><p>Escala 1:100.000 significa que 1 cm no mapa representa 100.000 cm na realidade (1 km).</p>"},
+{name:"Inglês / Espanhol",icon:"🌐",lesson:"Estratégias de leitura",body:"<p>Em língua estrangeira, comece pelo contexto. Observe título, imagens, palavras semelhantes ao português e conectivos.</p><p>Não é necessário traduzir cada palavra. Identifique o assunto geral, procure palavras-chave e use o restante da frase para inferir o sentido.</p>"}
+];
+const week=[["SEG","Português","Interpretação de texto"],["TER","Matemática","Quatro operações"],["QUA","Biologia","A célula"],["QUI","Física","Grandezas e unidades"],["SEX","Química","Matéria e átomo"],["SÁB","Geografia","Cartografia"],["DOM","Revisão","5 questões da semana"]];
+const questions=[
+{q:"Em uma interpretação de texto, a ideia central é:",a:["Um detalhe isolado","A mensagem principal do texto","A opinião do leitor"],c:1,e:"A ideia central resume o que o autor comunica sobre o tema."},
+{q:"Quanto é 48 ÷ 6?",a:["6","7","8"],c:2,e:"48 dividido por 6 é igual a 8."},
+{q:"Qual estrutura controla a entrada e saída de substâncias na célula?",a:["Membrana plasmática","Núcleo","Parede óssea"],c:0,e:"A membrana plasmática regula as trocas com o meio."},
+{q:"Qual é a unidade SI de tempo?",a:["Metro","Segundo","Quilograma"],c:1,e:"A unidade básica de tempo no SI é o segundo."},
+{q:"O número atômico corresponde à quantidade de:",a:["Nêutrons","Elétrons da última camada","Prótons"],c:2,e:"O número atômico (Z) é definido pelo número de prótons."}
+];
+let state=JSON.parse(localStorage.getItem("rumoFarda")||'{"logs":[],"scores":[]}');
+function persist(){localStorage.setItem("rumoFarda",JSON.stringify(state));renderStats()}
+function go(tab){document.querySelectorAll(".tab").forEach(x=>x.classList.add("hidden"));document.getElementById(tab).classList.remove("hidden");document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));if(tab==="registro")renderHistory();window.scrollTo({top:0,behavior:"smooth"})}
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>go(b.dataset.tab));
+function renderStats(){let logs=state.logs;document.getElementById("days").textContent=new Set(logs.map(x=>x.date)).size;document.getElementById("minutes").textContent=logs.reduce((a,x)=>a+(+x.minutes||0),0);let completed=week.filter((w,i)=>logs.some(l=>l.weekday===i)).length;document.getElementById("done").textContent=Math.round(completed/7*100)+"%";let total=state.scores.reduce((a,x)=>a+x.total,0),correct=state.scores.reduce((a,x)=>a+x.correct,0);document.getElementById("accuracy").textContent=total?Math.round(correct/total*100)+"%":"—";document.getElementById("weekBar").style.width=(completed/7*100)+"%";document.getElementById("weekText").textContent=completed+" de 7 dias concluídos"}
+function renderWeek(){document.getElementById("weekList").innerHTML=week.map((w,i)=>{let done=state.logs.some(l=>l.weekday===i);return `<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b> ${done?'✓':''}</p><small>${w[2]}</small></div></div>`}).join("")}
+function todayIndex(){let d=new Date().getDay();return d===0?6:d-1}
+function renderToday(){let i=todayIndex(),w=week[i];document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b></p><small>${w[2]}</small></div></div>`}
+function renderSubjects(){document.getElementById("subjectGrid").innerHTML=subjects.map((s,i)=>`<button class="tile" onclick="openLesson(${i})"><b>${s.icon} ${s.name}</b><small>${s.lesson}</small></button>`).join("");document.getElementById("allSubjects").innerHTML=subjects.map(s=>`<div class="task"><div>${s.icon}</div><div><b>${s.name}</b><br><small class="muted">${s.lesson}</small></div></div>`).join("");document.getElementById("studySubject").innerHTML=subjects.map(s=>`<option>${s.name}</option>`).join("")}
+function openLesson(i){let s=subjects[i];document.getElementById("lessonPanel").classList.remove("hidden");document.getElementById("lessonTitle").textContent=s.icon+" "+s.lesson;document.getElementById("lessonBody").innerHTML=s.body;document.getElementById("lessonPanel").scrollIntoView({behavior:"smooth"})}
+function renderQuiz(){document.getElementById("quiz").innerHTML=questions.map((q,i)=>`<div class="question"><b>${i+1}. ${q.q}</b>${q.a.map((a,j)=>`<label class="option"><input type="radio" name="q${i}" value="${j}">${a}</label>`).join("")}<div id="fb${i}"></div></div>`).join("");document.getElementById("quizResult").innerHTML=""}
+function gradeQuiz(){let correct=0;questions.forEach((q,i)=>{let v=document.querySelector(`input[name=q${i}]:checked`),ok=v&&+v.value===q.c;if(ok)correct++;document.getElementById("fb"+i).innerHTML=`<div class="feedback">${ok?"<b>Correto!</b>":"<b>Vamos revisar.</b>"} ${q.e}</div>`});state.scores.push({date:new Date().toISOString().slice(0,10),correct,total:questions.length});persist();document.getElementById("quizResult").innerHTML=`<div class="feedback"><b>Resultado: ${correct} de ${questions.length}.</b> ${correct===5?"Excelente!": "Revise as explicações e tente novamente."}</div>`}
+function saveLog(){let date=document.getElementById("studyDate").value;if(!date){alert("Informe a data.");return}let mins=+document.getElementById("studyMinutes").value;if(mins<1){alert("Informe ao menos 1 minuto.");return}let d=new Date(date+"T12:00:00").getDay(),weekday=d===0?6:d-1;state.logs.push({date,subject:document.getElementById("studySubject").value,learned:document.getElementById("learned").value,doubt:document.getElementById("doubt").value,minutes:mins,correct:+document.getElementById("correct").value||0,weekday});persist();renderWeek();renderHistory();let m=document.getElementById("saveMsg");m.textContent="Progresso salvo neste dispositivo. Continue assim!";m.classList.remove("hidden")}
+function renderHistory(){let el=document.getElementById("history");el.innerHTML=state.logs.length?state.logs.slice().reverse().map(l=>`<div class="task"><div class="day">${l.date.slice(5).replace("-","/")}</div><div><b>${l.subject}</b><br><small>${l.minutes} min • ${l.learned||"Sem anotações"} ${l.doubt?"<br>Dúvida: "+l.doubt:""}</small></div></div>`).join(""):'<p class="muted">Seu primeiro registro aparecerá aqui.</p>'}
+function exportData(){let blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"}),a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="meu-progresso-rumo-a-farda.json";a.click();URL.revokeObjectURL(a.href)}
+function importData(){let f=document.getElementById("importFile").files[0];if(!f){alert("Escolha um arquivo de backup.");return}let r=new FileReader();r.onload=()=>{try{let x=JSON.parse(r.result);if(!Array.isArray(x.logs)||!Array.isArray(x.scores))throw 0;state=x;persist();renderWeek();renderHistory();document.getElementById("backupMsg").textContent="Backup importado com sucesso."}catch(e){alert("Arquivo de backup inválido.")}};r.readAsText(f)}
+document.getElementById("studyDate").value=new Date().toISOString().slice(0,10);
+document.getElementById("hello").textContent=(new Date().getHours()<12?"Bom dia!":new Date().getHours()<18?"Boa tarde!":"Boa noite!")+" Vamos avançar rumo à farda.";
+renderSubjects();renderWeek();renderToday();renderQuiz();renderStats();renderHistory();
+if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
+</script>
+</body></html>

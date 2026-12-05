@@ -1,11 +1,13 @@
 {
   "name": "Rumo à Farda",
   "short_name": "Rumo à Farda",
+  "description": "Preparação brasileira. Privacidade inspirada nas melhores práticas americanas.",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
-  "background_color": "#070b0e",
-  "theme_color": "#070b0e",
-  "description": "Preparação personalizada para carreiras militares e policiais brasileiras.",
+  "orientation": "portrait",
+  "background_color": "#070b0f",
+  "theme_color": "#070b0f",
   "icons": [
     {
       "src": "icon.svg",

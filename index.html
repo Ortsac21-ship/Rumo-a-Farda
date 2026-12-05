@@ -180,28 +180,114 @@ footer{border-top:1px solid #34414c!important}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
+
+/* RUMO À FARDA 4.2 — RECONSTRUÇÃO DA INTERFACE */
+:root{--rf-ink:#f2f4f5;--rf-muted:#9ca9b2;--rf-gold:#d6b15c;--rf-gold-hi:#f0d88f;--rf-line:#33424c}
+body{background:radial-gradient(ellipse at 50% -16%,#26343c 0,transparent 38%),linear-gradient(155deg,#080d12 0%,#0d151c 52%,#080d12 100%)!important;background-attachment:fixed!important}
+.rf-header{padding:22px 20px 0!important;border-radius:0!important;border-bottom:0!important;background:linear-gradient(115deg,#070b0f 0%,#14212a 56%,#0a1115 100%)!important;box-shadow:0 15px 45px #0009!important}
+.rf-top{max-width:1120px!important;padding:0!important;min-height:0!important;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.rf-brand-lockup{display:flex;align-items:center;gap:15px}
+.rf-brand-lockup .brand-mark{position:static;width:64px;height:64px;flex:0 0 64px;filter:drop-shadow(0 0 14px #d7b45a35)!important}
+.rf-brand-lockup .eyebrow{font-size:9px;letter-spacing:2.3px;color:#d9bd77!important}
+.rf-brand-lockup .brand{font-size:clamp(24px,4vw,34px);line-height:1.05;margin:4px 0!important;letter-spacing:.12em!important}
+.rf-brand-lockup .brand span{color:#d8b765}
+.rf-brand-lockup .sub{font-size:9px;letter-spacing:.24em;color:#9eabb4!important}
+.rf-header-meta{font-size:9px;letter-spacing:1.5px;color:#b6c0c7;display:flex;align-items:center;gap:9px;white-space:nowrap}
+.rf-live-dot,.rf-kicker span{width:7px;height:7px;border-radius:50%;background:#c9a34f;box-shadow:0 0 10px #c9a34f;display:inline-block}
+.rf-meta-divider{color:#596771}
+.rf-header-rule{max-width:1120px;margin:20px auto 0;height:3px;display:grid;grid-template-columns:1fr 2fr 1fr;gap:3px}
+.rf-header-rule i:nth-child(1){background:#276847}.rf-header-rule i:nth-child(2){background:linear-gradient(90deg,#b88d3c,#f0d88f,#b88d3c)}.rf-header-rule i:nth-child(3){background:#244c70}
+main{max-width:1120px!important;margin:26px auto!important;padding:0 18px 54px!important}
+.rf-command{position:relative;isolation:isolate;overflow:hidden;min-height:218px;padding:30px 32px;display:flex;align-items:center;justify-content:space-between;gap:18px;border:1px solid #52616b;border-radius:17px;background:linear-gradient(112deg,#182630 0%,#111a22 56%,#0b1218 100%);box-shadow:0 18px 42px #0008,inset 0 1px #ffffff12}
+.rf-command:before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#ffffff05 1px,transparent 1px),linear-gradient(#ffffff04 1px,transparent 1px);background-size:34px 34px;mask-image:linear-gradient(90deg,#000,transparent 90%)}
+.rf-command:after{content:"";position:absolute;z-index:-1;right:15%;top:-120px;width:340px;height:340px;border:1px solid #d1ad5b1c;transform:rotate(45deg);box-shadow:0 0 0 18px #d1ad5b08,0 0 0 38px #d1ad5b06}
+.rf-command-copy{max-width:620px}
+.rf-kicker{display:flex;align-items:center;gap:9px;font-size:9px;font-weight:900;letter-spacing:2px;color:#d8b967}
+.rf-command h1{font-size:clamp(27px,5vw,42px);line-height:1.08;letter-spacing:-.035em;margin:14px 0 9px;color:#f5f6f6}
+.rf-command-copy p{font-size:14px;color:#b5c0c7;max-width:480px;margin:0}
+.rf-command-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:21px}
+.rf-command-tags span{font-size:8px;letter-spacing:1.1px;color:#d5dce0;border:1px solid #56636c;background:#ffffff08;padding:6px 9px;border-radius:3px}
+.rf-command-emblem{width:174px;height:174px;flex:0 0 174px;display:grid;place-items:center;border:1px solid #c4a35655;border-radius:50%;background:radial-gradient(circle,#d1ad5b15,transparent 68%);box-shadow:inset 0 0 30px #d1ad5b0c,0 0 35px #0005}
+.rf-command-emblem img{width:142px;height:142px;object-fit:contain;filter:drop-shadow(0 8px 18px #0009)}
+.rf-command-index{position:absolute;right:20px;bottom:15px;display:flex;align-items:center;gap:7px;color:#c4a45e}
+.rf-command-index span{font-size:20px;font-weight:950;letter-spacing:2px}
+.rf-command-index small{font-size:7px;letter-spacing:1px;line-height:1.3;color:#8f9ba4}
+.rf-overview{margin-top:24px}
+.rf-section-label{display:flex;align-items:center;gap:12px;margin:0 2px 12px}
+.rf-section-label>span{font-size:19px;font-weight:900;color:#d4b15f}
+.rf-section-label b{display:block;font-size:10px;letter-spacing:1.8px;color:#e7ebed}
+.rf-section-label small{display:block;font-size:10px;color:#87949d;margin-top:2px}
+.rf-section-label>i{height:1px;flex:1;background:linear-gradient(90deg,#53616a,#53616a00);margin-left:8px}
+.rf-stats{gap:11px}
+.rf-stat{padding:15px 16px!important;border-radius:10px!important;background:linear-gradient(145deg,#192630,#101820)!important;border-color:#3a4a55!important;min-height:112px}
+.rf-stat:before{width:2px!important;background:linear-gradient(#f0d88f,#9c762f)!important}
+.rf-stat:after{right:-18px!important;top:-26px!important;width:75px!important;height:75px!important;border-color:#d7b45a24!important}
+.rf-stat-top{display:flex;justify-content:space-between;align-items:center;font-size:8px;font-weight:850;letter-spacing:1.2px;color:#9eabb4}
+.rf-stat-icon{font-size:17px;color:#d9b967}
+.rf-stat strong{font-size:30px!important;margin:6px 0 0;color:#f6f6f3!important}
+.rf-stat>span{font-size:10px!important;color:#9eabb4!important}
+.rf-dashboard-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(270px,.85fr);gap:13px;align-items:stretch}
+.rf-dashboard .panel{margin-top:14px!important;border-radius:12px!important;background:linear-gradient(145deg,#17232c,#101820)!important;border-color:#3a4a55!important}
+.rf-mission-panel,.rf-week-panel{padding:20px!important}
+.rf-card-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
+.rf-card-heading h3{font-size:19px!important;margin:6px 0 0!important}
+.rf-card-heading .pill{font-size:9px;letter-spacing:1px;background:#30291b!important;color:#e7c977!important;border-color:#806a39!important}
+.rf-week-mark{font-size:33px;font-weight:950;color:#d6b45f;opacity:.85}
+.rf-primary-action{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:14px;padding:13px 15px!important;border-radius:5px!important;background:linear-gradient(110deg,#e4c879,#b88c3e)!important;color:#111820!important;border-color:#f2dc9c!important;font-size:10px!important;letter-spacing:1.4px!important}
+.rf-primary-action span{font-size:19px}
+.rf-principle{display:flex;align-items:center;gap:18px;padding:20px 24px!important;position:relative;overflow:hidden}
+.rf-principle-mark{font-family:Georgia,serif;font-size:70px;line-height:.8;color:#c9a451;opacity:.75}
+.rf-principle h3{font-size:17px!important;margin:5px 0!important}
+.rf-principle p{font-size:12px;margin:0;max-width:680px}
+.rf-principle-seal{margin-left:auto;text-align:center;flex:0 0 78px;padding:9px 5px;border:1px solid #88703e;color:#d8bd79;font-size:8px;letter-spacing:1.3px;line-height:1.6;transform:rotate(-5deg)}
+.rf-principle-seal b{font-size:13px}
+.nav{gap:6px!important;margin:22px 0 15px!important;padding:7px 0 11px!important;border-bottom:1px solid #34424c}
+.nav button{font-size:9px!important;letter-spacing:.7px;padding:9px 11px!important;border-radius:4px!important;background:#131e26!important;border-color:#394852!important;color:#aeb9c0!important}
+.nav button.active{background:linear-gradient(120deg,#d8ba6b,#a77b35)!important;color:#101820!important;border-color:#ecd58f!important}
+.panel{border-radius:11px!important}
+.tab .panel h3{letter-spacing:.025em}
+.task{padding:12px 0!important}
+.day{background:#263640!important;border-color:#52616b!important;color:#e5d18e!important}
+.progress{height:7px!important;background:#26343d!important;border-color:#43515a!important}
+.progress i{background:linear-gradient(90deg,#28684a,#d4b05c)!important}
+footer{margin-top:26px;border-top:1px solid #293741;padding-top:18px!important;letter-spacing:.7px}
+@media(max-width:720px){.rf-top{align-items:flex-start;flex-direction:column}.rf-header-meta{font-size:8px}.rf-command{padding:24px 20px;min-height:190px}.rf-command-emblem{width:125px;height:125px;flex-basis:125px}.rf-command-emblem img{width:104px;height:104px}.rf-dashboard-grid{grid-template-columns:1fr}.rf-stat{min-height:104px}}
+@media(max-width:480px){.rf-header{padding:17px 15px 0!important}.rf-brand-lockup{gap:10px}.rf-brand-lockup .brand-mark{width:50px;height:50px;flex-basis:50px}.rf-brand-lockup .brand{font-size:23px!important}.rf-brand-lockup .eyebrow{font-size:7px;letter-spacing:1.5px}.rf-brand-lockup .sub{font-size:7px}.rf-header-meta{font-size:7px;letter-spacing:1px}.rf-header-rule{margin-top:15px}main{padding:0 12px 38px!important;margin-top:17px!important}.rf-command{min-height:190px;padding:21px 17px}.rf-command h1{font-size:27px;max-width:260px}.rf-command-copy p{font-size:12px;max-width:245px}.rf-command-tags{gap:5px;margin-top:15px}.rf-command-tags span{font-size:7px;padding:5px 6px}.rf-command-emblem{position:absolute;right:-22px;top:26px;width:115px;height:115px;opacity:.55}.rf-command-emblem img{width:95px;height:95px}.rf-command-index{right:12px;bottom:9px}.rf-stat{padding:12px!important}.rf-stat strong{font-size:26px!important}.rf-principle{gap:10px;padding:16px!important}.rf-principle-mark{font-size:48px}.rf-principle-seal{flex-basis:58px;font-size:6px}.rf-principle p{font-size:11px}}
+
 </style>
 </head>
 <body>
-<header><div class="top"><img class="brand-mark" src="icon.svg" alt="" aria-hidden="true"><div class="eyebrow">PREPARAÇÃO BRASILEIRA • PRIVACIDADE INSPIRADA EM BOAS PRÁTICAS AMERICANAS</div><div class="brand">RUMO À FARDA</div><div class="sub">Sua carreira. Seu edital. Sua missão. Do Recruta ao General.</div></div></header>
+<header class="rf-header">
+ <div class="top rf-top">
+  <div class="rf-brand-lockup"><img class="brand-mark" src="icon.svg" alt="Símbolo Rumo à Farda"><div><div class="eyebrow">CENTRO DE PREPARAÇÃO • BRASIL</div><div class="brand">RUMO <span>À</span> FARDA</div><div class="sub">DISCIPLINA • ESTRATÉGIA • SERVIÇO</div></div></div>
+  <div class="rf-header-meta"><span class="rf-live-dot"></span> PLATAFORMA GRATUITA <span class="rf-meta-divider">|</span> MISSÃO EM ANDAMENTO</div>
+ </div>
+ <div class="rf-header-rule"><i></i><i></i><i></i></div>
+</header>
 <main>
-<section class="welcome"><h2 id="hello">Vamos começar?</h2><div class="muted">Constância vale mais que estudar muitas horas de uma vez.</div></section>
-<div class="grid">
- <div class="stat"><strong id="days">0</strong><span>dias de estudo registrados</span></div>
- <div class="stat"><strong id="minutes">0</strong><span>minutos estudados</span></div>
- <div class="stat"><strong id="done">0%</strong><span>da primeira semana concluída</span></div>
- <div class="stat"><strong id="accuracy">—</strong><span>aproveitamento nos quizzes</span></div>
-</div>
+<section class="rf-command">
+ <div class="rf-command-copy"><div class="rf-kicker"><span></span> SEU CENTRO DE COMANDO</div><h1 id="hello">Sua missão começa aqui.</h1><p>Constância constrói preparo. Um passo por dia aproxima você da farda.</p><div class="rf-command-tags"><span>PLANO INDIVIDUAL</span><span>ACESSO GRATUITO</span><span>FOCO NO EDITAL</span></div></div>
+ <div class="rf-command-emblem" aria-hidden="true"><img src="insignia-brasil.svg" alt=""></div>
+ <div class="rf-command-index"><span>RF</span><small>PREPARAÇÃO<br>CONTÍNUA</small></div>
+</section>
+<section class="rf-overview">
+ <div class="rf-section-label"><span>01</span><div><b>PAINEL DE DESEMPENHO</b><small>Seu progresso, missão após missão</small></div><i></i></div>
+ <div class="grid rf-stats">
+  <div class="stat rf-stat"><div class="rf-stat-top"><span>CONSISTÊNCIA</span><span class="rf-stat-icon">◷</span></div><strong id="days">0</strong><span>dias de estudo registrados</span></div>
+  <div class="stat rf-stat"><div class="rf-stat-top"><span>TEMPO INVESTIDO</span><span class="rf-stat-icon">⌁</span></div><strong id="minutes">0</strong><span>minutos estudados</span></div>
+  <div class="stat rf-stat"><div class="rf-stat-top"><span>EVOLUÇÃO SEMANAL</span><span class="rf-stat-icon">↗</span></div><strong id="done">0%</strong><span>da primeira semana concluída</span></div>
+  <div class="stat rf-stat"><div class="rf-stat-top"><span>APROVEITAMENTO</span><span class="rf-stat-icon">◎</span></div><strong id="accuracy">—</strong><span>nos exercícios e avaliações</span></div>
+ </div>
+</section>
 <div class="nav">
  <button class="active" data-tab="inicio">Início</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="plano">Plano</button><button data-tab="jornada">Minha jornada</button><button data-tab="carreira">Minha carreira</button><button data-tab="guerreiro">Passo a passo</button><button data-tab="cfo">Trilha CFO CBMERJ</button><button data-tab="taf">Personal TAF</button><button data-tab="editais">Inteligência de Editais</button><button data-tab="confraria">Confraria</button>
 </div>
-<section id="inicio" class="tab">
- <div class="panel">
-  <div class="section-head"><h3>Missão de hoje</h3><span class="pill">15–20 min</span></div>
-  <div id="todayTask"></div><button onclick="startToday()">Começar estudo</button>
+<section id="inicio" class="tab rf-dashboard">
+ <div class="rf-dashboard-grid">
+  <div class="panel rf-mission-panel"><div class="rf-card-heading"><div><span class="rf-kicker">02 / ORDEM DO DIA</span><h3>Missão de hoje</h3></div><span class="pill">15–20 MIN</span></div><div id="todayTask"></div><button class="rf-primary-action" onclick="startToday()">INICIAR MISSÃO <span>→</span></button></div>
+  <div class="panel rf-week-panel"><div class="rf-card-heading"><div><span class="rf-kicker">03 / REGULARIDADE</span><h3>Primeira semana</h3></div><span class="rf-week-mark">07</span></div><div id="weekList"></div><div class="progress"><i id="weekBar"></i></div><small class="muted" id="weekText">0 de 7 dias concluídos</small></div>
  </div>
- <div class="panel"><h3>Primeira semana</h3><div id="weekList"></div><div class="progress"><i id="weekBar"></i></div><small class="muted" id="weekText">0 de 7 dias concluídos</small></div>
- <div class="panel"><h3>Uma regra para sua jornada</h3><p class="muted">Você está começando do zero e também tem a faculdade de Enfermagem. Faça o possível hoje, sem transformar o estudo em peso. Se perder um dia, retome no seguinte.</p></div>
+ <div class="panel rf-principle"><div class="rf-principle-mark">“</div><div><span class="rf-kicker">DIRETRIZ DO GUERREIRO</span><h3>Disciplina antes da intensidade.</h3><p class="muted">Faça o possível hoje, sem transformar o estudo em peso. Se perder um dia, retome no seguinte. A evolução é construída na constância.</p></div><div class="rf-principle-seal">HONRA<br><b>&</b><br>DISCIPLINA</div></div>
 </section>
 <section id="estudar" class="tab hidden">
  <div class="panel"><h3>Biblioteca de estudos</h3><p class="muted">Selecione uma matéria para abrir a primeira aula. Cada aula introdutória agora possui avaliação específica de 10 questões com correção comentada.</p><div class="subjects" id="subjectGrid"></div></div>
@@ -245,7 +331,7 @@ footer{border-top:1px solid #34414c!important}
   <div class="panel"><h3>Preparação física — em desenvolvimento</h3><p class="muted">Futuramente: planos de TAF por carreira, estado, cargo e edital, com metas de corrida, força, resistência e acompanhamento. Os índices serão configurados conforme o edital oficial de cada seleção.</p><span class="pill">Próxima expansão</span></div>
  <div class="panel"><h3>Perfil de concurso</h3><label>Minha carreira</label><select id="career"><option>CFO CBMERJ — Oficial Combatente</option><option>Polícia Federal — trilha geral</option><option>Polícia Civil — trilha geral</option><option>Outro concurso policial</option></select><p class="muted">A seleção de carreira será usada para personalizar matérias e metas nas próximas atualizações.</p><button class="secondary" onclick="saveCareer()">Salvar carreira</button></div>
 </section>
-<footer>Rumo à Farda • Versão 3.6 • Projeto independente • Seus registros ficam neste navegador.</footer>
+<footer>Rumo à Farda • Versão 4.2 • Projeto independente • Seus registros ficam neste navegador.</footer>
 </main>
 
 <section id="carreira" class="tab hidden">

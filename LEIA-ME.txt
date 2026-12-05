@@ -1,9 +1,25 @@
-RUMO À FARDA 2.0
+RUMO À FARDA 2.1 — ATUALIZAÇÃO
 
-Atualização com plano diário configurável, escolha de dias e horário, lembrete por notificação enquanto o aplicativo estiver aberto, patentes e insígnias, perfil de carreira e avaliação de 10 questões para a aula inicial de Química.
+Conteúdo desta atualização:
+- Avaliações específicas de 10 questões para as oito aulas introdutórias do aplicativo.
+- Correção comentada em cada questão.
+- A avaliação exige resposta a todas as questões antes de finalizar.
+- Corrigido o tratamento do resultado para não recorrer indevidamente ao banco de Química quando outra aula não tivesse banco.
+- Cache do service worker atualizado para evitar manter a versão anterior.
+- Informações transparentes sobre os recursos ainda dependentes de configuração externa.
 
-IMPORTANTE SOBRE NOTIFICAÇÕES: navegadores móveis podem suspender páginas em segundo plano. Esta versão não possui servidor de notificações push; para receber alertas garantidos com o app fechado será necessária uma infraestrutura de push/backend.
+IMPORTANTE — CONTAS E SINCRONIZAÇÃO:
+Esta atualização NÃO cria cadastro/login nem sincroniza dados entre aparelhos. Isso exige criar e configurar um backend (por exemplo, Supabase ou Firebase), políticas de segurança e autenticação. Nenhuma credencial foi inventada ou embutida no aplicativo.
 
-IMPORTANTE SOBRE AVALIAÇÕES: o banco de 10 questões específicas está incluído para a aula inicial de Química (Matéria e átomo / introdução à matéria, massa e volume). Para outras aulas, os bancos específicos precisam ser elaborados e revisados por assunto antes de serem ativados.
+IMPORTANTE — NOTIFICAÇÕES:
+O lembrete continua funcionando enquanto o app estiver aberto e o navegador permitir a execução. Push confiável com o app fechado exige serviço externo, chaves de push e configuração do servidor. Esta atualização não afirma que isso já está ativo.
 
-Os dados continuam salvos localmente neste navegador. Faça backup antes de trocar de aparelho ou limpar os dados do navegador.
+COMO ATUALIZAR:
+1. Faça backup dos seus dados no app (Plano > Exportar meus dados).
+2. Extraia este ZIP.
+3. No GitHub, abra o repositório e escolha ... > Carregar arquivo.
+4. Envie index.html, manifest.json, sw.js e LEIA-ME.txt para a raiz.
+5. Confirme as alterações no branch principal.
+6. Abra o site e atualize a página. Se necessário, feche e reabra o navegador.
+
+Os dados existentes ficam no armazenamento local do navegador. Ainda assim, faça backup antes de atualizar.

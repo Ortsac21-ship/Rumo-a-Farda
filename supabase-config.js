@@ -1,6 +1,6 @@
 // Configure com os dados do seu projeto Supabase.
 // Use somente a URL e a chave anon/public. NUNCA coloque service_role aqui.
 window.RF_SUPABASE_CONFIG = {
-  url: "",
+  url: "https://ljeyuhziyyeaeyduyexq.supabase.co",
   anonKey: ""
 };

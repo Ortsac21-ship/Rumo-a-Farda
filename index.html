@@ -489,12 +489,15 @@ function generatePersonalPlan(){
  state.generatedPlan={createdAt:new Date().toISOString(),topics,slots,minutes,days,notice:p.notice||'',isProvisional:!p.syllabus,profileCourse:p.course||'',profilePeriod:p.period||''};
  persist();renderPersonalPlan();renderToday();
 }
+function escapePlanText(value){return String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]))}
 function renderPersonalPlan(){
  const out=document.getElementById('personalPlanOutput');if(!out)return;const g=state.generatedPlan;
  if(!g){out.innerHTML='<p class="muted">Salve seu perfil e clique em Gerar meu plano individual.</p>';document.getElementById('personalPlanStatus').textContent='Ainda não gerado';return}
  const names=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
  document.getElementById('personalPlanStatus').textContent=g.isProvisional?'Plano provisório':'Baseado no conteúdo informado';
- out.innerHTML='<div class="feedback"><b>'+(g.isProvisional?'Plano provisório: disciplinas-base, aguardando o conteúdo do edital.':'Plano montado a partir das disciplinas informadas.')+'</b><br>'+g.minutes+' minutos por sessão • '+g.slots.length+' dias por semana'+(g.profileCourse?' • Curso: '+g.profileCourse:'')+(g.profilePeriod?' ('+g.profilePeriod+')':'')+'</div>'+g.slots.map(s=>'<div class="task"><div class="day">'+names[s.day].slice(0,3).toUpperCase()+'</div><div><b>'+s.subject+'</b><br><small>'+s.minutes+' min • '+s.task+'</small></div></div>').join('')+'<p class="muted">A distribuição é uma sugestão de organização, não uma previsão de aprovação. Confira o edital e ajuste os tópicos com fontes oficiais.</p>';
+ const course=g.profileCourse?' • Curso: '+escapePlanText(g.profileCourse):'';
+ const period=g.profilePeriod?' ('+escapePlanText(g.profilePeriod)+')':'';
+ out.innerHTML='<div class="feedback"><b>'+(g.isProvisional?'Plano provisório: disciplinas-base, aguardando o conteúdo do edital.':'Plano montado a partir das disciplinas informadas.')+'</b><br>'+Number(g.minutes||0)+' minutos por sessão • '+g.slots.length+' dias por semana'+course+period+'</div>'+g.slots.map(s=>'<div class="task"><div class="day">'+names[s.day].slice(0,3).toUpperCase()+'</div><div><b>'+escapePlanText(s.subject)+'</b><br><small>'+Number(s.minutes||0)+' min • '+escapePlanText(s.task)+'</small></div></div>').join('')+'<p class="muted">A distribuição é uma sugestão de organização, não uma previsão de aprovação. Confira o edital e ajuste os tópicos com fontes oficiais.</p>';
 }
 
 function enableReminders(){if(!('Notification'in window)){document.getElementById('reminderStatus').textContent='Este navegador não oferece notificações.';return}Notification.requestPermission().then(p=>{document.getElementById('reminderStatus').textContent=p==='granted'?'Notificações autorizadas. Mantenha o aplicativo aberto no horário escolhido para receber o lembrete.': 'Permissão não concedida. Você ainda pode consultar seu plano no aplicativo.';armReminder()})}

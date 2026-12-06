@@ -204,7 +204,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  </div>
 </section>
 <div class="nav">
- <button class="active" data-tab="inicio">Início</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="plano">Plano</button><button data-tab="jornada">Minha jornada</button><button data-tab="carreira">Minha carreira</button><button data-tab="guerreiro">Passo a passo</button><button data-tab="cfo">Trilha CFO CBMERJ</button><button data-tab="taf">Personal TAF</button><button data-tab="editais">Inteligência de Editais</button><button data-tab="bancas">Inteligência de Bancas</button><button data-tab="confraria">Confraria</button>
+ <button class="active" data-tab="inicio">Início</button><button data-tab="carreira">Minha preparação</button><button data-tab="plano">Plano inteligente</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="jornada">Minha evolução</button><button data-tab="guerreiro">Passo a passo</button><button data-tab="cfo">Trilha CFO CBMERJ</button><button data-tab="taf">Personal TAF</button><button data-tab="editais">Inteligência de Editais</button><button data-tab="bancas">Inteligência de Bancas</button><button data-tab="confraria">Confraria</button>
 </div>
 <section id="inicio" class="tab rf-dashboard">
  <div class="rf-dashboard-grid">
@@ -243,10 +243,20 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  <div class="panel"><h3>Histórico</h3><div id="history"></div></div>
 </section>
 <section id="plano" class="tab hidden">
- <div class="panel"><h3>Seu plano inicial</h3><p>Rotina curta para criar base sem atrapalhar a faculdade de Enfermagem.</p>
- <ol><li>15–20 minutos por dia.</li><li>Leia a aula e anote três aprendizados.</li><li>Resolva algumas questões.</li><li>Registre sua dúvida.</li><li>No domingo, revise a semana.</li></ol>
- <p class="muted">A distribuição abaixo é um ponto de partida, não substitui o edital oficial vigente. Quando houver novo edital, ajustaremos o plano ao conteúdo e às regras publicados pelo CBMERJ.</p></div>
- <div class="panel"><h3>As oito áreas do planejamento</h3><div id="allSubjects"></div></div>
+ <div class="panel">
+  <div class="section-head"><h2>Plano inteligente de estudos</h2><span class="pill">Individualizado</span></div>
+  <p class="muted">O plano combina seu objetivo, o edital informado, suas dificuldades e o tempo disponível. Sem edital cadastrado, o resultado será identificado como provisório.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px">
+   <div><label>Minutos por sessão</label><input id="dailyMinutes" type="number" min="5" max="300" value="30"></div>
+   <div><label>Horário preferido</label><input id="studyTime" type="time" value="19:00"></div>
+  </div>
+  <label>Dias disponíveis</label><div class="grid" id="daysPicker">
+   <label><input type="checkbox" value="1" checked> Segunda</label><label><input type="checkbox" value="2" checked> Terça</label><label><input type="checkbox" value="3" checked> Quarta</label><label><input type="checkbox" value="4" checked> Quinta</label><label><input type="checkbox" value="5" checked> Sexta</label><label><input type="checkbox" value="6"> Sábado</label><label><input type="checkbox" value="0"> Domingo</label>
+  </div>
+  <button onclick="saveStudyPlan()">Salvar disponibilidade</button> <button class="secondary" onclick="generatePersonalPlan()">Gerar meu plano individual</button>
+  <p id="reminderStatus" class="muted">Defina sua disponibilidade e gere o plano. Lembretes dependem do navegador e do app aberto.</p>
+ </div>
+ <div class="panel"><div class="section-head"><h3>Minha semana de preparação</h3><span class="pill" id="personalPlanStatus">Ainda não gerado</span></div><div id="personalPlanOutput"><p class="muted">Preencha seu perfil em Minha Preparação e gere seu primeiro plano.</p></div></div>
  <div class="panel"><h3>Backup dos seus dados</h3><p class="muted">Exporte seu progresso para guardar uma cópia ou transferir para outro aparelho.</p><button class="secondary" onclick="exportData()">Exportar meus dados</button><label>Importar backup JSON</label><input type="file" id="importFile" accept="application/json"><button class="secondary" onclick="importData()">Importar backup</button><div id="backupMsg"></div></div>
 </section>
 
@@ -268,16 +278,26 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
 
 <section id="carreira" class="tab hidden">
  <div class="panel">
-  <h2>Inteligência de Editais</h2>
-  <p class="muted">Escolha sua carreira e região. O plano deve seguir o edital oficial da seleção, não um conteúdo genérico.</p>
-  <label>Área</label><select id="careerArea"><option>Militar estadual</option><option>Forças Armadas</option><option>Polícia Civil</option><option>Polícia Federal</option><option>Polícia Rodoviária Federal</option><option>Guardas Municipais</option><option>Corpos de Bombeiros</option></select>
-  <label>Estado ou abrangência</label><select id="careerState"><option value="Nacional">Nacional</option><option>DF</option><option>MG</option><option>RJ</option><option>SP</option></select>
-  <label>Instituição / concurso específico</label><input id="careerName" placeholder="Ex.: Polícia Militar do Piauí, Escola Naval, CBMERJ">
-  <label>Cargo ou quadro desejado</label><input id="careerRole" placeholder="Ex.: Oficial, Soldado, Fuzileiro Naval">
-  <button onclick="saveCareerV3()">Salvar minha missão</button>
-  <div id="careerSaved" class="feedback">A seleção ainda não foi configurada.</div>
+  <div class="section-head"><h2>Minha preparação</h2><span class="pill">Perfil individual</span></div>
+  <p class="muted">Conte ao sistema sobre sua formação, seu objetivo e sua rotina. Essas informações serão usadas para personalizar o plano, sem substituir o edital oficial.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px">
+   <div><label>Nome ou apelido (opcional)</label><input id="profileName" placeholder="Como quer ser chamado"></div>
+   <div><label>Escolaridade atual</label><select id="profileEducation"><option value="">Selecione</option><option>Ensino fundamental</option><option>Ensino médio cursando</option><option>Ensino médio completo</option><option>Ensino superior cursando</option><option>Ensino superior completo</option><option>Pós-graduação</option></select></div>
+   <div><label>Curso que está fazendo (se houver)</label><input id="profileCourse" placeholder="Ex.: Enfermagem, Direito, Educação Física"></div>
+   <div><label>Período / semestre</label><input id="profilePeriod" placeholder="Ex.: 3º período, 5º semestre"></div>
+   <div><label>Instituição / concurso desejado</label><input id="careerName" placeholder="Ex.: PMERJ, CBMERJ, PF, Escola Naval"></div>
+   <div><label>Estado / abrangência</label><select id="careerState"><option value="RJ">RJ</option><option value="SP">SP</option><option value="MG">MG</option><option value="DF">DF</option><option value="Nacional">Nacional</option></select></div>
+   <div><label>Cargo / carreira</label><input id="careerRole" placeholder="Ex.: Soldado, Oficial, Agente"></div>
+   <div><label>Edital / ano (se conhecido)</label><input id="profileNotice" placeholder="Ex.: Edital 01/2026 ou ainda não publicado"></div>
+  </div>
+  <label>Disciplinas e conteúdos do edital (cole aqui, um por linha)</label><textarea id="profileSyllabus" rows="5" placeholder="Língua Portuguesa&#10;Raciocínio lógico&#10;Direito Constitucional&#10;Legislação específica"></textarea>
+  <label>Matérias em que tenho mais dificuldade</label><textarea id="profileWeaknesses" rows="3" placeholder="Ex.: Matemática, interpretação de texto, legislação"></textarea>
+  <label>Matérias que já domino ou tenho facilidade</label><textarea id="profileStrengths" rows="2" placeholder="Ex.: Português, informática"></textarea>
+  <label>Experiência atual de preparação</label><select id="profileLevel"><option value="iniciante">Estou começando</option><option value="intermediario">Já estudo há algum tempo</option><option value="avancado">Já faço simulados e revisões</option></select>
+  <button onclick="savePersonalProfile()">Salvar meu perfil</button>
+  <div id="careerSaved" class="feedback">Seu perfil ainda não foi configurado.</div>
  </div>
- <div class="panel"><h3>Central de editais</h3><p>O aplicativo deve apresentar edital vigente, provas anteriores, gabaritos, disciplinas, requisitos e etapas físicas/médicas apenas quando houver fonte oficial identificada.</p><p class="pill">Status inicial: aguardando curadoria de fontes oficiais</p><p class="muted">Não há previsão automática de próximo edital. Uma previsão só será exibida com fonte, data de consulta e indicação clara de que não é confirmação oficial.</p></div>
+ <div class="panel"><h3>Como o perfil será utilizado</h3><ul><li>O curso e o período ajudam a reconhecer conhecimentos prévios, sem presumir domínio automático das matérias.</li><li>As disciplinas do edital orientam a seleção dos conteúdos do plano.</li><li>As dificuldades recebem mais sessões de estudo e revisão.</li><li>O tempo e os dias disponíveis definem o tamanho da rotina.</li></ul><p class="muted">Se o edital ainda não estiver disponível, o plano será provisório e deverá ser ajustado quando a publicação oficial sair.</p></div>
 </section>
 <section id="editais" class="tab hidden">
  <div class="panel"><h2>Inteligência de Editais</h2><p class="muted">Central regional de concursos de segurança pública. Curadoria inicial: RJ, SP, MG e DF, além das carreiras federais.</p>
@@ -414,7 +434,7 @@ document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>go(b.dataset.t
 function renderStats(){let logs=state.logs;document.getElementById("days").textContent=new Set(logs.map(x=>x.date)).size;document.getElementById("minutes").textContent=logs.reduce((a,x)=>a+(+x.minutes||0),0);let completed=week.filter((w,i)=>logs.some(l=>l.weekday===i)).length;document.getElementById("done").textContent=Math.round(completed/7*100)+"%";let total=state.scores.reduce((a,x)=>a+x.total,0),correct=state.scores.reduce((a,x)=>a+x.correct,0);document.getElementById("accuracy").textContent=total?Math.round(correct/total*100)+"%":"—";document.getElementById("weekBar").style.width=(completed/7*100)+"%";document.getElementById("weekText").textContent=completed+" de 7 dias concluídos"}
 function renderWeek(){document.getElementById("weekList").innerHTML=week.map((w,i)=>{let done=state.logs.some(l=>l.weekday===i);return `<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b> ${done?'✓':''}</p><small>${w[2]}</small></div></div>`}).join("")}
 function todayIndex(){let d=new Date().getDay();return d===0?6:d-1}
-function renderToday(){let i=todayIndex(),w=week[i];document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b></p><small>${w[2]}</small></div></div>`}
+function renderToday(){let i=todayIndex(),w=week[i],g=state.generatedPlan,slot=g&&g.slots.find(x=>x.day===new Date().getDay());if(slot){document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${w[0]}</div><div><p><b>${slot.subject}</b></p><small>${slot.minutes} min • ${slot.task}</small></div></div>`}else{document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b></p><small>${w[2]}</small></div></div>`}}
 function renderSubjects(){document.getElementById("subjectGrid").innerHTML=subjects.map((s,i)=>`<button class="tile" onclick="openLesson(${i})"><b>${s.icon} ${s.name}</b><small>${s.lesson}</small></button>`).join("");document.getElementById("allSubjects").innerHTML=subjects.map(s=>`<div class="task"><div>${s.icon}</div><div><b>${s.name}</b><br><small class="muted">${s.lesson}</small></div></div>`).join("");document.getElementById("studySubject").innerHTML=subjects.map(s=>`<option>${s.name}</option>`).join("")}
 function openLesson(i){
   activeLessonIndex=i;
@@ -442,6 +462,7 @@ function importData(){let f=document.getElementById("importFile").files[0];if(!f
 document.getElementById("studyDate").value=localDate();
 document.getElementById("hello").textContent=(new Date().getHours()<12?"Bom dia!":new Date().getHours()<18?"Boa tarde!":"Boa noite!")+" Vamos avançar rumo à farda.";
 renderSubjects();renderWeek();renderToday();renderQuiz();renderStats();renderHistory();
+loadPlan();
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{});
 
 // Rumo à Farda 2.0 — plano configurável, lembretes, progressão e insígnias
@@ -450,8 +471,39 @@ state.lessonScores=state.lessonScores||[]; state.badges=state.badges||[];
 let activeLessonIndex=0, reminderTimer=null, lessonAnswered=false;
 const ranks=[['Recruta',0,'Primeiros passos da formação.'],['Soldado',60,'Constância e primeiras avaliações concluídas.'],['Cabo',180,'Base de estudos em construção.'],['Sargento',400,'Conhecimento e disciplina em evolução.'],['Tenente',750,'Boa progressão nas matérias.'],['Capitão',1200,'Preparação consistente e ampla.'],['Major',1800,'Domínio crescente dos conteúdos.'],['Coronel',2600,'Etapa avançada de preparação.'],['General',3600,'Trilha completa e prontidão acadêmica demonstrada.']];
 function saveStudyPlan(){let days=[...document.querySelectorAll('#daysPicker input:checked')].map(x=>+x.value);if(!days.length){alert('Escolha pelo menos um dia de estudo.');return}let minutes=Math.max(5,Math.min(300,+document.getElementById('dailyMinutes').value||20));state.plan={minutes,time:document.getElementById('studyTime').value||'19:00',days};persist();document.querySelector('.pill').textContent=minutes+' min/dia';document.getElementById('reminderStatus').textContent='Plano salvo: '+days.length+' dia(s) por semana, '+minutes+' minutos por sessão.';renderJourney();armReminder()}
-function loadPlan(){document.getElementById('dailyMinutes').value=state.plan.minutes;document.getElementById('studyTime').value=state.plan.time;document.querySelectorAll('#daysPicker input').forEach(x=>x.checked=state.plan.days.includes(+x.value));let c=state.career||'CFO CBMERJ — Oficial Combatente';document.getElementById('career').value=c}
-function saveCareer(){state.career=document.getElementById('career').value;persist();alert('Carreira salva. A personalização detalhada por edital será adicionada na próxima expansão.')}
+function loadPlan(){document.getElementById('dailyMinutes').value=state.plan.minutes;document.getElementById('studyTime').value=state.plan.time;document.querySelectorAll('#daysPicker input').forEach(x=>x.checked=state.plan.days.includes(+x.value));loadPersonalProfile();renderPersonalPlan()}
+function savePersonalProfile(){
+ const p={name:document.getElementById('profileName').value.trim(),education:document.getElementById('profileEducation').value,course:document.getElementById('profileCourse').value.trim(),period:document.getElementById('profilePeriod').value.trim(),institution:document.getElementById('careerName').value.trim(),state:document.getElementById('careerState').value,role:document.getElementById('careerRole').value.trim(),notice:document.getElementById('profileNotice').value.trim(),syllabus:document.getElementById('profileSyllabus').value.trim(),weaknesses:document.getElementById('profileWeaknesses').value.trim(),strengths:document.getElementById('profileStrengths').value.trim(),level:document.getElementById('profileLevel').value};
+ if(!p.institution&&!p.role&&!p.syllabus){alert('Informe ao menos o concurso desejado, o cargo ou as disciplinas do edital.');return}
+ state.profile=p;state.career=p.institution||p.role;persist();
+ document.getElementById('careerSaved').textContent='Perfil salvo neste aparelho. Ele será incluído no backup e na sincronização quando sua conta estiver configurada.';
+}
+function loadPersonalProfile(){
+ const p=state.profile||{};const fields={profileName:'name',profileEducation:'education',profileCourse:'course',profilePeriod:'period',careerName:'institution',careerState:'state',careerRole:'role',profileNotice:'notice',profileSyllabus:'syllabus',profileWeaknesses:'weaknesses',profileStrengths:'strengths',profileLevel:'level'};
+ Object.entries(fields).forEach(([id,key])=>{const el=document.getElementById(id);if(el&&p[key]!=null)el.value=p[key]});
+ if(p.institution||p.role||p.syllabus)document.getElementById('careerSaved').textContent='Perfil carregado: '+[p.institution,p.role,p.state].filter(Boolean).join(' • ');
+}
+function generatePersonalPlan(){
+ const p=state.profile||{};const days=[...document.querySelectorAll('#daysPicker input:checked')].map(x=>+x.value);if(!days.length){alert('Escolha pelo menos um dia de estudo.');return}
+ const minutes=Math.max(5,Math.min(300,+document.getElementById('dailyMinutes').value||30));state.plan={...(state.plan||{}),minutes,time:document.getElementById('studyTime').value||'19:00',days};
+ const raw=(p.syllabus||'').split(/[\n;,]+/).map(x=>x.trim()).filter(Boolean);
+ const weak=(p.weaknesses||'').split(/[\n;,]+/).map(x=>x.trim().toLowerCase()).filter(Boolean);
+ const strengths=(p.strengths||'').split(/[\n;,]+/).map(x=>x.trim().toLowerCase()).filter(Boolean);
+ let topics=raw.length?raw:(typeof subjects!=='undefined'?subjects.map(x=>x.name):['Língua Portuguesa','Raciocínio lógico','Conhecimentos específicos']);
+ topics=[...new Set(topics)].slice(0,24);
+ const ranked=topics.map((name,i)=>({name,weight:weak.some(w=>name.toLowerCase().includes(w)||w.includes(name.toLowerCase()))?3:strengths.some(s=>name.toLowerCase().includes(s)||s.includes(name.toLowerCase()))?1:2,idx:i}));
+ const slots=days.map((day,i)=>{let ordered=ranked.slice().sort((a,b)=>b.weight-a.weight||((a.idx+i)%ranked.length)-((b.idx+i)%ranked.length));let item=ordered[i%ordered.length]||ranked[0];return {day,subject:item.name,minutes,task:i%3===0?'Estudo do conteúdo + anotações':i%3===1?'Questões e correção comentada':'Revisão ativa + registro de dúvidas'}});
+ state.generatedPlan={createdAt:new Date().toISOString(),topics,slots,minutes,days,notice:p.notice||'',isProvisional:!p.syllabus,profileCourse:p.course||'',profilePeriod:p.period||''};
+ persist();renderPersonalPlan();renderToday();
+}
+function renderPersonalPlan(){
+ const out=document.getElementById('personalPlanOutput');if(!out)return;const g=state.generatedPlan;
+ if(!g){out.innerHTML='<p class="muted">Salve seu perfil e clique em Gerar meu plano individual.</p>';document.getElementById('personalPlanStatus').textContent='Ainda não gerado';return}
+ const names=['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'];
+ document.getElementById('personalPlanStatus').textContent=g.isProvisional?'Plano provisório':'Baseado no conteúdo informado';
+ out.innerHTML='<div class="feedback"><b>'+(g.isProvisional?'Plano provisório: disciplinas-base, aguardando o conteúdo do edital.':'Plano montado a partir das disciplinas informadas.')+'</b><br>'+g.minutes+' minutos por sessão • '+g.slots.length+' dias por semana'+(g.profileCourse?' • Curso: '+g.profileCourse:'')+(g.profilePeriod?' ('+g.profilePeriod+')':'')+'</div>'+g.slots.map(s=>'<div class="task"><div class="day">'+names[s.day].slice(0,3).toUpperCase()+'</div><div><b>'+s.subject+'</b><br><small>'+s.minutes+' min • '+s.task+'</small></div></div>').join('')+'<p class="muted">A distribuição é uma sugestão de organização, não uma previsão de aprovação. Confira o edital e ajuste os tópicos com fontes oficiais.</p>';
+}
+
 function enableReminders(){if(!('Notification'in window)){document.getElementById('reminderStatus').textContent='Este navegador não oferece notificações.';return}Notification.requestPermission().then(p=>{document.getElementById('reminderStatus').textContent=p==='granted'?'Notificações autorizadas. Mantenha o aplicativo aberto no horário escolhido para receber o lembrete.': 'Permissão não concedida. Você ainda pode consultar seu plano no aplicativo.';armReminder()})}
 function armReminder(){if(reminderTimer)clearInterval(reminderTimer);reminderTimer=setInterval(()=>{let now=new Date(),hm=String(now.getHours()).padStart(2,'0')+':'+String(now.getMinutes()).padStart(2,'0');if(hm===state.plan.time&&state.plan.days.includes(now.getDay())&&localStorage.getItem('lastRumoReminder')!==localDate()){localStorage.setItem('lastRumoReminder',localDate());if('Notification'in window&&Notification.permission==='granted')new Notification('Hora de avançar rumo à farda!',{body:'Sua missão de hoje: '+state.plan.minutes+' minutos de estudo.'});else alert('Hora de estudar! Sua meta de hoje é '+state.plan.minutes+' minutos.')}} ,30000)}
 function calcPoints(){let mins=state.logs.reduce((a,x)=>a+(+x.minutes||0),0),quiz=state.lessonScores.reduce((a,x)=>a+(x.correct||0)*4,0),lessons=state.lessonScores.length*20,streak=new Set(state.logs.map(x=>x.date)).size*5;return Math.floor(mins/5)+quiz+lessons+streak}

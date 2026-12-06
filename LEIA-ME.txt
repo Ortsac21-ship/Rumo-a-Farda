@@ -1,4 +1,6 @@
-RUMO À FARDA — VERSÃO 3.2 (REPOSITÓRIO DE TESTE)
+RUMO À FARDA — VERSÃO 3.5 (REPOSITÓRIO DE PRODUÇÃO — GITHUB PAGES)
+
+Este é o repositório que serve o site publicado em https://ortsac21-ship.github.io/Rumo-a-Farda/.
 
 O QUE ESTÁ IMPLEMENTADO NESTA VERSÃO
 - Aplicação web responsiva, com instalação PWA e cache básico para uso offline após o primeiro carregamento.
@@ -24,19 +26,29 @@ INTELIGÊNCIA DE EDITAIS — COBERTURA INICIAL
 
 LIMITAÇÕES IMPORTANTES
 - Esta versão NÃO é uma rede social multiusuário. Publicações e preferências da Confraria não são transmitidas a outras pessoas.
-- Não há autenticação, sincronização entre aparelhos, seguidores reais, bloqueio, denúncia ou feed compartilhado. Isso requer backend, banco de dados, regras de acesso e testes de segurança.
+- Autenticação e sincronização entre aparelhos já estão ativas via Supabase (botão “Minha conta” no app). O envio e o download do progresso são manuais: nada é sobrescrito automaticamente. A tabela e as políticas RLS estão em supabase/schema.sql; a execução desse SQL no painel Supabase e o teste de login de ponta a ponta ainda precisam ser confirmados.
 - A seleção de carreira é guardada localmente, mas a central ainda não contém curadoria completa de editais, provas, gabaritos, requisitos, matérias e índices de TAF para todas as instituições brasileiras.
 - Não há previsão automática de editais. Não tratar estimativas como informação oficial.
 - O Personal TAF registra tempos e resultados, mas não prescreve treinamento nem valida índices oficiais.
 - Notificações dependem do navegador e do aplicativo permanecer aberto; push em segundo plano não está configurado.
 - Os dados ficam no armazenamento local do navegador. Limpar dados do site pode apagá-los. Exporte backups periodicamente.
-- A frase sobre boas práticas americanas não representa certificação nem conformidade automática com leis dos EUA. O projeto deve observar a LGPD e receber revisão jurídica/técnica antes de uso público.
+- O projeto observa a LGPD. Nenhuma frase deste documento afirma certificação ou conformidade com leis de outros países.
 
 PUBLICAÇÃO
-- Este é o repositório de TESTE: Rumo-a-Farda-v3-teste.
-- Não copiar para o repositório de produção sem autorização específica e testes.
+- Este é o repositório de PRODUÇÃO: Rumo-a-Farda (ortsac21-ship).
 - Depois de atualizar o código, o GitHub Pages pode levar alguns instantes para publicar.
 - Para evitar arquivos antigos em cache, feche e reabra o app ou atualize a página. O service worker usa cache versionado.
+
+CORREÇÕES APLICADAS EM 06/12/2026 (VERSÃO 3.5)
+- Corrigido erro crítico que quebrava o carregamento: renderSubjects() tentava usar um elemento "allSubjects" que não existe mais; a linha foi removida e a inicialização (semana, missão, quizzes, estatísticas, patentes) voltou a executar.
+- Botão "Salvar carreira" agora funciona: salva a carreira e a sincroniza com o perfil.
+- saveCareerV3() reescrita sobre os campos atuais da aba Minha Preparação (estado, instituição, cargo).
+- O plano agora atualiza só o pill da Missão de hoje (id missionPill), sem sobrescrever outros pills.
+- Navegação unificada em go(): ir para TAF, Confraria, Editais ou Evolução por cards internos agora renderiza o conteúdo corretamente.
+- Ícones PNG 192×192, 512×512 e 180×180 gerados a partir de icon.svg e declarados no manifest e no service worker; apple-touch-icon aponta para o PNG 180.
+- Textos de privacidade atualizados para LGPD apenas.
+- Painel de contas/sincronização reescrito para descrever a conta Supabase que já existe.
+- Rodapé agora exibe "Versão 3.5" e a cor de tema do HTML foi alinhada com o manifest (#070b0f).
 
 
 

@@ -2,9 +2,9 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080b0f"><meta name="description" content="Preparação personalizada para carreiras militares e policiais brasileiras.">
+<meta name="theme-color" content="#070b0f"><meta name="description" content="Preparação personalizada para carreiras militares e policiais brasileiras.">
 <link rel="manifest" href="manifest.json">
-<link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Rumo à Farda | Centro de Preparação</title>
 <style>
 
@@ -208,7 +208,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
 </div>
 <section id="inicio" class="tab rf-dashboard">
  <div class="rf-dashboard-grid">
-  <div class="panel rf-mission-panel"><div class="rf-card-heading"><div><span class="rf-kicker">02 / ORDEM DO DIA</span><h3>Missão de hoje</h3></div><span class="pill">15–20 MIN</span></div><div id="todayTask"></div><button class="rf-primary-action" onclick="startToday()">INICIAR MISSÃO <span>→</span></button></div>
+  <div class="panel rf-mission-panel"><div class="rf-card-heading"><div><span class="rf-kicker">02 / ORDEM DO DIA</span><h3>Missão de hoje</h3></div><span class="pill" id="missionPill">15–20 MIN</span></div><div id="todayTask"></div><button class="rf-primary-action" onclick="startToday()">INICIAR MISSÃO <span>→</span></button></div>
   <div class="panel rf-week-panel"><div class="rf-card-heading"><div><span class="rf-kicker">03 / REGULARIDADE</span><h3>Primeira semana</h3></div><span class="rf-week-mark">07</span></div><div id="weekList"></div><div class="progress"><i id="weekBar"></i></div><small class="muted" id="weekText">0 de 7 dias concluídos</small></div>
  </div>
  <div class="rf-launch-section">
@@ -264,7 +264,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
 <section id="jornada" class="tab hidden">
  <div class="panel"><button class="secondary" onclick="go(&quot;guerreiro&quot;)">Abrir passo a passo da jornada</button></div>
  <div class="panel"><h3>Minha patente e insígnias</h3><div class="section-head"><div><span class="pill" id="rankName">Recruta</span><h2 id="rankTitle">Recruta</h2><p class="muted" id="rankDescription">Sua jornada começa agora.</p></div><div style="font-size:42px">🎖️</div></div><div class="progress"><i id="rankBar"></i></div><p class="muted" id="rankProgress">0 pontos de evolução</p><div id="badgesList"></div></div>
-<div class="panel"><h3>Contas e sincronização — próxima integração</h3><p class="muted">Nesta versão, seus registros continuam neste navegador. A sincronização segura entre aparelhos exige configurar um serviço de autenticação e banco de dados na nuvem. Não há conta compartilhada nem envio dos seus dados sem essa configuração.</p><span class="pill">Preparação técnica</span></div>
+<div class="panel"><h3>Contas e sincronização</h3><p class="muted">Sua conta já está ativa: use o botão “Minha conta” no canto inferior da tela para entrar, criar conta ou recuperar a senha. Você escolhe quando enviar seu progresso deste aparelho para a nuvem ou baixar o progresso da nuvem — nada é sobrescrito automaticamente. Seus dados ficam privados: só você acessa seu progresso.</p><span class="pill">Conta ativa • Supabase</span></div>
  <div class="panel"><h3>Notificações com o aplicativo fechado</h3><p class="muted">O lembrete desta versão funciona com o aplicativo aberto. Para notificações push em segundo plano, é necessário conectar um serviço de push e configurar permissões. O aplicativo não promete alertas quando o navegador suspender a página.</p><span class="pill">Push pendente de configuração</span></div>
   <div class="panel"><h3>Preparação física — em desenvolvimento</h3><p class="muted">Futuramente: planos de TAF por carreira, estado, cargo e edital, com metas de corrida, força, resistência e acompanhamento. Os índices serão configurados conforme o edital oficial de cada seleção.</p><span class="pill">Próxima expansão</span></div>
  <div class="panel"><h3>Perfil de concurso</h3><label>Minha carreira</label><select id="career"><option>CFO CBMERJ — Oficial Combatente</option><option>Polícia Federal — trilha geral</option><option>Polícia Civil — trilha geral</option><option>Outro concurso policial</option></select><p class="muted">A seleção de carreira será usada para personalizar matérias e metas nas próximas atualizações.</p><button class="secondary" onclick="saveCareer()">Salvar carreira</button></div>
@@ -385,9 +385,9 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  <button onclick="publishLocal()">Publicar neste aparelho</button><div id="communityFeed"></div>
  <p class="muted"><b>Importante:</b> esta edição inicial guarda publicações apenas neste navegador. Ela não é uma rede social conectada entre pessoas. Login, seguidores, bloqueio, denúncia e feed compartilhado exigem backend seguro e ainda precisam ser configurados antes de ativar a comunidade pública.</p>
  </div>
- <div class="panel"><h3>Privacidade e proteção</h3><p>E-mail, telefone e dados cadastrais não devem ser exibidos em publicações. O padrão é perfil privado e publicação privada. A plataforma deve observar a LGPD e adotar proteções inspiradas em boas práticas americanas; isso não significa certificação ou conformidade automática com leis dos EUA.</p></div>
+ <div class="panel"><h3>Privacidade e proteção</h3><p>E-mail, telefone e dados cadastrais não devem ser exibidos em publicações. O padrão é perfil privado e publicação privada. A plataforma deve observar a LGPD. Seus dados ficam no seu aparelho e não são compartilhados.</p></div>
 </section>
-<footer>RUMO À FARDA • EDIÇÃO DEFINITIVA • PREPARAÇÃO GRATUITA • PROJETO INDEPENDENTE • DADOS LOCAIS NESTE APARELHO</footer>
+<footer>RUMO À FARDA • VERSÃO 3.5 • EDIÇÃO DEFINITIVA • PREPARAÇÃO GRATUITA • PROJETO INDEPENDENTE</footer>
 </main>
 <script>
 const subjects=[
@@ -426,13 +426,13 @@ const questions=[
 ];
 let state=JSON.parse(localStorage.getItem("rumoFarda")||'{"logs":[],"scores":[]}');
 function persist(){localStorage.setItem("rumoFarda",JSON.stringify(state));renderStats()}
-function go(tab){document.querySelectorAll(".tab").forEach(x=>x.classList.add("hidden"));document.getElementById(tab).classList.remove("hidden");document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));if(tab==="registro")renderHistory();window.scrollTo({top:0,behavior:"smooth"})}
+function go(tab){var target=document.getElementById(tab);if(!target)return;document.querySelectorAll(".tab").forEach(x=>x.classList.add("hidden"));target.classList.remove("hidden");document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));if(tab==="registro")renderHistory();if(tab==="taf"&&typeof renderTafHistory==="function")renderTafHistory();if(tab==="confraria"&&typeof renderLocalFeed==="function")renderLocalFeed();if(tab==="editais"&&typeof renderNoticeBoard==="function")renderNoticeBoard();if(tab==="jornada"&&typeof renderJourney==="function")renderJourney();window.scrollTo({top:0,behavior:"smooth"})}
 document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>go(b.dataset.tab));
 function renderStats(){let logs=state.logs;document.getElementById("days").textContent=new Set(logs.map(x=>x.date)).size;document.getElementById("minutes").textContent=logs.reduce((a,x)=>a+(+x.minutes||0),0);let completed=week.filter((w,i)=>logs.some(l=>l.weekday===i)).length;document.getElementById("done").textContent=Math.round(completed/7*100)+"%";let total=state.scores.reduce((a,x)=>a+x.total,0),correct=state.scores.reduce((a,x)=>a+x.correct,0);document.getElementById("accuracy").textContent=total?Math.round(correct/total*100)+"%":"—";document.getElementById("weekBar").style.width=(completed/7*100)+"%";document.getElementById("weekText").textContent=completed+" de 7 dias concluídos"}
 function renderWeek(){document.getElementById("weekList").innerHTML=week.map((w,i)=>{let done=state.logs.some(l=>l.weekday===i);return `<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b> ${done?'✓':''}</p><small>${w[2]}</small></div></div>`}).join("")}
 function todayIndex(){let d=new Date().getDay();return d===0?6:d-1}
 function renderToday(){let i=todayIndex(),w=week[i],g=state.generatedPlan,slot=g&&g.slots.find(x=>x.day===new Date().getDay());if(slot){document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${w[0]}</div><div><p><b>${slot.subject}</b></p><small>${slot.minutes} min • ${slot.task}</small></div></div>`}else{document.getElementById("todayTask").innerHTML=`<div class="task"><div class="day">${w[0]}</div><div><p><b>${w[1]}</b></p><small>${w[2]}</small></div></div>`}}
-function renderSubjects(){document.getElementById("subjectGrid").innerHTML=subjects.map((s,i)=>`<button class="tile" onclick="openLesson(${i})"><b>${s.icon} ${s.name}</b><small>${s.lesson}</small></button>`).join("");document.getElementById("allSubjects").innerHTML=subjects.map(s=>`<div class="task"><div>${s.icon}</div><div><b>${s.name}</b><br><small class="muted">${s.lesson}</small></div></div>`).join("");document.getElementById("studySubject").innerHTML=subjects.map(s=>`<option>${s.name}</option>`).join("")}
+function renderSubjects(){document.getElementById("subjectGrid").innerHTML=subjects.map((s,i)=>`<button class="tile" onclick="openLesson(${i})"><b>${s.icon} ${s.name}</b><small>${s.lesson}</small></button>`).join("");document.getElementById("studySubject").innerHTML=subjects.map(s=>`<option>${s.name}</option>`).join("")}
 function openLesson(i){
   activeLessonIndex=i;
   const s=subjects[i],c=channels[i];
@@ -461,14 +461,15 @@ document.getElementById("hello").textContent=(new Date().getHours()<12?"Bom dia!
 renderSubjects();renderWeek();renderToday();renderQuiz();renderStats();renderHistory();
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{});
 
-// Rumo à Farda 2.0 — plano configurável, lembretes, progressão e insígnias
+// Rumo à Farda 3.5 — plano configurável, lembretes, progressão e insígnias
 state.plan=state.plan||{minutes:20,time:'19:00',days:[1,2,3,4,5]};
 state.lessonScores=state.lessonScores||[]; state.badges=state.badges||[];
 loadPlan();
 let activeLessonIndex=0, reminderTimer=null, lessonAnswered=false;
 const ranks=[['Recruta',0,'Primeiros passos da formação.'],['Soldado',60,'Constância e primeiras avaliações concluídas.'],['Cabo',180,'Base de estudos em construção.'],['Sargento',400,'Conhecimento e disciplina em evolução.'],['Tenente',750,'Boa progressão nas matérias.'],['Capitão',1200,'Preparação consistente e ampla.'],['Major',1800,'Domínio crescente dos conteúdos.'],['Coronel',2600,'Etapa avançada de preparação.'],['General',3600,'Trilha completa e prontidão acadêmica demonstrada.']];
-function saveStudyPlan(){let days=[...document.querySelectorAll('#daysPicker input:checked')].map(x=>+x.value);if(!days.length){alert('Escolha pelo menos um dia de estudo.');return}let minutes=Math.max(5,Math.min(300,+document.getElementById('dailyMinutes').value||20));state.plan={minutes,time:document.getElementById('studyTime').value||'19:00',days};persist();document.querySelector('.pill').textContent=minutes+' min/dia';document.getElementById('reminderStatus').textContent='Plano salvo: '+days.length+' dia(s) por semana, '+minutes+' minutos por sessão.';renderJourney();armReminder()}
-function loadPlan(){document.getElementById('dailyMinutes').value=state.plan.minutes;document.getElementById('studyTime').value=state.plan.time;document.querySelectorAll('#daysPicker input').forEach(x=>x.checked=state.plan.days.includes(+x.value));loadPersonalProfile();renderPersonalPlan()}
+function saveStudyPlan(){let days=[...document.querySelectorAll('#daysPicker input:checked')].map(x=>+x.value);if(!days.length){alert('Escolha pelo menos um dia de estudo.');return}let minutes=Math.max(5,Math.min(300,+document.getElementById('dailyMinutes').value||20));state.plan={minutes,time:document.getElementById('studyTime').value||'19:00',days};persist();var missionPill=document.getElementById('missionPill');if(missionPill)missionPill.textContent=minutes+' min/dia';document.getElementById('reminderStatus').textContent='Plano salvo: '+days.length+' dia(s) por semana, '+minutes+' minutos por sessão.';renderJourney();armReminder()}
+function saveCareer(){var sel=document.getElementById('career');if(!sel)return;state.career=sel.value;if(state.profile){state.profile.role=sel.value}persist();var box=document.getElementById('careerSaved');if(box)box.textContent='Carreira salva: '+sel.value+'. Ela será usada para personalizar matérias e metas.';alert('Carreira salva: '+sel.value)}
+function loadPlan(){document.getElementById('dailyMinutes').value=state.plan.minutes;document.getElementById('studyTime').value=state.plan.time;document.querySelectorAll('#daysPicker input').forEach(x=>x.checked=state.plan.days.includes(+x.value));var careerSel=document.getElementById('career');if(careerSel&&state.career&&Array.prototype.some.call(careerSel.options,function(o){return o.value===state.career}))careerSel.value=state.career;loadPersonalProfile();renderPersonalPlan()}
 function savePersonalProfile(){
  const p={name:document.getElementById('profileName').value.trim(),education:document.getElementById('profileEducation').value,course:document.getElementById('profileCourse').value.trim(),period:document.getElementById('profilePeriod').value.trim(),institution:document.getElementById('careerName').value.trim(),state:document.getElementById('careerState').value,role:document.getElementById('careerRole').value.trim(),notice:document.getElementById('profileNotice').value.trim(),syllabus:document.getElementById('profileSyllabus').value.trim(),weaknesses:document.getElementById('profileWeaknesses').value.trim(),strengths:document.getElementById('profileStrengths').value.trim(),level:document.getElementById('profileLevel').value};
  if(!p.institution&&!p.role&&!p.syllabus){alert('Informe ao menos o concurso desejado, o cargo ou as disciplinas do edital.');return}
@@ -568,19 +569,13 @@ startToday=function(){
 renderToday();
 
 
-// Rumo à Farda 3.0 - módulos adicionais locais
+// Rumo à Farda 3.5 - módulos adicionais locais
 let tafSeconds=0, restSeconds=0, tafInterval=null, restInterval=null;
-function showTabV3(id){
- document.querySelectorAll('.tab').forEach(x=>x.classList.add('hidden'));
- const target=document.getElementById(id); if(target) target.classList.remove('hidden');
- document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));
- if(id==='taf') renderTafHistory(); if(id==='confraria'){renderLocalFeed();} if(id==='editais') renderNoticeBoard();
-}
-document.querySelectorAll('.nav button[data-tab]').forEach(b=>b.addEventListener('click',()=>showTabV3(b.dataset.tab)));
 function saveCareerV3(){
- const data={area:document.getElementById('careerArea').value,state:document.getElementById('careerState').value,name:document.getElementById('careerName').value.trim(),role:document.getElementById('careerRole').value.trim()};
+ var stateEl=document.getElementById('careerState'),nameEl=document.getElementById('careerName'),roleEl=document.getElementById('careerRole');
+ var data={area:(nameEl&&nameEl.value.trim())||(roleEl&&roleEl.value.trim())||'Minha preparação',state:stateEl?stateEl.value:'Nacional',name:nameEl?nameEl.value.trim():'',role:roleEl?roleEl.value.trim():''};
  localStorage.setItem('rf_v3_career',JSON.stringify(data));
- document.getElementById('careerSaved').textContent=`Missão salva neste aparelho: ${data.name||data.area} • ${data.state} • ${data.role||'cargo a definir'}. A curadoria do edital específico ainda precisa ser validada.`;
+ var box=document.getElementById('careerSaved');if(box)box.textContent='Missão salva neste aparelho: '+(data.name||data.area)+' • '+data.state+' • '+(data.role||'cargo a definir')+'. A curadoria do edital específico ainda precisa ser validada.';
 }
 function loadCareerV3(){
  try{

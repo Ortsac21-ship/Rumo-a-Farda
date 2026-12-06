@@ -28,15 +28,19 @@
  const email=el('input',{type:'email',placeholder:'Seu e-mail',autocomplete:'email'}),pass=el('input',{type:'password',placeholder:'Senha (mínimo 8 caracteres)',autocomplete:'current-password'});card.append(email,pass);
  const msg=el('div',{id:'rfSyncStatus',class:'rf-status'});card.append(msg);
  const actions=el('div');card.append(actions);
- const act=(label,fn,secondary=false)=>{const b=el('button',{type:'button',class:secondary?'rf-secondary':''},label);b.onclick=fn;actions.append(b)};
+ const act=(label,fn,secondary=false)=>{const b=el('button',{type:'button',class:secondary?'rf-secondary':''},label);b.onclick=fn;actions.append(b);return b};
  const close=()=>wrap.style.display='none';act('Fechar',close,true);
  if(!ready){msg.textContent='Configuração pendente: conecte um projeto Supabase e preencha supabase-config.js. O login ainda não está ativo.';btn.onclick=()=>wrap.style.display='flex';return}
  client=window.supabase.createClient(cfg.url,cfg.anonKey);
  const auth=async mode=>{try{status('Aguarde…');const e=email.value.trim(),p=pass.value;if(!e||!p)throw new Error('Informe e-mail e senha.');let res;const appUrl='https://ortsac21-ship.github.io/Rumo-a-Farda/';if(mode==='signup')res=await client.auth.signUp({email:e,password:p,options:{emailRedirectTo:appUrl}});else if(mode==='reset')res=await client.auth.resetPasswordForEmail(e,{redirectTo:appUrl});else res=await client.auth.signInWithPassword({email:e,password:p});if(res.error)throw res.error;status(mode==='signup'?'Cadastro enviado. Confira seu e-mail para confirmar a conta.':mode==='reset'?'Se o e-mail estiver cadastrado, você receberá instruções.':'Login realizado.');}catch(e){status(e.message||'Erro de autenticação.')}}; 
  act('Entrar',()=>auth('login'));act('Criar conta',()=>auth('signup'),true);act('Recuperar senha',()=>auth('reset'),true);
+ const updatePasswordBtn=act('Definir nova senha',async()=>{try{const p=pass.value;if(!p||p.length<8)throw new Error('A nova senha deve ter pelo menos 8 caracteres.');status('Atualizando senha…');const {error}=await client.auth.updateUser({password:p});if(error)throw error;status('Senha atualizada. Agora você pode entrar com a nova senha.');pass.value='';recoveryMode=false;updatePasswordBtn.style.display='none';}catch(e){status(e.message||'Não foi possível atualizar a senha.')}},true);
+ updatePasswordBtn.style.display='none';
+ let recoveryMode=location.hash.includes('type=recovery');
+ if(recoveryMode){updatePasswordBtn.style.display='inline-block';status('Defina uma nova senha para concluir a recuperação da conta.');}
  const syncArea=el('div');card.append(syncArea);
  const refresh=async()=>{const {data}=await client.auth.getUser();user=data.user||null;syncArea.innerHTML='';if(!user){status('Não conectado.');return}status('Conectado: '+user.email);const b1=el('button',{},'Enviar este aparelho para a nuvem');b1.onclick=()=>syncNow('local');const b2=el('button',{class:'rf-secondary'},'Baixar progresso da nuvem');b2.onclick=()=>{if(confirm('Isso substituirá os dados locais deste navegador pelos dados da nuvem. Deseja continuar?'))syncNow('cloud')};const b3=el('button',{class:'rf-secondary'},'Sair');b3.onclick=async()=>{await client.auth.signOut();user=null;refresh()};syncArea.append(el('p',{},'Escolha quando enviar ou baixar seu progresso. Não sobrescrevemos seus dados automaticamente.'),b1,b2,b3);};
- client.auth.onAuthStateChange(()=>setTimeout(refresh,0));refresh();btn.onclick=()=>{wrap.style.display='flex';refresh()};
+ client.auth.onAuthStateChange((event)=>{if(event==='PASSWORD_RECOVERY'){recoveryMode=true;updatePasswordBtn.style.display='inline-block';status('Defina uma nova senha para concluir a recuperação da conta.')}setTimeout(refresh,0)});refresh();btn.onclick=()=>{wrap.style.display='flex';refresh()};
  }
  function start(){panel()}
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();

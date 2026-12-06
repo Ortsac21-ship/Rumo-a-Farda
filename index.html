@@ -261,13 +261,6 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
 </section>
 
 <section id="jornada" class="tab hidden">
- <div class="panel"><h3>Meu plano diário</h3><p class="muted">Defina sua disponibilidade. O plano organiza seus dias e a duração de cada sessão.</p>
- <label>Minutos disponíveis por dia</label><input id="dailyMinutes" type="number" min="5" max="300" value="20">
- <label>Horário preferido para estudar</label><input id="studyTime" type="time" value="19:00">
- <label>Dias de estudo</label><div class="grid" id="daysPicker">
- <label><input type="checkbox" value="1" checked> Segunda</label><label><input type="checkbox" value="2" checked> Terça</label><label><input type="checkbox" value="3" checked> Quarta</label><label><input type="checkbox" value="4" checked> Quinta</label><label><input type="checkbox" value="5" checked> Sexta</label><label><input type="checkbox" value="6"> Sábado</label><label><input type="checkbox" value="0"> Domingo</label></div>
- <button onclick="saveStudyPlan()">Salvar meu plano</button> <button class="secondary" onclick="enableReminders()">Ativar notificações</button><p class="muted" id="reminderStatus">Notificações dependem da permissão do navegador. O lembrete funciona enquanto o app estiver aberto.</p>
- </div>
  <div class="panel"><h3>Minha patente e insígnias</h3><div class="section-head"><div><span class="pill" id="rankName">Recruta</span><h2 id="rankTitle">Recruta</h2><p class="muted" id="rankDescription">Sua jornada começa agora.</p></div><div style="font-size:42px">🎖️</div></div><div class="progress"><i id="rankBar"></i></div><p class="muted" id="rankProgress">0 pontos de evolução</p><div id="badgesList"></div></div>
 <div class="panel"><h3>Contas e sincronização — próxima integração</h3><p class="muted">Nesta versão, seus registros continuam neste navegador. A sincronização segura entre aparelhos exige configurar um serviço de autenticação e banco de dados na nuvem. Não há conta compartilhada nem envio dos seus dados sem essa configuração.</p><span class="pill">Preparação técnica</span></div>
  <div class="panel"><h3>Notificações com o aplicativo fechado</h3><p class="muted">O lembrete desta versão funciona com o aplicativo aberto. Para notificações push em segundo plano, é necessário conectar um serviço de push e configurar permissões. O aplicativo não promete alertas quando o navegador suspender a página.</p><span class="pill">Push pendente de configuração</span></div>
@@ -462,12 +455,12 @@ function importData(){let f=document.getElementById("importFile").files[0];if(!f
 document.getElementById("studyDate").value=localDate();
 document.getElementById("hello").textContent=(new Date().getHours()<12?"Bom dia!":new Date().getHours()<18?"Boa tarde!":"Boa noite!")+" Vamos avançar rumo à farda.";
 renderSubjects();renderWeek();renderToday();renderQuiz();renderStats();renderHistory();
-loadPlan();
 if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js",{updateViaCache:"none"}).then(reg=>reg.update()).catch(()=>{});
 
 // Rumo à Farda 2.0 — plano configurável, lembretes, progressão e insígnias
 state.plan=state.plan||{minutes:20,time:'19:00',days:[1,2,3,4,5]};
 state.lessonScores=state.lessonScores||[]; state.badges=state.badges||[];
+loadPlan();
 let activeLessonIndex=0, reminderTimer=null, lessonAnswered=false;
 const ranks=[['Recruta',0,'Primeiros passos da formação.'],['Soldado',60,'Constância e primeiras avaliações concluídas.'],['Cabo',180,'Base de estudos em construção.'],['Sargento',400,'Conhecimento e disciplina em evolução.'],['Tenente',750,'Boa progressão nas matérias.'],['Capitão',1200,'Preparação consistente e ampla.'],['Major',1800,'Domínio crescente dos conteúdos.'],['Coronel',2600,'Etapa avançada de preparação.'],['General',3600,'Trilha completa e prontidão acadêmica demonstrada.']];
 function saveStudyPlan(){let days=[...document.querySelectorAll('#daysPicker input:checked')].map(x=>+x.value);if(!days.length){alert('Escolha pelo menos um dia de estudo.');return}let minutes=Math.max(5,Math.min(300,+document.getElementById('dailyMinutes').value||20));state.plan={minutes,time:document.getElementById('studyTime').value||'19:00',days};persist();document.querySelector('.pill').textContent=minutes+' min/dia';document.getElementById('reminderStatus').textContent='Plano salvo: '+days.length+' dia(s) por semana, '+minutes+' minutos por sessão.';renderJourney();armReminder()}

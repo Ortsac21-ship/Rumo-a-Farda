@@ -576,13 +576,11 @@ function saveCareerV3(){
  document.getElementById('careerSaved').textContent=`Missão salva neste aparelho: ${data.name||data.area} • ${data.state} • ${data.role||'cargo a definir'}. A curadoria do edital específico ainda precisa ser validada.`;
 }
 function loadCareerV3(){
- try{const d=JSON.parse(localStorage.getItem('rf_v3_career')||'null');if(!d)return;
- document.getElementById('careerArea').value=d.area||'Militar estadual';
- document.getElementById('careerState').value=d.state||'Nacional';
- document.getElementById('careerName').value=d.name||'';
- document.getElementById('careerRole').value=d.role||'';
- document.getElementById('careerSaved').textContent=`Missão carregada: ${d.name||d.area} • ${d.state} • ${d.role||'cargo a definir'}.`;
- }catch(e){document.getElementById('careerSaved').textContent='Não foi possível carregar a missão salva.'}
+ try{
+  const d=JSON.parse(localStorage.getItem('rf_v3_career')||'null');
+  if(d&&!state.profile){state.profile={institution:d.name||'',role:d.role||'',state:d.state||'Nacional',education:'',course:'',period:'',notice:'',syllabus:'',weaknesses:'',strengths:'',level:'iniciante'};persist()}
+  loadPersonalProfile();renderPersonalPlan();
+ }catch(e){const box=document.getElementById('careerSaved');if(box)box.textContent='Não foi possível recuperar o perfil anterior.'}
 }
 
 const noticeSources=[

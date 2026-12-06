@@ -61,3 +61,14 @@ VERSÃO 3.4 — TRILHA CFO CBMERJ
 - Incluído diagnóstico autoral de 10 questões sobre as regras do edital; não são questões oficiais da UERJ.
 - O concurso CFO/2026 já teve etapas e resultados publicados; a trilha é referência de estudo, não anúncio de inscrições abertas nem garantia de regras para futuro edital.
 - Limite: este painel é o mapa inicial do programa, não uma coleção completa de aulas por tópico. As aulas aprofundadas e seus bancos individuais de 10 questões serão adicionados progressivamente.
+
+
+VERSÃO 3.5 — PERFIL INDIVIDUAL E PLANO INTELIGENTE
+- Navegação reorganizada: Minha Preparação e Plano Inteligente passam a concentrar cadastro de perfil e organização semanal; Minha Evolução mantém patentes e insígnias.
+- Reduzida a repetição entre o plano configurável e os controles de jornada; a disponibilidade semanal agora é definida no Plano Inteligente.
+- Perfil individual: escolaridade, curso em andamento, período/semestre, instituição, estado, cargo, edital, disciplinas, dificuldades, pontos fortes e nível de preparação.
+- Gerador inicial de plano semanal: distribui os conteúdos informados conforme dias e minutos disponíveis, dando prioridade de repetição às dificuldades relatadas. Se não houver disciplinas de edital, usa matérias-base e identifica o plano como provisório.
+- Perfil e plano são gravados dentro da chave local rumoFarda; o backup JSON existente os inclui. O mecanismo de sincronização já contempla essa chave quando a autenticação e a tabela estiverem operacionais.
+- A recuperação de senha ganhou etapa para definir a nova senha após o retorno do link do Supabase.
+- Limites: a geração é uma heurística local, não IA conectada, não lê PDFs automaticamente, não verifica domínio de matérias nem substitui a análise do edital. O usuário deve informar conteúdos corretos e conferir fontes oficiais.
+- Autenticação: supabase/schema.sql contém a tabela e políticas RLS necessárias. O código não consegue confirmar se esse SQL já foi executado no painel Supabase, nem validar confirmação de e-mail, URLs autorizadas ou login real. Teste de ponta a ponta ainda necessário.

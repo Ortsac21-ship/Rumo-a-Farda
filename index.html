@@ -204,7 +204,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  </div>
 </section>
 <div class="nav">
- <button class="active" data-tab="inicio">Início</button><button data-tab="carreira">Minha preparação</button><button data-tab="plano">Plano inteligente</button><button data-tab="estudar">Estudar</button><button data-tab="questoes">Questões</button><button data-tab="registro">Meu diário</button><button data-tab="jornada">Minha evolução</button><button data-tab="guerreiro">Passo a passo</button><button data-tab="cfo">Trilha CFO CBMERJ</button><button data-tab="taf">Personal TAF</button><button data-tab="editais">Inteligência de Editais</button><button data-tab="bancas">Inteligência de Bancas</button><button data-tab="confraria">Confraria</button>
+ <button class="active" data-tab="inicio">Início</button><button data-tab="carreira">Minha preparação</button><button data-tab="plano">Plano inteligente</button><button data-tab="estudar">Centro de estudos</button><button data-tab="editais">Inteligência de concursos</button><button data-tab="taf">Preparação física</button><button data-tab="jornada">Minha evolução</button><button data-tab="confraria">Confraria</button>
 </div>
 <section id="inicio" class="tab rf-dashboard">
  <div class="rf-dashboard-grid">
@@ -223,6 +223,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  <div class="panel rf-principle"><div class="rf-principle-mark">“</div><div><span class="rf-kicker">DIRETRIZ DO GUERREIRO</span><h3>Disciplina antes da intensidade.</h3><p class="muted">Faça o possível hoje, sem transformar o estudo em peso. Se perder um dia, retome no seguinte. A evolução é construída na constância.</p></div><div class="rf-principle-seal">HONRA<br><b>&</b><br>DISCIPLINA</div></div>
 </section>
 <section id="estudar" class="tab hidden">
+ <div class="panel"><div class="section-head"><h3>Centro de estudos</h3><span class="pill">Aprender • praticar • registrar</span></div><button class="secondary" onclick="go(&quot;questoes&quot;)">Abrir centro de questões</button> <button class="secondary" onclick="go(&quot;registro&quot;)">Abrir meu diário</button></div>
  <div class="panel"><h3>Biblioteca de estudos</h3><p class="muted">Selecione uma matéria para abrir a primeira aula. Cada aula introdutória agora possui avaliação específica de 10 questões com correção comentada.</p><div class="subjects" id="subjectGrid"></div></div>
  <div class="panel hidden" id="lessonPanel"><div class="section-head"><h3 id="lessonTitle"></h3><span class="pill">Aula inicial</span></div><div id="lessonBody"></div><p class="muted" id="lessonChannel"></p><a id="youtubeLesson" class="btn" href="#" target="_blank" rel="noopener">▶ Assistir aula gratuita no YouTube</a> <button class="gold" onclick="startLessonQuiz()">Fazer avaliação da aula (10 questões)</button> <button class="secondary" onclick="go('registro')">Registrar esta sessão</button></div>
 <div class="panel hidden" id="lessonQuizPanel"><h3 id="lessonQuizTitle">Avaliação da aula</h3><p class="muted">Questões específicas do assunto selecionado. Ao concluir, você recebe orientação para revisar ou avançar.</p><div id="lessonQuiz"></div><button onclick="gradeLessonQuiz()">Finalizar avaliação</button><div id="lessonQuizResult"></div></div>
@@ -261,6 +262,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
 </section>
 
 <section id="jornada" class="tab hidden">
+ <div class="panel"><button class="secondary" onclick="go(&quot;guerreiro&quot;)">Abrir passo a passo da jornada</button></div>
  <div class="panel"><h3>Minha patente e insígnias</h3><div class="section-head"><div><span class="pill" id="rankName">Recruta</span><h2 id="rankTitle">Recruta</h2><p class="muted" id="rankDescription">Sua jornada começa agora.</p></div><div style="font-size:42px">🎖️</div></div><div class="progress"><i id="rankBar"></i></div><p class="muted" id="rankProgress">0 pontos de evolução</p><div id="badgesList"></div></div>
 <div class="panel"><h3>Contas e sincronização — próxima integração</h3><p class="muted">Nesta versão, seus registros continuam neste navegador. A sincronização segura entre aparelhos exige configurar um serviço de autenticação e banco de dados na nuvem. Não há conta compartilhada nem envio dos seus dados sem essa configuração.</p><span class="pill">Preparação técnica</span></div>
  <div class="panel"><h3>Notificações com o aplicativo fechado</h3><p class="muted">O lembrete desta versão funciona com o aplicativo aberto. Para notificações push em segundo plano, é necessário conectar um serviço de push e configurar permissões. O aplicativo não promete alertas quando o navegador suspender a página.</p><span class="pill">Push pendente de configuração</span></div>
@@ -293,6 +295,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  <div class="panel"><h3>Como o perfil será utilizado</h3><ul><li>O curso e o período ajudam a reconhecer conhecimentos prévios, sem presumir domínio automático das matérias.</li><li>As disciplinas do edital orientam a seleção dos conteúdos do plano.</li><li>As dificuldades recebem mais sessões de estudo e revisão.</li><li>O tempo e os dias disponíveis definem o tamanho da rotina.</li></ul><p class="muted">Se o edital ainda não estiver disponível, o plano será provisório e deverá ser ajustado quando a publicação oficial sair.</p></div>
 </section>
 <section id="editais" class="tab hidden">
+ <div class="panel"><div class="section-head"><h3>Inteligência de concursos</h3><span class="pill">Editais • bancas</span></div><button class="secondary" onclick="go(&quot;bancas&quot;)">Abrir inteligência de bancas</button></div>
  <div class="panel"><h2>Inteligência de Editais</h2><p class="muted">Central regional de concursos de segurança pública. Curadoria inicial: RJ, SP, MG e DF, além das carreiras federais.</p>
  <div class="feedback"><b>Como ler os status:</b> “Edital publicado” significa que existe documento oficial; “em andamento” indica fases do certame, não necessariamente inscrições abertas; “anunciado/planejamento” não substitui edital. Sempre confira a publicação mais recente na fonte oficial.</div>
  <label>Estado ou abrangência</label><select id="noticeState" onchange="renderNoticeBoard()"><option value="Todos">Todos os estados incluídos</option><option value="RJ">Rio de Janeiro</option><option value="SP">São Paulo</option><option value="MG">Minas Gerais</option><option value="DF">Distrito Federal</option><option value="Nacional">Federal / Nacional</option></select>
@@ -364,6 +367,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  </div>
 </section>
 <section id="taf" class="tab hidden">
+ <div class="panel"><div class="section-head"><h3>Preparação física</h3><span class="pill">TAF • trilhas específicas</span></div><button class="secondary" onclick="go(&quot;cfo&quot;)">Abrir trilha CFO CBMERJ</button></div>
  <div class="panel"><h2>Personal TAF</h2><p class="muted">Cronômetros e registros de treino. Os índices oficiais variam por carreira, edital, sexo/faixa etária quando aplicável e etapa; confirme sempre o documento da sua seleção.</p>
  <label>Exercício</label><select id="tafExercise"><option>Corrida</option><option>Flexão</option><option>Abdominal</option><option>Barra</option><option>Natação</option><option>Outro</option></select>
  <div class="grid"><div class="stat"><strong id="tafClock">00:00</strong><span>cronômetro</span></div><div class="stat"><strong id="restClock">00:00</strong><span>descanso</span></div></div>

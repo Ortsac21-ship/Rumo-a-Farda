@@ -439,31 +439,62 @@ body #rfAccountPanel button.rf-secondary{background:#1c2413!important;color:#a8b
    que continua dono do escopo raiz e do cache offline. */
 window.OneSignalDeferred = window.OneSignalDeferred || [];
 OneSignalDeferred.push(async function(OneSignal) {
-  await OneSignal.init({
-    appId: "2ea41414-c113-41d2-a75a-b544f57e902b",
-    serviceWorkerPath: "push/onesignal/OneSignalSDKWorker.js",
-    serviceWorkerParam: { scope: "/Rumo-a-Farda/push/onesignal/" },
-    welcomeNotification: {
-      title: "Rumo à Farda",
-      message: "Avisos ativados! Você vai receber novidades sobre editais, desafios e lembretes de estudo."
-    },
-    persistNotification: false
-  });
+  /* init com try/catch: antes ele estava FORA do try — se o init
+     falhasse, o MutationObserver nunca era instalado e nada
+     acontecia, em silêncio. Agora o erro aparece no console. */
+  try {
+    await OneSignal.init({
+      appId: "2ea41414-c113-41d2-a75a-b544f57e902b",
+      serviceWorkerPath: "push/onesignal/OneSignalSDKWorker.js",
+      serviceWorkerParam: { scope: "/Rumo-a-Farda/push/onesignal/" },
+      welcomeNotification: {
+        title: "Rumo à Farda",
+        message: "Avisos ativados! Você vai receber novidades sobre editais, desafios e lembretes de estudo."
+      },
+      persistNotification: false
+    });
+  } catch (e) {
+    console.error('[Rumo à Farda] OneSignal init falhou:', e);
+    return;
+  }
   /* Pede a permissão UMA vez, só depois do login (quando a classe
-     rf-locked sai do <html>). Guarda a flag para nunca insistir. */
+     rf-locked sai do <html>). A flag rf_push_asked só é gravada quando
+     a permissão DEIXA de ser "default" (concedida ou bloqueada): se o
+     usuário apenas dispensar o pedido, perguntamos de novo no próximo
+     login. O botão manual "Ativar notificações" (painel Minha conta,
+     em sync.js) funciona independente desta flag. */
   try {
     if (!OneSignal.Notifications.isPushSupported()) return;
+    var scheduled = false;
     var askOnce = function() {
+      if (scheduled) return;
+      /* Cura a flag gravada pela versão anterior (que marcava ANTES do
+         pedido): se a permissão ainda é "default", a flag é inválida e
+         é removida — senão quem já teve uma tentativa frustrada nunca
+         mais veria o pedido automático. */
+      if (localStorage.getItem("rf_push_asked") && OneSignal.Notifications.permissionNative === "default") {
+        try { localStorage.removeItem("rf_push_asked"); } catch (e) {}
+      }
       if (localStorage.getItem("rf_push_asked")) return;
       if (OneSignal.Notifications.permissionNative !== "default") return;
-      localStorage.setItem("rf_push_asked", "1");
-      setTimeout(function() { OneSignal.Notifications.requestPermission(); }, 2500);
+      scheduled = true;
+      setTimeout(function() {
+        var p;
+        try { p = OneSignal.Notifications.requestPermission(); } catch (e) { console.error('[Rumo à Farda] OneSignal requestPermission falhou:', e); return; }
+        if (p && typeof p.then === 'function') {
+          p.then(function() {
+            try {
+              if (OneSignal.Notifications.permissionNative !== "default") localStorage.setItem("rf_push_asked", "1");
+            } catch (e) { /* localStorage indisponível: segue sem a flag */ }
+          }).catch(function(e) { console.error('[Rumo à Farda] OneSignal requestPermission falhou:', e); });
+        }
+      }, 2500);
     };
     if (!document.documentElement.classList.contains("rf-locked")) askOnce();
     new MutationObserver(function() {
       if (!document.documentElement.classList.contains("rf-locked")) askOnce();
     }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
-  } catch (e) { /* push indisponível: o app segue normal sem notificações */ }
+  } catch (e) { console.error('[Rumo à Farda] OneSignal (pedido automático de permissão) falhou:', e); }
 });
 </script>
 </head>

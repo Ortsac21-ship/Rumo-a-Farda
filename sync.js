@@ -84,6 +84,49 @@ function translateError(err) {
   if (/email not confirmed/i.test(m)) return 'E-mail ainda não confirmado. Confira a caixa de entrada e a pasta de spam — ou toque em "Reenviar e-mail de confirmação".';
   return m || 'Erro de autenticação.';
 }
+/* Notificações push (OneSignal) — botão manual no painel "Minha conta".
+   Funciona independente da flag rf_push_asked: o usuário pode ativar
+   quando quiser, mesmo que o pedido automático nunca tenha aparecido
+   ou tenha sido dispensado. Se o OneSignal não tiver carregado, só
+   informa que está indisponível — nunca trava o app. */
+function pushState() {
+  const OS = window.OneSignal;
+  if (!OS || !OS.Notifications || typeof OS.Notifications.isPushSupported !== 'function') return { ready: false, supported: false, permission: 'default' };
+  let supported = false;
+  try { supported = !!OS.Notifications.isPushSupported(); } catch { supported = false; }
+  if (!supported) return { ready: true, supported: false, permission: 'default' };
+  let permission = 'default';
+  try { permission = OS.Notifications.permissionNative || 'default'; } catch { permission = 'default'; }
+  return { ready: true, supported: true, permission };
+}
+function pushBlockedHint() {
+  return 'Notificações bloqueadas neste navegador. Para liberar: toque no cadeado ao lado do endereço do site → Configurações do site → Notificações → Permitir. Depois volte aqui e toque em "Ativar notificações".';
+}
+async function requestPushNotifications() {
+  const st = pushState();
+  if (!st.ready) { status('Notificações indisponíveis neste momento. Feche e reabra o app e tente de novo.'); return st; }
+  if (!st.supported) { status('Este navegador não suporta notificações push. Abra o app no Chrome (Android) ou instalado na tela de início para receber avisos com o app fechado.'); return st; }
+  if (st.permission === 'granted') { status('Notificações já ativadas neste aparelho. ✓'); return st; }
+  if (st.permission === 'denied') { status(pushBlockedHint()); return st; }
+  let granted = null;
+  try {
+    const p = window.OneSignal.Notifications.requestPermission();
+    if (p && typeof p.then === 'function') granted = await p;
+  } catch (e) {
+    status('Não foi possível pedir a permissão agora. Tente de novo mais tarde.');
+    return st;
+  }
+  const after = pushState();
+  if (after.permission !== 'default') { try { localStorage.setItem('rf_push_asked', '1'); } catch {} }
+  if (after.permission === 'granted' || granted === true) {
+    status('Notificações ativadas! Você vai receber avisos mesmo com o app fechado.');
+  } else if (after.permission === 'denied' || granted === false) {
+    status(pushBlockedHint());
+  } else {
+    status('Pedido dispensado. Você pode ativar quando quiser tocando em "Ativar notificações" aqui mesmo.');
+  }
+  return after;
+}
 function panel() {
   addStyles();
   const btn = el('button', { id: 'rfAccountBtn', type: 'button' }, '☁ Minha conta'); document.body.append(btn);
@@ -178,7 +221,21 @@ function panel() {
     const b1 = el('button', {}, 'Enviar este aparelho para a nuvem'); b1.onclick = () => syncNow('local');
     const b2 = el('button', { class: 'rf-secondary' }, 'Baixar progresso da nuvem'); b2.onclick = () => { if (confirm('Isso substituirá os dados locais deste navegador pelos dados da nuvem. Deseja continuar?')) syncNow('cloud'); };
     const b3 = el('button', { class: 'rf-secondary' }, 'Sair'); b3.onclick = async () => { await signOut(auth); location.reload(); };
+    /* Botão manual de notificações: aparece no painel da conta, que só
+       é exibido após login com e-mail verificado — a mesma condição do
+       pedido automático. O estado é recalculado a cada abertura do
+       painel (refresh reconstrói a área). */
+    const nState = pushState();
+    const nBtn = el('button', { class: 'rf-secondary' }, nState.permission === 'granted' ? 'Notificações ativadas ✓' : 'Ativar notificações');
+    if (nState.permission === 'granted') nBtn.disabled = true;
+    nBtn.onclick = async () => {
+      nBtn.disabled = true;
+      const after = await requestPushNotifications();
+      if (after && after.permission === 'granted') { nBtn.textContent = 'Notificações ativadas ✓'; nBtn.disabled = true; }
+      else nBtn.disabled = false;
+    };
     syncArea.append(el('p', {}, 'Escolha quando enviar ou baixar seu progresso. Não sobrescrevemos seus dados automaticamente.'), b1, b2, b3);
+    syncArea.append(el('p', {}, 'Avisos do app: receba novidades sobre editais, desafios e lembretes de estudo mesmo com o app fechado.'), nBtn);
   };
   onAuthStateChanged(auth, () => setTimeout(refresh, 0));
   refresh();

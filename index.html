@@ -6,6 +6,7 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Rumo à Farda | Centro de Preparação</title>
+<style>html.rf-locked body>header,html.rf-locked body>main{display:none!important}</style><script>document.documentElement.classList.add('rf-locked')</script>
 <style>
 
 :root{color-scheme:dark;--rf-bg:#070b0f;--rf-carbon:#0b1218;--rf-panel:#111b23;--rf-panel2:#172630;--rf-line:#394b56;--rf-muted:#a8b5bd;--rf-white:#f3f5f6;--rf-gold:#d9b45e;--rf-gold2:#f5df9b;--rf-green:#16824d;--rf-blue:#24517c;--rf-red:#8d322d}
@@ -264,7 +265,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
 <section id="jornada" class="tab hidden">
  <div class="panel"><button class="secondary" onclick="go(&quot;guerreiro&quot;)">Abrir passo a passo da jornada</button></div>
  <div class="panel"><h3>Minha patente e insígnias</h3><div class="section-head"><div><span class="pill" id="rankName">Recruta</span><h2 id="rankTitle">Recruta</h2><p class="muted" id="rankDescription">Sua jornada começa agora.</p></div><div style="font-size:42px">🎖️</div></div><div class="progress"><i id="rankBar"></i></div><p class="muted" id="rankProgress">0 pontos de evolução</p><div id="badgesList"></div></div>
-<div class="panel"><h3>Contas e sincronização</h3><p class="muted">Sua conta já está ativa: use o botão “Minha conta” no canto inferior da tela para entrar, criar conta ou recuperar a senha. Você escolhe quando enviar seu progresso deste aparelho para a nuvem ou baixar o progresso da nuvem — nada é sobrescrito automaticamente. Seus dados ficam privados: só você acessa seu progresso.</p><span class="pill">Conta ativa • Supabase</span></div>
+<div class="panel"><h3>Contas e sincronização</h3><p class="muted">O acesso ao app exige conta: ao abrir, entre ou crie sua conta na tela de login — sem conta não dá para usar o conteúdo. Quem já entrou continua logado neste aparelho. Você escolhe quando enviar seu progresso deste aparelho para a nuvem ou baixar o progresso da nuvem — nada é sobrescrito automaticamente. Seus dados ficam privados: só você acessa seu progresso.</p><span class="pill">Conta obrigatória • Supabase</span></div>
  <div class="panel"><h3>Notificações com o aplicativo fechado</h3><p class="muted">O lembrete desta versão funciona com o aplicativo aberto. Para notificações push em segundo plano, é necessário conectar um serviço de push e configurar permissões. O aplicativo não promete alertas quando o navegador suspender a página.</p><span class="pill">Push pendente de configuração</span></div>
   <div class="panel"><h3>Preparação física — em desenvolvimento</h3><p class="muted">Futuramente: planos de TAF por carreira, estado, cargo e edital, com metas de corrida, força, resistência e acompanhamento. Os índices serão configurados conforme o edital oficial de cada seleção.</p><span class="pill">Próxima expansão</span></div>
  <div class="panel"><h3>Perfil de concurso</h3><label>Minha carreira</label><select id="career"><option>CFO CBMERJ — Oficial Combatente</option><option>Polícia Federal — trilha geral</option><option>Polícia Civil — trilha geral</option><option>Outro concurso policial</option></select><p class="muted">A seleção de carreira será usada para personalizar matérias e metas nas próximas atualizações.</p><button class="secondary" onclick="saveCareer()">Salvar carreira</button></div>
@@ -387,7 +388,7 @@ footer{padding:20px 10px;border-top:1px solid #3c4b54;color:#95a4ac;text-align:c
  </div>
  <div class="panel"><h3>Privacidade e proteção</h3><p>E-mail, telefone e dados cadastrais não devem ser exibidos em publicações. O padrão é perfil privado e publicação privada. A plataforma deve observar a LGPD. Seus dados ficam no seu aparelho e não são compartilhados.</p></div>
 </section>
-<footer>RUMO À FARDA • VERSÃO 3.5 • EDIÇÃO DEFINITIVA • PREPARAÇÃO GRATUITA • PROJETO INDEPENDENTE</footer>
+<footer>RUMO À FARDA • VERSÃO 3.6 • EDIÇÃO DEFINITIVA • PREPARAÇÃO GRATUITA • PROJETO INDEPENDENTE</footer>
 </main>
 <script>
 const subjects=[

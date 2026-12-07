@@ -1,4 +1,4 @@
-const CACHE='rumo-a-farda-sync-v13-png-icons-2026-12';
+const CACHE='rumo-a-farda-sync-v14-login-gate-2026-12';
 const FILES=['./','./index.html','./manifest.json','./icon.svg','./insignia-brasil.svg','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-180.png','./supabase-config.js','./sync.js','./bancas.js'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));

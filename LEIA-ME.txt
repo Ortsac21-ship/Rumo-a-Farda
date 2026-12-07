@@ -1,4 +1,4 @@
-RUMO À FARDA — VERSÃO 3.5 (REPOSITÓRIO DE PRODUÇÃO — GITHUB PAGES)
+RUMO À FARDA — VERSÃO 3.6 (REPOSITÓRIO DE PRODUÇÃO — GITHUB PAGES)
 
 Este é o repositório que serve o site publicado em https://ortsac21-ship.github.io/Rumo-a-Farda/.
 
@@ -26,7 +26,7 @@ INTELIGÊNCIA DE EDITAIS — COBERTURA INICIAL
 
 LIMITAÇÕES IMPORTANTES
 - Esta versão NÃO é uma rede social multiusuário. Publicações e preferências da Confraria não são transmitidas a outras pessoas.
-- Autenticação e sincronização entre aparelhos já estão ativas via Supabase (botão “Minha conta” no app). O envio e o download do progresso são manuais: nada é sobrescrito automaticamente. A tabela e as políticas RLS estão em supabase/schema.sql; a execução desse SQL no painel Supabase e o teste de login de ponta a ponta ainda precisam ser confirmados.
+- Autenticação obrigatória: o app só libera o conteúdo após login com conta Supabase (tela de login ao abrir; quem já entrou continua logado neste aparelho). A sincronização entre aparelhos continua manual via botão “Minha conta”: nada é sobrescrito automaticamente. A tabela e as políticas RLS estão em supabase/schema.sql; a execução desse SQL no painel Supabase e o teste de login de ponta a ponta ainda precisam ser confirmados.
 - A seleção de carreira é guardada localmente, mas a central ainda não contém curadoria completa de editais, provas, gabaritos, requisitos, matérias e índices de TAF para todas as instituições brasileiras.
 - Não há previsão automática de editais. Não tratar estimativas como informação oficial.
 - O Personal TAF registra tempos e resultados, mas não prescreve treinamento nem valida índices oficiais.
@@ -38,6 +38,13 @@ PUBLICAÇÃO
 - Este é o repositório de PRODUÇÃO: Rumo-a-Farda (ortsac21-ship).
 - Depois de atualizar o código, o GitHub Pages pode levar alguns instantes para publicar.
 - Para evitar arquivos antigos em cache, feche e reabra o app ou atualize a página. O service worker usa cache versionado.
+
+CORREÇÕES APLICADAS EM 06/12/2026 (VERSÃO 3.6)
+- Login obrigatório: ao abrir o app, só aparece a tela de entrar ou criar conta; o conteúdo (cabeçalho e abas) fica escondido até haver sessão válida. Quem já entrou continua logado, pois a sessão fica salva no aparelho. O botão “Sair” volta a exibir a tela de login.
+- E-mail de confirmação: botão “Reenviar e-mail de confirmação” (usa o reenvio do Supabase Auth) aparece após o cadastro sem confirmação e quando o login falha por e-mail não confirmado. Mensagens de erro traduzidas para português (e-mail não confirmado, senha incorreta, e-mail já cadastrado, limite de tentativas).
+- Atenção: o envio do e-mail de confirmação é feito pelo projeto Supabase, não pelo código do app. Se o e-mail não chegar, confira a pasta de spam e, no painel Supabase (Authentication > Providers > Email), o envio SMTP e a confirmação de e-mail; sem um envio funcionando, novos usuários não passam da tela de login.
+- Verificação do Supabase em 06/12/2026: confirmação de e-mail está LIGADA no projeto (mailer_autoconfirm false) e o login com Google não está habilitado (só e-mail/senha). A tabela rf_user_data existe, mas faltava permissão de acesso (erro 42501): o schema.sql agora inclui GRANT SELECT, INSERT, UPDATE para authenticated — rode o SQL atualizado no SQL Editor do Supabase antes de testar a sincronização.
+- Rodapé agora exibe "Versão 3.6" e o cache do service worker foi para v14.
 
 CORREÇÕES APLICADAS EM 06/12/2026 (VERSÃO 3.5)
 - Corrigido erro crítico que quebrava o carregamento: renderSubjects() tentava usar um elemento "allSubjects" que não existe mais; a linha foi removida e a inicialização (semana, missão, quizzes, estatísticas, patentes) voltou a executar.

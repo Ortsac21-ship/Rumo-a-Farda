@@ -8,6 +8,12 @@ create table if not exists public.rf_user_data (
 
 alter table public.rf_user_data enable row level security;
 
+-- Permissões de acesso: as políticas RLS abaixo só funcionam se o papel
+-- authenticated tiver privilégios na tabela. Sem estes GRANTs, o app recebe
+-- "permission denied for table rf_user_data" (erro 42501) mesmo logado.
+grant select, insert, update on public.rf_user_data to authenticated;
+revoke all on public.rf_user_data from anon;
+
 drop policy if exists "Users can read their own Rumo data" on public.rf_user_data;
 create policy "Users can read their own Rumo data"
 on public.rf_user_data for select

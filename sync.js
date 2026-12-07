@@ -6,13 +6,24 @@
    o painel de login avisa que a autenticação ainda não foi configurada.
    Sincronização: um documento por usuário na coleção "rf_users"
    (doc = uid), com o mesmo payload local de antes (chaves rumoFarda,
-   rf_bancas_v1 e rf_v3_*). */
+   rf_bancas_v1 e rf_v3_*). O perfil (nome, foto, carreira, estado)
+   fica no mesmo documento, no campo "profile".
+   Versão 3.8: "Meu perfil" no painel da conta — nome, foto (Firebase
+   Storage em avatars/{uid}.jpg), carreira e estado, troca de e-mail
+   (com confirmação no novo endereço) e troca de senha. Trocas de
+   e-mail e senha exigem confirmar a identidade (senha atual, ou
+   login com Google de novo para quem entrou com Google). */
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js';
 import {
   getAuth, onAuthStateChanged, createUserWithEmailAndPassword,
   signInWithEmailAndPassword, signInWithPopup, GoogleAuthProvider,
-  sendEmailVerification, sendPasswordResetEmail, signOut
+  sendEmailVerification, sendPasswordResetEmail, signOut, updateProfile,
+  verifyBeforeUpdateEmail, updatePassword, reauthenticateWithCredential,
+  reauthenticateWithPopup, EmailAuthProvider
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
+import {
+  getStorage, ref as storageRef, uploadBytes, getDownloadURL
+} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-storage.js';
 import {
   getFirestore, doc, getDoc, setDoc, serverTimestamp
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
@@ -23,7 +34,7 @@ const ready = ['apiKey', 'authDomain', 'projectId', 'storageBucket', 'messagingS
   .every(k => !isPlaceholder(cfg[k]));
 const APP_URL = 'https://ortsac21-ship.github.io/Rumo-a-Farda/';
 const KEYS = () => Object.keys(localStorage).filter(k => k === 'rumoFarda' || k === 'rf_bancas_v1' || k.startsWith('rf_v3_'));
-let auth = null, db = null, user = null, busy = false;
+let auth = null, db = null, storage = null, user = null, busy = false;
 const el = (tag, attrs = {}, txt = '') => { const n = document.createElement(tag); Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, v)); if (txt) n.textContent = txt; return n };
 function addStyles() {
   const st = el('style'); st.textContent = `
@@ -82,6 +93,7 @@ function translateError(err) {
   if (code === 'auth/permission-denied' || /permission-denied|PERMISSION_DENIED/i.test(m)) return 'Sem permissão para acessar seus dados na nuvem. Confira as regras do Firestore.';
   if (code === 'auth/email-not-verified' || /email not verified/i.test(m)) return 'E-mail ainda não confirmado. Confira a caixa de entrada e a pasta de spam — ou toque em "Reenviar e-mail de confirmação".';
   if (/email not confirmed/i.test(m)) return 'E-mail ainda não confirmado. Confira a caixa de entrada e a pasta de spam — ou toque em "Reenviar e-mail de confirmação".';
+  if (code.startsWith('storage/')) return 'Não foi possível enviar a foto. Ative o Storage no console do Firebase (Build → Storage → Começar) e tente de novo.';
   return m || 'Erro de autenticação.';
 }
 /* Notificações push (OneSignal) — botão manual no painel "Minha conta".
@@ -127,6 +139,93 @@ async function requestPushNotifications() {
   }
   return after;
 }
+/* Meu perfil — nome, foto, dados, troca de e-mail e troca de senha.
+   O perfil fica no documento do usuário (rf_users/{uid}), campo
+   "profile", sem tocar no "payload" do progresso. A foto vai para o
+   Firebase Storage (avatars/{uid}.jpg) e a URL fica no perfil do
+   Firebase Auth e no Firestore. Quem entrou com Google não tem senha:
+   a confirmação de identidade é feita com o login do Google de novo. */
+async function loadProfile() {
+  try {
+    const snap = await getDoc(doc(db, 'rf_users', user.uid));
+    return snap.exists() && snap.data().profile ? snap.data().profile : null;
+  } catch { return null; }
+}
+async function saveProfileData(patch) {
+  await setDoc(doc(db, 'rf_users', user.uid), { profile: { ...patch, updated_at: serverTimestamp() } }, { merge: true });
+}
+function isGoogleOnly(u) {
+  const providers = (u.providerData || []).map(p => p.providerId);
+  return providers.includes('google.com') && !providers.includes('password');
+}
+async function reauthCurrent(password) {
+  const providers = (user.providerData || []).map(p => p.providerId);
+  if (providers.includes('password')) {
+    if (!password) throw new Error('Informe sua senha atual para confirmar.');
+    await reauthenticateWithCredential(user, EmailAuthProvider.credential(user.email, password));
+  } else {
+    await reauthenticateWithPopup(user, new GoogleAuthProvider());
+  }
+}
+function downscaleImage(file, max) {
+  return new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => {
+      const scale = Math.min(1, max / Math.max(img.width, img.height));
+      const w = Math.round(img.width * scale), h = Math.round(img.height * scale);
+      const c = document.createElement('canvas'); c.width = w; c.height = h;
+      c.getContext('2d').drawImage(img, 0, 0, w, h);
+      c.toBlob(b => b ? resolve(b) : reject(new Error('Não foi possível processar a imagem.')), 'image/jpeg', 0.85);
+      URL.revokeObjectURL(img.src);
+    };
+    img.onerror = () => reject(new Error('Não foi possível ler a imagem.'));
+    img.src = URL.createObjectURL(file);
+  });
+}
+async function changeAvatarFlow(file) {
+  if (!file || !file.type.startsWith('image/')) { status('Escolha uma imagem (foto) para o perfil.'); return; }
+  try {
+    status('Enviando foto…');
+    const blob = await downscaleImage(file, 512);
+    const r = storageRef(storage, 'avatars/' + user.uid + '.jpg');
+    await uploadBytes(r, blob, { contentType: 'image/jpeg' });
+    const url = await getDownloadURL(r);
+    await updateProfile(user, { photoURL: url });
+    await saveProfileData({ photoURL: url });
+    const img = document.querySelector('#rfAvatarImg');
+    if (img) img.src = url;
+    status('Foto atualizada.');
+  } catch (e) { status(translateError(e)); }
+}
+async function saveProfileFlow(name, career, state) {
+  try {
+    status('Salvando perfil…');
+    if (name !== (user.displayName || '')) await updateProfile(user, { displayName: name });
+    await saveProfileData({ displayName: name, career, state });
+    status('Perfil salvo.');
+  } catch (e) { status(translateError(e)); }
+}
+async function changeEmailFlow(newEmail, currentPass) {
+  if (!newEmail || !/^\S+@\S+\.\S+$/.test(newEmail)) { status('Informe o novo e-mail válido.'); return; }
+  if (newEmail === user.email) { status('O novo e-mail é igual ao atual.'); return; }
+  try {
+    status('Confirmando sua identidade…');
+    await reauthCurrent(currentPass);
+    status('Enviando confirmação para o novo e-mail…');
+    await verifyBeforeUpdateEmail(user, newEmail, { url: APP_URL });
+    status('Enviamos um link de confirmação para ' + newEmail + '. Toque nele para concluir a troca de e-mail.');
+  } catch (e) { status(translateError(e)); }
+}
+async function changePasswordFlow(currentPass, newPass, confirmPass) {
+  if (!newPass || newPass.length < 6) { status('A nova senha deve ter pelo menos 6 caracteres.'); return; }
+  if (newPass !== confirmPass) { status('A confirmação da nova senha não confere.'); return; }
+  try {
+    status('Confirmando sua identidade…');
+    await reauthCurrent(currentPass);
+    await updatePassword(user, newPass);
+    status('Senha alterada com sucesso.');
+  } catch (e) { status(translateError(e)); }
+}
 function panel() {
   addStyles();
   const btn = el('button', { id: 'rfAccountBtn', type: 'button' }, '☁ Minha conta'); document.body.append(btn);
@@ -154,6 +253,7 @@ function panel() {
     const app = initializeApp(cfg);
     auth = getAuth(app);
     db = getFirestore(app);
+    storage = getStorage(app);
   } catch (e) {
     msg.textContent = 'Não foi possível iniciar a autenticação: ' + translateError(e);
     lock(); btn.onclick = () => { wrap.style.display = 'flex'; }; return;
@@ -236,6 +336,54 @@ function panel() {
     };
     syncArea.append(el('p', {}, 'Escolha quando enviar ou baixar seu progresso. Não sobrescrevemos seus dados automaticamente.'), b1, b2, b3);
     syncArea.append(el('p', {}, 'Avisos do app: receba novidades sobre editais, desafios e lembretes de estudo mesmo com o app fechado.'), nBtn);
+    /* --- Meu perfil: foto, nome, dados, troca de e-mail e de senha --- */
+    const prof = await loadProfile();
+    const pTitle = el('h2', {}, 'Meu perfil'); pTitle.style.fontSize = '17px'; syncArea.append(pTitle);
+    const avatarWrap = el('div'); avatarWrap.style.display = 'flex'; avatarWrap.style.alignItems = 'center'; avatarWrap.style.gap = '12px'; avatarWrap.style.margin = '8px 0';
+    const photoURL = user.photoURL || (prof && prof.photoURL) || '';
+    if (photoURL) {
+      const img = el('img', { id: 'rfAvatarImg', src: photoURL, alt: 'Foto de perfil' });
+      img.style.cssText = 'width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #c6a45b';
+      avatarWrap.append(img);
+    } else {
+      const ini = el('div', {}, (user.displayName || user.email || '?').trim().charAt(0).toUpperCase());
+      ini.style.cssText = 'width:64px;height:64px;border-radius:50%;background:#263541;color:#e4c477;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;border:2px solid #c6a45b';
+      avatarWrap.append(ini);
+    }
+    const fileInput = el('input', { type: 'file', accept: 'image/*' }); fileInput.style.display = 'none';
+    const photoBtn = el('button', { class: 'rf-secondary' }, 'Trocar foto');
+    photoBtn.onclick = () => fileInput.click();
+    fileInput.onchange = () => { if (fileInput.files && fileInput.files[0]) changeAvatarFlow(fileInput.files[0]); };
+    avatarWrap.append(photoBtn);
+    syncArea.append(avatarWrap, fileInput);
+    syncArea.append(el('p', {}, 'A foto fica salva na sua conta e só você vê.'));
+    const nameInput = el('input', { type: 'text', placeholder: 'Seu nome', autocomplete: 'name' });
+    nameInput.value = (prof && prof.displayName) || user.displayName || '';
+    const careerInput = el('input', { type: 'text', placeholder: 'Carreira que você quer (ex.: Polícia Militar - SP)' });
+    careerInput.value = (prof && prof.career) || '';
+    const stateInput = el('input', { type: 'text', placeholder: 'Estado (ex.: SP)' });
+    stateInput.value = (prof && prof.state) || '';
+    const saveProfileBtn = el('button', {}, 'Salvar perfil');
+    saveProfileBtn.onclick = () => saveProfileFlow(nameInput.value.trim(), careerInput.value.trim(), stateInput.value.trim());
+    syncArea.append(el('p', {}, 'Seus dados de perfil:'), nameInput, careerInput, stateInput, saveProfileBtn);
+    const emailTitle = el('h2', {}, 'Trocar e-mail'); emailTitle.style.fontSize = '17px';
+    const newEmailInput = el('input', { type: 'email', placeholder: 'Novo e-mail', autocomplete: 'email' });
+    const emailPassInput = el('input', { type: 'password', placeholder: 'Senha atual (para confirmar)', autocomplete: 'current-password' });
+    if (isGoogleOnly(user)) emailPassInput.style.display = 'none';
+    const changeEmailBtn = el('button', { class: 'rf-secondary' }, 'Alterar e-mail');
+    changeEmailBtn.onclick = () => changeEmailFlow(newEmailInput.value.trim(), emailPassInput.value);
+    syncArea.append(emailTitle, el('p', {}, 'E-mail atual: ' + user.email), newEmailInput, emailPassInput, changeEmailBtn, el('p', {}, 'Você vai receber um link de confirmação no novo e-mail. A troca só vale depois que você confirmar por lá.'));
+    if (isGoogleOnly(user)) {
+      syncArea.append(el('p', {}, 'Você entrou com Google, então não tem senha aqui. Para criar uma senha, saia e use "Recuperar senha" na tela de login com o seu e-mail.'));
+    } else {
+      const passTitle = el('h2', {}, 'Trocar senha'); passTitle.style.fontSize = '17px';
+      const curPassInput = el('input', { type: 'password', placeholder: 'Senha atual', autocomplete: 'current-password' });
+      const newPassInput = el('input', { type: 'password', placeholder: 'Nova senha (mínimo 6 caracteres)', autocomplete: 'new-password' });
+      const confirmPassInput = el('input', { type: 'password', placeholder: 'Confirmar nova senha', autocomplete: 'new-password' });
+      const changePassBtn = el('button', { class: 'rf-secondary' }, 'Alterar senha');
+      changePassBtn.onclick = () => changePasswordFlow(curPassInput.value, newPassInput.value, confirmPassInput.value);
+      syncArea.append(passTitle, curPassInput, newPassInput, confirmPassInput, changePassBtn);
+    }
   };
   onAuthStateChanged(auth, () => setTimeout(refresh, 0));
   refresh();

@@ -3,7 +3,7 @@
 // notícias de fontes de concursos). Regra do projeto: vagas, salário e
 // links só entram com valor VERIFICADO; quando não foi possível verificar,
 // o campo fica null e o app deve exibir "a confirmar no edital oficial".
-// Status possíveis: "aberto" | "previsto" | "encerrado".
+// Status possíveis: "aberto" | "previsto" | "encerrado" | "em andamento" | "cancelado".
 // Forças federais (PF e PRF) usam estado "Nacional", padrão já usado pelo app.
 // TAF: os testes listados são os do edital; a meta fica null quando não
 // verificada (o app exibe "a confirmar no edital oficial").
@@ -54,7 +54,26 @@ window.RF_EDITAIS = [
     vagas: 2000,
     salario: 5233.88,
     linkOficial: null,
+    nota: "Atenção: a SEPM desmentiu boatos de inscrições abertas — o concurso está em tramitação e não há inscrições. Confira sempre o canal oficial.",
     conteudo: ["Língua Portuguesa", "Matemática", "História", "Geografia", "Direito Constitucional", "Direito Administrativo", "Direito Penal", "Direito Processual Penal", "Direitos Humanos", "Legislação de Trânsito"],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
+    redacao: true
+  },
+
+  {
+    id: "pmerj-cfo-2027",
+    estado: "RJ",
+    forca: "PM",
+    orgao: "PMERJ",
+    cargo: "Oficial (CFO)",
+    status: "previsto",
+    banca: "Cesgranrio",
+    ano: 2027,
+    vagas: 100,
+    salario: null,
+    linkOficial: null,
+    nota: "Banca Cesgranrio homologada em 10/09/2026 e contrato assinado em 08/10/2026. Edital previsto até dezembro de 2026, sem data confirmada.",
+    conteudo: [],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
     redacao: true
   },
@@ -74,6 +93,58 @@ window.RF_EDITAIS = [
     linkOficial: null,
     conteudo: ["Língua Portuguesa", "Matemática"],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null, natacao: null },
+    redacao: false
+  },
+
+  {
+    id: "cbmerj-smtv-2026",
+    estado: "RJ",
+    forca: "CBM",
+    orgao: "CBMERJ",
+    cargo: "1º Tenente BM Temporário (SMTV)",
+    status: "em andamento",
+    banca: "AOCP",
+    ano: 2026,
+    vagas: 192,
+    salario: 10466.77,
+    linkOficial: "https://www.cbmerj.rj.gov.br/cursos-e-concursos/",
+    nota: "Edital nº 01/2026; inscrições de 19/10 a 09/11/2026. Salário de R$ 10.466,77 no estágio e R$ 12.279,71 após.",
+    conteudo: [],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null, natacao: null },
+    redacao: false
+  },
+  {
+    id: "cbmerj-cfo-2027",
+    estado: "RJ",
+    forca: "CBM",
+    orgao: "CBMERJ",
+    cargo: "Oficial (CFO)",
+    status: "previsto",
+    banca: null,
+    ano: 2027,
+    vagas: 50,
+    salario: null,
+    linkOficial: null,
+    nota: "Concurso autorizado; banca a definir. 50 vagas de Cadete.",
+    conteudo: [],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null, natacao: null },
+    redacao: false
+  },
+  {
+    id: "cbmerj-capelao-2027",
+    estado: "RJ",
+    forca: "CBM",
+    orgao: "CBMERJ",
+    cargo: "Oficial Capelão",
+    status: "previsto",
+    banca: null,
+    ano: 2027,
+    vagas: 8,
+    salario: null,
+    linkOficial: null,
+    nota: "Concurso autorizado; banca a definir. 8 vagas.",
+    conteudo: [],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
     redacao: false
   },
 
@@ -119,12 +190,31 @@ window.RF_EDITAIS = [
     status: "previsto",
     banca: "FGV",
     ano: 2026,
-    vagas: 329,
+    vagas: 76,
     salario: null,
     linkOficial: null,
+    nota: "As 329 vagas do certame são 76 de Perito Criminal + 251 de Perito Legista + 2 de Piloto Policial.",
     conteudo: ["Língua Portuguesa", "Direito Constitucional", "Direito Administrativo", "Direito Penal", "Direito Processual Penal", "Informática", "Raciocínio Lógico", "Conhecimentos Específicos (área do cargo)"],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
     redacao: false
+  },
+
+  {
+    id: "pcerj-delegado-2026",
+    estado: "RJ",
+    forca: "PC",
+    orgao: "PCERJ",
+    cargo: "Delegado",
+    status: "previsto",
+    banca: "Cesgranrio",
+    ano: 2026,
+    vagas: 85,
+    salario: null,
+    linkOficial: null,
+    nota: "Banca definida em 16/01/2026 e contrato assinado em 25/06/2026. Edital iminente.",
+    conteudo: [],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
+    redacao: true
   },
 
   // ============ SÃO PAULO — PM ============
@@ -155,9 +245,44 @@ window.RF_EDITAIS = [
     ano: 2026,
     vagas: 2000,
     salario: 5482.51,
-    linkOficial: null,
+    linkOficial: "https://concursos.policiamilitar.sp.gov.br/concursos/edital-dp-4-321-26-concurso-para-aluno-soldado-pm/",
+    nota: "Edital DP-4/321/26 (DOE 05/11/2026). Inscrições prorrogadas até 07/01/2027 e 100 vagas (5%) reservadas para PcD.",
     conteudo: ["Língua Portuguesa", "Matemática", "História", "Geografia", "Atualidades", "Língua Inglesa", "Noções de Direito Constitucional", "Noções de Direito Administrativo", "Noções de Direito Penal", "Informática"],
     taf: { corrida: "corrida de 12 minutos", flexoes: null, abdominais: "resistência abdominal (remador)", barra: "barra fixa (dinâmica para homens, isometria para mulheres)", corrida50m: "corrida de 50 metros" },
+    redacao: true
+  },
+  {
+    id: "pmesp-soldado-2026-dp3",
+    estado: "SP",
+    forca: "PM",
+    orgao: "PMESP",
+    cargo: "Soldado",
+    status: "em andamento",
+    banca: "Vunesp",
+    ano: 2026,
+    vagas: null,
+    salario: null,
+    linkOficial: null,
+    nota: "Edital DP-3/321/26 (DOE 03/06/2026). Provas em 20/09/2026; certame em andamento após as provas. Não confundir com o edital DP-4/321/26, que está com inscrições abertas.",
+    conteudo: ["Língua Portuguesa", "Matemática", "História", "Geografia", "Atualidades", "Língua Inglesa", "Noções de Direito Constitucional", "Noções de Direito Administrativo", "Noções de Direito Penal", "Informática"],
+    taf: { corrida: "corrida de 12 minutos", flexoes: null, abdominais: "resistência abdominal (remador)", barra: "barra fixa (dinâmica para homens, isometria para mulheres)", corrida50m: "corrida de 50 metros" },
+    redacao: true
+  },
+  {
+    id: "pmesp-oficial-cfo-2026",
+    estado: "SP",
+    forca: "PM",
+    orgao: "PMESP",
+    cargo: "Oficial (CFO)",
+    status: "em andamento",
+    banca: "Vunesp",
+    ano: 2026,
+    vagas: 200,
+    salario: 5460.65,
+    linkOficial: null,
+    nota: "Edital DP-2/321/26 (DOE 22/05/2026). Provas em 16/08/2026 e classificação final em 06/10/2026.",
+    conteudo: [],
+    taf: { corrida: "2.400 metros em até 12 minutos", flexoes: null, abdominais: null, barra: "3 repetições na barra fixa", natacao: "100 metros em até 2 minutos" },
     redacao: true
   },
 
@@ -218,12 +343,13 @@ window.RF_EDITAIS = [
     forca: "PM",
     orgao: "PMMG",
     cargo: "Soldado",
-    status: "encerrado",
+    status: "cancelado",
     banca: "PMMG",
     ano: 2024,
     vagas: 3102,
     salario: 4360.83,
     linkOficial: "https://www.policiamilitar.mg.gov.br/site/crs",
+    nota: "Edital DRH/CRS nº 10/2024 cancelado em 05/03/2024 por cautelar do STF (limite de 10% de vagas para mulheres). As provas não ocorreram e a taxa foi restituída.",
     conteudo: ["Língua Portuguesa", "Matemática", "Raciocínio Lógico", "Direito Constitucional", "Direito Administrativo", "Direito Penal", "Direito Processual Penal", "Direitos Humanos", "Legislação Institucional", "Informática"],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
     redacao: false
@@ -237,10 +363,29 @@ window.RF_EDITAIS = [
     status: "aberto",
     banca: "PMMG",
     ano: 2027,
+    vagas: 90,
+    salario: 7912.17,
+    linkOficial: "https://www.policiamilitar.mg.gov.br/site/crs",
+    nota: "Edital DRH/CRS nº 11/2026 (02/09/2026). Inscrições de 10/11 a 10/12/2026 e prova em 10/01/2027. Exige bacharelado em Direito. Salário de cadete; R$ 12.170,61 como 2º Tenente.",
+    conteudo: ["Língua Portuguesa", "Matemática", "Raciocínio Lógico", "Direito Constitucional", "Direito Administrativo", "Direito Penal", "Direito Processual Penal", "Direitos Humanos", "Legislação Institucional", "Informática"],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
+    redacao: false
+  },
+
+  {
+    id: "pmmg-soldado-2026",
+    estado: "MG",
+    forca: "PM",
+    orgao: "PMMG",
+    cargo: "Soldado",
+    status: "previsto",
+    banca: null,
+    ano: 2026,
     vagas: null,
     salario: null,
-    linkOficial: "https://www.policiamilitar.mg.gov.br/site/crs",
-    conteudo: ["Língua Portuguesa", "Matemática", "Raciocínio Lógico", "Direito Constitucional", "Direito Administrativo", "Direito Penal", "Direito Processual Penal", "Direitos Humanos", "Legislação Institucional", "Informática"],
+    linkOficial: null,
+    nota: "Governador anunciou em 22/05/2026 que o edital sai no fim de 2026 ou início de 2027. Vagas e banca ainda a definir.",
+    conteudo: [],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
     redacao: false
   },
@@ -284,15 +429,34 @@ window.RF_EDITAIS = [
     forca: "CBM",
     orgao: "CBMMG",
     cargo: "Soldado",
-    status: "encerrado",
+    status: "em andamento",
     banca: "Idecan",
     ano: 2026,
-    vagas: 321,
+    vagas: 429,
     salario: 5332.60,
     linkOficial: null,
+    nota: "Vagas ampliadas de 321 para 429 em 22/10/2026 (Edital CBMMG nº 10/2026, CFSd 2027). Salário de R$ 4.562,30 durante o curso e R$ 5.332,60 como soldado de 1ª classe. Resultado final e convocação previstos para 31/03/2027.",
     conteudo: ["Língua Portuguesa", "Matemática", "Física", "Química", "Biologia", "História", "Geografia", "Direito Constitucional", "Direitos Humanos"],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null, natacao: null },
     redacao: true
+  },
+
+  {
+    id: "cbmmg-cfo-2027",
+    estado: "MG",
+    forca: "CBM",
+    orgao: "CBMMG",
+    cargo: "Oficial (CFO)",
+    status: "em andamento",
+    banca: "Idecan",
+    ano: 2027,
+    vagas: 21,
+    salario: 7506.80,
+    linkOficial: null,
+    nota: "Edital CBMMG nº 09/2026 (16/03/2026). Prova em 19/07/2026 e curso previsto para fevereiro de 2027. Salário de cadete; R$ 11.547,07 como 2º Tenente.",
+    conteudo: [],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null, natacao: null },
+    redacao: false
   },
 
   // ============ MINAS GERAIS — PC ============
@@ -313,6 +477,24 @@ window.RF_EDITAIS = [
     redacao: false
   },
 
+  {
+    id: "pcmg-2026",
+    estado: "MG",
+    forca: "PC",
+    orgao: "PCMG",
+    cargo: "Investigador e outros cargos",
+    status: "previsto",
+    banca: null,
+    ano: 2026,
+    vagas: 3000,
+    salario: null,
+    linkOficial: null,
+    nota: "Concurso autorizado em outubro de 2026. Previsão de 3.000 vagas: Investigador 2.403, Delegado 420, Perito 144 e Médico-Legista 33. Edital previsto para o fim de 2026 ou início de 2027. A prova discursiva varia conforme o cargo.",
+    conteudo: [],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
+    redacao: true
+  },
+
   // ============ DISTRITO FEDERAL — PM ============
   {
     id: "pmdf-soldado-2023",
@@ -326,6 +508,7 @@ window.RF_EDITAIS = [
     vagas: 700,
     salario: 6081.28,
     linkOficial: null,
+    nota: "Certame de 2.100 vagas (imediatas + cadastro de reserva). Validade prorrogada até agosto de 2028; CFP 2027 com 840 vagas para aprovados.",
     conteudo: ["Língua Portuguesa", "Língua Inglesa", "Matemática", "Raciocínio Lógico", "Atualidades", "Legislação Aplicada à PMDF", "Direito Constitucional", "Direitos Humanos", "Direito Administrativo", "Direito Penal", "Direito Processual Penal"],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
     redacao: true
@@ -336,12 +519,13 @@ window.RF_EDITAIS = [
     forca: "PM",
     orgao: "PMDF",
     cargo: "Oficial (CFO)",
-    status: "encerrado",
+    status: "em andamento",
     banca: "Cebraspe",
     ano: 2025,
-    vagas: 49,
+    vagas: 147,
     salario: 18014.79,
     linkOficial: "http://www.cebraspe.org.br/concursos/pm_df_25_cfo",
+    nota: "147 vagas (49 imediatas + 98 de cadastro de reserva). Avaliação psicológica em 20/12/2026 e resultado final em 16/03/2027.",
     conteudo: ["Língua Portuguesa", "Língua Inglesa", "Matemática", "Raciocínio Lógico", "Direito Constitucional", "Direito Administrativo", "Direito Penal", "Direito Processual Penal", "Legislação da PMDF", "Atualidades"],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
     redacao: true
@@ -392,10 +576,29 @@ window.RF_EDITAIS = [
     banca: "Cebraspe",
     ano: 2020,
     vagas: 1800,
-    salario: 8698.78,
+    salario: 13794.41,
     linkOficial: "https://www.cebraspe.org.br/concursos/pc_df_20_agente",
+    nota: "Subsídio inicial atual (Lei nº 15.395/2026, em vigor desde 01/01/2026). Validade do concurso prorrogada até 25/09/2027.",
     conteudo: ["Língua Portuguesa", "Língua Inglesa", "Raciocínio Lógico", "Direito Constitucional", "Direito Administrativo", "Direito Penal", "Direito Processual Penal", "Legislação Penal Especial", "Informática", "Atualidades"],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null, natacao: null },
+    redacao: true
+  },
+
+  {
+    id: "pcdf-delegado-2026",
+    estado: "DF",
+    forca: "PC",
+    orgao: "PCDF",
+    cargo: "Delegado",
+    status: "em andamento",
+    banca: "Cebraspe",
+    ano: 2026,
+    vagas: 150,
+    salario: 26690.15,
+    linkOficial: "http://www.cebraspe.org.br/concursos/pc_df_26_delegado",
+    nota: "Edital nº 1/2026 (04/02/2026). 150 vagas (50 imediatas + 100 de cadastro de reserva). Provas em junho e julho de 2026.",
+    conteudo: [],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null },
     redacao: true
   },
 
@@ -413,6 +616,23 @@ window.RF_EDITAIS = [
     salario: 12522.50,
     linkOficial: "https://www.cebraspe.org.br/concursos/pf_21",
     conteudo: ["Língua Portuguesa", "Noções de Direito Administrativo", "Noções de Direito Constitucional", "Noções de Direito Penal", "Noções de Direito Processual Penal", "Legislação Especial", "Estatística", "Raciocínio Lógico", "Informática", "Contabilidade", "Administração"],
+    taf: { corrida: null, flexoes: null, abdominais: null, barra: null, natacao: null },
+    redacao: true
+  },
+  {
+    id: "pf-2025",
+    estado: "Nacional",
+    forca: "PF",
+    orgao: "PF",
+    cargo: "Agente e outros cargos",
+    status: "em andamento",
+    banca: "Cebraspe",
+    ano: 2025,
+    vagas: 1000,
+    salario: 14164.81,
+    linkOficial: "https://www.cebraspe.org.br/concursos/PF_25",
+    nota: "Edital nº 1/2025 (DOU 21/05/2025). 1.000 vagas: Agente 630, Escrivão 160, Delegado 120, Perito 69 e Papiloscopista 21. Salários de R$ 14.164,81 a R$ 26.800,00. Provas em 27/07/2025 e homologação em 02/09/2026; convocação de excedentes em andamento.",
+    conteudo: [],
     taf: { corrida: null, flexoes: null, abdominais: null, barra: null, natacao: null },
     redacao: true
   },

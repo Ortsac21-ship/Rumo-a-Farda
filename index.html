@@ -986,11 +986,12 @@ function renderRfEditais(){
  list.innerHTML=items.map(x=>{
   const vagas=x.vagas==null?'a confirmar no edital oficial':Number(x.vagas).toLocaleString('pt-BR')+' vagas';
   const salario=x.salario==null?'a confirmar no edital oficial':'R$ '+Number(x.salario).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
-  const statusLabel={aberto:'Aberto',previsto:'Previsto',encerrado:'Encerrado'}[x.status]||x.status;
+  const statusLabel={aberto:'Aberto',previsto:'Previsto',encerrado:'Encerrado','em andamento':'Em andamento',cancelado:'Cancelado'}[x.status]||x.status;
   const taf=x.taf?Object.keys(x.taf).map(k=>'<tr><td>'+rfEsc(RF_TAF_LABELS[k]||k)+'</td><td>'+rfEsc(x.taf[k]??'a confirmar no edital oficial')+'</td></tr>').join(''):'';
   return '<div class="panel"><div class="section-head"><h3>'+rfEsc(x.orgao+' — '+x.cargo)+'</h3><span class="pill">'+rfEsc(statusLabel)+'</span></div>'
   +'<p><b>'+rfEsc(x.estado)+' • '+rfEsc(x.forca)+' • '+rfEsc(x.ano)+'</b></p>'
   +'<p class="muted">Banca: '+rfEsc(x.banca||'a confirmar no edital oficial')+' • Vagas: '+rfEsc(vagas)+' • Salário: '+rfEsc(salario)+'</p>'
+  +(x.nota?'<p class="muted">'+rfEsc(x.nota)+'</p>':'')
   +(x.linkOficial?'<a class="btn" href="'+rfEsc(x.linkOficial)+'" target="_blank" rel="noopener">Abrir edital oficial ↗</a>':'')
   +(x.conteudo&&x.conteudo.length?'<details><summary><b>Conteúdo do edital</b></summary><ul>'+x.conteudo.map(m=>'<li>'+rfEsc(m)+'</li>').join('')+'</ul></details>':'')
   +(taf?'<details><summary><b>Teste de Aptidão Física (TAF)</b></summary><table><tbody>'+taf+'</tbody></table></details>':'')

@@ -16,6 +16,7 @@ VERSÃO 3.8 — RECONSTRUÇÃO DAS TELAS (07/12/2026)
 - Tela de login no padrão épico: título metálico dourado, estrela no card, botão Entrar laranja em largura total e botões secundários em oliva. A lógica de login não foi alterada.
 - Rodapé atualizado para VERSÃO 3.8 e cache do service worker atualizado (v17).
 - Novo ícone aprovado do app (soldado de costas sobre a bússola apontando pro Norte, bandeira envelhecida acima, estilo escuro e sombrio) nos arquivos icons/icon-192.png, icon-512.png e icon-180.png; cache do service worker atualizado (v18) para entregar o ícone novo no app instalado.
+- Novo ícone aprovado do app em 07/12/2026 (Soldado Silhueta: silhueta do soldado com livro numa mão e espada na outra, louros e estrela dourada, fundo preto) substituindo o anterior, nos mesmos arquivos icons/icon-192.png, icon-512.png e icon-180.png e nos SVGs icon.svg e insignia-brasil.svg (que embutem o icon-192.png); cache do service worker atualizado (v20) para entregar o ícone novo no app instalado. PNGs são binários e precisam de upload pelo navegador; SVGs e sw.js vão pelo push de texto.
 
 RUMO À FARDA — VERSÃO 3.7 (REPOSITÓRIO DE PRODUÇÃO — GITHUB PAGES)
 

@@ -1,6 +1,7 @@
 NOTIFICAÇÕES PUSH — ONESIGNAL WEB PUSH v16 (ATIVO, APP ID CONFIGURADO)
 - O que faz: avisos com o app fechado (novo edital, desafio da semana, lembrete de estudo). O usuário toca "Permitir" uma vez, depois do login.
 - Arquivos: push/onesignal/OneSignalSDKWorker.js (worker do OneSignal em escopo próprio) + trecho de init no <head> do index.html (SDK v16 via CDN, App ID real do painel do OneSignal).
+- Botão manual "Ativar notificações" no painel "Minha conta" (sync.js); pedido automático endurecido (init com try/catch, flag só após a permissão deixar "default", autocura da flag legada). Cache do service worker atualizado (v19) para entregar o sync.js novo no app instalado — sem o v19, o app instalado continuava servindo o sync.js antigo do cache e o botão não aparecia.
 - O sw.js do app NÃO foi alterado: ele continua dono do escopo raiz e do cache offline; o worker do OneSignal vive em /push/onesignal/ e só recebe os pushes.
 - No painel do OneSignal: criar o app Web (Custom Code), Site URL https://ortsac21-ship.github.io/Rumo-a-Farda/, ativar Auto Resubscribe, e definir o Default Icon URL https://ortsac21-ship.github.io/Rumo-a-Farda/icons/icon-512.png. Enviar os avisos em Messages > New Push.
 - iOS: push na web exige iOS 16.4+ e o app adicionado à tela de início.

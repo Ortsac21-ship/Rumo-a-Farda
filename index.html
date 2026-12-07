@@ -447,11 +447,10 @@ OneSignalDeferred.push(async function(OneSignal) {
       appId: "2ea41414-c113-41d2-a75a-b544f57e902b",
       serviceWorkerPath: "push/onesignal/OneSignalSDKWorker.js",
       serviceWorkerParam: { scope: "/Rumo-a-Farda/push/onesignal/" },
-      welcomeNotification: {
-        title: "Rumo à Farda",
-        message: "Avisos ativados! Você vai receber novidades sobre editais, desafios e lembretes de estudo."
-      },
       persistNotification: false
+      /* Sem welcomeNotification no código: a mensagem de boas-vindas é
+         controlada no painel do OneSignal (Web > Notificação de
+         boas-vindas), para o Lucas poder trocar o texto quando quiser. */
     });
   } catch (e) {
     console.error('[Rumo à Farda] OneSignal init falhou:', e);

@@ -430,6 +430,42 @@ body #rfAccountPanel button.rf-secondary{background:#1c2413!important;color:#a8b
 }
 
 </style>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+/* OneSignal Web Push v16 — notificações com o app fechado.
+   App ID do painel do OneSignal (Settings > Keys & IDs).
+   O worker do OneSignal fica em
+   push/onesignal/ (escopo próprio) e NÃO substitui o sw.js do app,
+   que continua dono do escopo raiz e do cache offline. */
+window.OneSignalDeferred = window.OneSignalDeferred || [];
+OneSignalDeferred.push(async function(OneSignal) {
+  await OneSignal.init({
+    appId: "2ea41414-c113-41d2-a75a-b544f57e902b",
+    serviceWorkerPath: "push/onesignal/OneSignalSDKWorker.js",
+    serviceWorkerParam: { scope: "/Rumo-a-Farda/push/onesignal/" },
+    welcomeNotification: {
+      title: "Rumo à Farda",
+      message: "Avisos ativados! Você vai receber novidades sobre editais, desafios e lembretes de estudo."
+    },
+    persistNotification: false
+  });
+  /* Pede a permissão UMA vez, só depois do login (quando a classe
+     rf-locked sai do <html>). Guarda a flag para nunca insistir. */
+  try {
+    if (!OneSignal.Notifications.isPushSupported()) return;
+    var askOnce = function() {
+      if (localStorage.getItem("rf_push_asked")) return;
+      if (OneSignal.Notifications.permissionNative !== "default") return;
+      localStorage.setItem("rf_push_asked", "1");
+      setTimeout(function() { OneSignal.Notifications.requestPermission(); }, 2500);
+    };
+    if (!document.documentElement.classList.contains("rf-locked")) askOnce();
+    new MutationObserver(function() {
+      if (!document.documentElement.classList.contains("rf-locked")) askOnce();
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+  } catch (e) { /* push indisponível: o app segue normal sem notificações */ }
+});
+</script>
 </head>
 <body>
 <div id="rfSplash" role="presentation" aria-hidden="true"></div>

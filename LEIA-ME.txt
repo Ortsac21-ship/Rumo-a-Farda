@@ -1,3 +1,10 @@
+NOTIFICAÇÕES PUSH — ONESIGNAL WEB PUSH v16 (ATIVO, APP ID CONFIGURADO)
+- O que faz: avisos com o app fechado (novo edital, desafio da semana, lembrete de estudo). O usuário toca "Permitir" uma vez, depois do login.
+- Arquivos: push/onesignal/OneSignalSDKWorker.js (worker do OneSignal em escopo próprio) + trecho de init no <head> do index.html (SDK v16 via CDN, App ID real do painel do OneSignal).
+- O sw.js do app NÃO foi alterado: ele continua dono do escopo raiz e do cache offline; o worker do OneSignal vive em /push/onesignal/ e só recebe os pushes.
+- No painel do OneSignal: criar o app Web (Custom Code), Site URL https://ortsac21-ship.github.io/Rumo-a-Farda/, ativar Auto Resubscribe, e definir o Default Icon URL https://ortsac21-ship.github.io/Rumo-a-Farda/icons/icon-512.png. Enviar os avisos em Messages > New Push.
+- iOS: push na web exige iOS 16.4+ e o app adicionado à tela de início.
+
 VERSÃO 3.8 — RECONSTRUÇÃO DAS TELAS (07/12/2026)
 - Cabeçalho redesenhado: marca centralizada e ampliada, com estrela dourada, no estilo do logo aprovado.
 - Boas-vindas refeita: saudação "Bem-vindo(a), guerreiro(a)!" e lema "Disciplina hoje • conquista amanhã!" no bloco inicial.
@@ -48,7 +55,7 @@ LIMITAÇÕES IMPORTANTES
 - A seleção de carreira é guardada localmente, mas a central ainda não contém curadoria completa de editais, provas, gabaritos, requisitos, matérias e índices de TAF para todas as instituições brasileiras.
 - Não há previsão automática de editais. Não tratar estimativas como informação oficial.
 - O Personal TAF registra tempos e resultados, mas não prescreve treinamento nem valida índices oficiais.
-- Notificações dependem do navegador e do aplicativo permanecer aberto; push em segundo plano não está configurado.
+- Notificações push em segundo plano ativas via OneSignal (o app pode estar fechado); o usuário precisa tocar "Permitir" uma vez após o login, e o envio é feito pelo painel do OneSignal (Messages > New Push).
 - Os dados ficam no armazenamento local do navegador. Limpar dados do site pode apagá-los. Exporte backups periodicamente.
 - O projeto observa a LGPD. Nenhuma frase deste documento afirma certificação ou conformidade com leis de outros países.
 

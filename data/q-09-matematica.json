@@ -1,0 +1,1602 @@
+[
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Um batalhão recebeu 248 novos fuzis em janeiro, 376 em fevereiro e 129 em março. Quantos fuzis foram recebidos no trimestre?",
+    "a": [
+      "743",
+      "753",
+      "733",
+      "763"
+    ],
+    "c": 1,
+    "e": "248 + 376 = 624; 624 + 129 = 753 fuzis."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IDECAN",
+    "edital": "CBMDF Soldado 2017",
+    "ano": 2017,
+    "orgao": "CBMDF",
+    "q": "Um quartel tinha 1.250 litros de combustível em estoque e consumiu 487 litros em uma semana. Quantos litros restaram?",
+    "a": [
+      "783 litros",
+      "763 litros",
+      "753 litros",
+      "773 litros"
+    ],
+    "c": 1,
+    "e": "1.250 − 487 = 763 litros."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Uma viatura percorre 27 km por litro de combustível em estrada. Quantos quilômetros ela percorre com 36 litros?",
+    "a": [
+      "912 km",
+      "982 km",
+      "962 km",
+      "972 km"
+    ],
+    "c": 3,
+    "e": "36 × 27 = 972 km."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMDF Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMDF",
+    "q": "Uma turma de 42 cadetes deve ser dividida igualmente em pelotões. Se foram formados pelotões com 1.848 cadetes no total, quantos cadetes há em cada pelotão, sabendo que 1.848 ÷ 42 é o cálculo?",
+    "a": [
+      "44 cadetes",
+      "46 cadetes",
+      "45 cadetes",
+      "43 cadetes"
+    ],
+    "c": 0,
+    "e": "1.848 ÷ 42 = 44, pois 42 × 44 = 1.848."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "PMERJ Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMERJ",
+    "q": "Qual é o valor da expressão (18 + 6) ÷ 4 + 5 × 3?",
+    "a": [
+      "20",
+      "19",
+      "21",
+      "24"
+    ],
+    "c": 2,
+    "e": "(18 + 6) ÷ 4 = 6 e 5 × 3 = 15; 6 + 15 = 21."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "Qual é o valor de 3⁴ + 2⁵?",
+    "a": [
+      "97",
+      "113",
+      "103",
+      "123"
+    ],
+    "c": 1,
+    "e": "3⁴ = 81 e 2⁵ = 32; 81 + 32 = 113."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Qual é o valor de √144 + √81?",
+    "a": [
+      "22",
+      "21",
+      "23",
+      "20"
+    ],
+    "c": 1,
+    "e": "√144 = 12 e √81 = 9; 12 + 9 = 21."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Qual é o mínimo múltiplo comum (MMC) entre 12 e 18?",
+    "a": [
+      "72",
+      "36",
+      "24",
+      "48"
+    ],
+    "c": 1,
+    "e": "Os múltiplos de 12 são 12, 24, 36... e os de 18 são 18, 36...; o menor comum é 36."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "Qual é o máximo divisor comum (MDC) entre 48 e 72?",
+    "a": [
+      "18",
+      "12",
+      "24",
+      "36"
+    ],
+    "c": 2,
+    "e": "48 = 2⁴ × 3 e 72 = 2³ × 3²; o MDC é 2³ × 3 = 24."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Um depósito tem 540 munições de treino. Quantas munições correspondem a 2/3 do total?",
+    "a": [
+      "340",
+      "360",
+      "380",
+      "270"
+    ],
+    "c": 1,
+    "e": "540 ÷ 3 = 180; 180 × 2 = 360 munições."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Em um concurso, 480 candidatos fizeram a prova de Matemática e 15% deles zeraram a questão mais difícil. Quantos candidatos zeraram essa questão?",
+    "a": [
+      "82 candidatos",
+      "92 candidatos",
+      "72 candidatos",
+      "62 candidatos"
+    ],
+    "c": 2,
+    "e": "15% de 480 = 480 × 0,15 = 72 candidatos."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "O salário de um soldado era de R$ 3.200,00 e teve um aumento de 12%. Qual é o novo salário?",
+    "a": [
+      "R$ 3.584,00",
+      "R$ 3.384,00",
+      "R$ 3.484,00",
+      "R$ 3.684,00"
+    ],
+    "c": 0,
+    "e": "3.200 × 1,12 = 3.584, pois o aumento é de 3.200 × 0,12 = 384."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Um colete à prova de balas custava R$ 250,00 e foi vendido com 20% de desconto. Qual foi o preço pago?",
+    "a": [
+      "R$ 210,00",
+      "R$ 200,00",
+      "R$ 205,00",
+      "R$ 190,00"
+    ],
+    "c": 1,
+    "e": "O desconto é 250 × 0,20 = 50; 250 − 50 = 200."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "CBMRO Soldado 2022",
+    "ano": 2022,
+    "orgao": "CBMRO",
+    "q": "Em uma prova com 150 questões, um candidato acertou 45. Qual foi o seu percentual de acertos?",
+    "a": [
+      "35%",
+      "30%",
+      "25%",
+      "40%"
+    ],
+    "c": 1,
+    "e": "45 ÷ 150 = 0,30, ou seja, 30%."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMGO Soldado 2022",
+    "ano": 2022,
+    "orgao": "PMGO",
+    "q": "O número de inscritos em um concurso passou de 80 mil para 100 mil. Qual foi o aumento percentual?",
+    "a": [
+      "25%",
+      "15%",
+      "30%",
+      "20%"
+    ],
+    "c": 0,
+    "e": "O aumento foi de 20 mil sobre 80 mil: 20 ÷ 80 = 0,25 = 25%."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Em uma turma de 250 alunos, 60% já concluíram o curso de formação. Quantos alunos já concluíram o curso?",
+    "a": [
+      "125 alunos",
+      "150 alunos",
+      "160 alunos",
+      "140 alunos"
+    ],
+    "c": 1,
+    "e": "60% de 250 = 250 × 0,60 = 150 alunos."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "Uma farda que custava R$ 600,00 teve um desconto de 25%. Qual é o preço com o desconto?",
+    "a": [
+      "R$ 500,00",
+      "R$ 420,00",
+      "R$ 450,00",
+      "R$ 480,00"
+    ],
+    "c": 2,
+    "e": "O desconto é 600 × 0,25 = 150; 600 − 150 = 450."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Qual é o valor de 8% de R$ 1.250,00?",
+    "a": [
+      "R$ 100,00",
+      "R$ 90,00",
+      "R$ 110,00",
+      "R$ 125,00"
+    ],
+    "c": 0,
+    "e": "1.250 × 0,08 = 100."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "De 200 candidatos convocados para o teste físico, 35% foram aprovados. Quantos foram aprovados?",
+    "a": [
+      "70 candidatos",
+      "80 candidatos",
+      "60 candidatos",
+      "75 candidatos"
+    ],
+    "c": 0,
+    "e": "35% de 200 = 200 × 0,35 = 70 candidatos."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FCC",
+    "edital": "PMBA Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMBA",
+    "q": "Um equipamento que custava R$ 500,00 sofreu dois aumentos sucessivos de 10%. Qual é o preço final?",
+    "a": [
+      "R$ 600,00",
+      "R$ 610,00",
+      "R$ 550,00",
+      "R$ 605,00"
+    ],
+    "c": 3,
+    "e": "500 × 1,10 = 550 após o primeiro aumento; 550 × 1,10 = 605 após o segundo."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PMDF CFO 2025",
+    "ano": 2025,
+    "orgao": "PMDF",
+    "q": "Cinco pedreiros constroem um muro em 12 dias, trabalhando no mesmo ritmo. Em quantos dias 10 pedreiros construiriam o mesmo muro?",
+    "a": [
+      "8 dias",
+      "10 dias",
+      "24 dias",
+      "6 dias"
+    ],
+    "c": 3,
+    "e": "É uma regra de três inversamente proporcional: dobrando os pedreiros, o tempo cai pela metade, 12 ÷ 2 = 6 dias."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Três torneiras enchem um reservatório em 8 horas. Em quantas horas 4 torneiras, com a mesma vazão, encheriam o mesmo reservatório?",
+    "a": [
+      "5 horas",
+      "10 horas",
+      "6 horas",
+      "7 horas"
+    ],
+    "c": 2,
+    "e": "Grandezas inversamente proporcionais: 3 × 8 = 4 × x, logo x = 24 ÷ 4 = 6 horas."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMDF Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMDF",
+    "q": "Oito máquinas produzem 400 peças em 5 horas. Quantas peças 10 máquinas, no mesmo ritmo, produziriam em 5 horas?",
+    "a": [
+      "480 peças",
+      "450 peças",
+      "520 peças",
+      "500 peças"
+    ],
+    "c": 3,
+    "e": "400 ÷ 8 = 50 peças por máquina; 50 × 10 = 500 peças."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMBA Soldado 2019",
+    "ano": 2019,
+    "orgao": "PMBA",
+    "q": "Uma viatura consome 20 litros de combustível para percorrer 250 km. Quantos litros serão necessários para percorrer 400 km, mantendo o mesmo consumo?",
+    "a": [
+      "36 litros",
+      "34 litros",
+      "32 litros",
+      "30 litros"
+    ],
+    "c": 2,
+    "e": "20 ÷ 250 = 0,08 litro por km; 0,08 × 400 = 32 litros."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IDECAN",
+    "edital": "CBMDF Soldado 2017",
+    "ano": 2017,
+    "orgao": "CBMDF",
+    "q": "Quatro cães de patrulha consomem 6 kg de ração em 3 dias. Quantos quilogramas de ração 10 cães consumiriam em 5 dias, no mesmo ritmo?",
+    "a": [
+      "30 kg",
+      "20 kg",
+      "25 kg",
+      "15 kg"
+    ],
+    "c": 2,
+    "e": "Cada cão consome 6 ÷ 4 ÷ 3 = 0,5 kg por dia; 10 × 5 × 0,5 = 25 kg."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IDECAN",
+    "edital": "CBMDF Soldado 2017",
+    "ano": 2017,
+    "orgao": "CBMDF",
+    "q": "Quinze operários constroem um alojamento em 20 dias. Em quantos dias 25 operários, no mesmo ritmo, construiriam o mesmo alojamento?",
+    "a": [
+      "12 dias",
+      "10 dias",
+      "14 dias",
+      "15 dias"
+    ],
+    "c": 0,
+    "e": "Grandezas inversamente proporcionais: 15 × 20 = 25 × x, logo x = 300 ÷ 25 = 12 dias."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "Quatro impressoras imprimem 1.200 páginas em 3 horas. Quantas páginas 6 impressoras, no mesmo ritmo, imprimiriam em 3 horas?",
+    "a": [
+      "2.000 páginas",
+      "1.600 páginas",
+      "1.800 páginas",
+      "1.500 páginas"
+    ],
+    "c": 2,
+    "e": "Cada impressora imprime 1.200 ÷ 4 = 300 páginas; 300 × 6 = 1.800 páginas."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Uma viatura percorre 180 km em 2 horas, mantendo velocidade constante. Quantos quilômetros ela percorrerá em 5 horas?",
+    "a": [
+      "450 km",
+      "480 km",
+      "400 km",
+      "420 km"
+    ],
+    "c": 0,
+    "e": "A velocidade é 180 ÷ 2 = 90 km/h; 90 × 5 = 450 km."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FCC",
+    "edital": "PMBA Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMBA",
+    "q": "Com 9 kg de farinha, uma cozinha prepara 15 bolos. Quantos bolos podem ser preparados com 12 kg de farinha?",
+    "a": [
+      "20 bolos",
+      "24 bolos",
+      "22 bolos",
+      "18 bolos"
+    ],
+    "c": 0,
+    "e": "9 kg → 15 bolos, logo 1 kg → 15 ÷ 9 bolos; 12 × 15 ÷ 9 = 20 bolos."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PMDF CFO 2025",
+    "ano": 2025,
+    "orgao": "PMDF",
+    "q": "Quatro máquinas produzem 120 peças em 3 dias. Quantas peças 6 máquinas produziriam em 4 dias, no mesmo ritmo?",
+    "a": [
+      "260 peças",
+      "220 peças",
+      "240 peças",
+      "200 peças"
+    ],
+    "c": 2,
+    "e": "Cada máquina produz 120 ÷ 4 ÷ 3 = 10 peças por dia; 6 × 4 × 10 = 240 peças."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FCC",
+    "edital": "PMBA Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMBA",
+    "q": "Qual é o valor de x na equação 3x + 7 = 22?",
+    "a": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "c": 1,
+    "e": "3x = 22 − 7 = 15, logo x = 15 ÷ 3 = 5."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "PMERJ Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMERJ",
+    "q": "Qual é o valor de x na equação 2x − 9 = 17?",
+    "a": [
+      "14",
+      "13",
+      "11",
+      "12"
+    ],
+    "c": 1,
+    "e": "2x = 17 + 9 = 26, logo x = 26 ÷ 2 = 13."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMDF Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMDF",
+    "q": "Na equação x² − 5x + 6 = 0, qual é a maior raiz?",
+    "a": [
+      "6",
+      "1",
+      "3",
+      "2"
+    ],
+    "c": 2,
+    "e": "x² − 5x + 6 = (x − 2)(x − 3) = 0, logo as raízes são 2 e 3; a maior é 3."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FCC",
+    "edital": "PMBA Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMBA",
+    "q": "Qual é a soma das raízes da equação x² − 9 = 0?",
+    "a": [
+      "6",
+      "−3",
+      "3",
+      "0"
+    ],
+    "c": 3,
+    "e": "As raízes são x = 3 e x = −3; 3 + (−3) = 0."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Qual é o valor de x na equação 5(x − 2) = 3x + 4?",
+    "a": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "c": 0,
+    "e": "5x − 10 = 3x + 4, logo 2x = 14 e x = 7."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Qual é a raiz da equação x² + 6x + 9 = 0?",
+    "a": [
+      "3",
+      "−6",
+      "−3",
+      "0"
+    ],
+    "c": 2,
+    "e": "x² + 6x + 9 = (x + 3)² = 0, logo a raiz (dupla) é x = −3."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "Na equação (x − 4)(x + 2) = 0, qual é a maior raiz?",
+    "a": [
+      "2",
+      "−4",
+      "4",
+      "−2"
+    ],
+    "c": 2,
+    "e": "O produto é zero quando x − 4 = 0 ou x + 2 = 0, ou seja, x = 4 ou x = −2; a maior é 4."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Qual é o valor de x na equação 4x + 3 = 2x + 11?",
+    "a": [
+      "7",
+      "3",
+      "5",
+      "4"
+    ],
+    "c": 3,
+    "e": "4x − 2x = 11 − 3, logo 2x = 8 e x = 4."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMBA Soldado 2019",
+    "ano": 2019,
+    "orgao": "PMBA",
+    "q": "Qual é a soma das raízes da equação x² − 7x + 10 = 0?",
+    "a": [
+      "10",
+      "7",
+      "3",
+      "5"
+    ],
+    "c": 1,
+    "e": "Pela soma das raízes, −b/a = 7; de fato, as raízes são 2 e 5, e 2 + 5 = 7."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "A soma das idades de dois irmãos é 34 anos. Daqui a 6 anos, qual será a soma das idades deles?",
+    "a": [
+      "44 anos",
+      "46 anos",
+      "40 anos",
+      "48 anos"
+    ],
+    "c": 1,
+    "e": "Cada um terá 6 anos a mais, então a soma aumenta 12 anos: 34 + 12 = 46."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IDECAN",
+    "edital": "CBMDF Soldado 2017",
+    "ano": 2017,
+    "orgao": "CBMDF",
+    "q": "Um pátio retangular mede 12 m de comprimento por 8 m de largura. Qual é a sua área?",
+    "a": [
+      "96 m²",
+      "100 m²",
+      "80 m²",
+      "104 m²"
+    ],
+    "c": 0,
+    "e": "A área do retângulo é 12 × 8 = 96 m²."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMBA Soldado 2019",
+    "ano": 2019,
+    "orgao": "PMBA",
+    "q": "Um quadrado tem lado medindo 9 cm. Qual é o seu perímetro?",
+    "a": [
+      "32 cm",
+      "81 cm",
+      "40 cm",
+      "36 cm"
+    ],
+    "c": 3,
+    "e": "O perímetro do quadrado é 4 × 9 = 36 cm."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "CBMRO Soldado 2022",
+    "ano": 2022,
+    "orgao": "CBMRO",
+    "q": "Um triângulo tem base de 10 cm e altura de 6 cm. Qual é a sua área?",
+    "a": [
+      "35 cm²",
+      "25 cm²",
+      "30 cm²",
+      "60 cm²"
+    ],
+    "c": 2,
+    "e": "A área do triângulo é (10 × 6) ÷ 2 = 30 cm²."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Um círculo tem raio de 5 cm. Usando π = 3,14, qual é a sua área, aproximadamente?",
+    "a": [
+      "78,5 cm²",
+      "157 cm²",
+      "31,4 cm²",
+      "62,8 cm²"
+    ],
+    "c": 0,
+    "e": "A área é π × r² = 3,14 × 25 = 78,5 cm²."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "Uma caixa em forma de paralelepípedo mede 4 m de comprimento, 3 m de largura e 2 m de altura. Qual é o seu volume?",
+    "a": [
+      "18 m³",
+      "20 m³",
+      "36 m³",
+      "24 m³"
+    ],
+    "c": 3,
+    "e": "O volume é 4 × 3 × 2 = 24 m³."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Um cubo tem aresta de 6 cm. Qual é o seu volume?",
+    "a": [
+      "196 cm³",
+      "216 cm³",
+      "180 cm³",
+      "256 cm³"
+    ],
+    "c": 1,
+    "e": "O volume do cubo é 6³ = 6 × 6 × 6 = 216 cm³."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Um cilindro tem raio de 3 cm e altura de 10 cm. Usando π = 3,14, qual é o seu volume, aproximadamente?",
+    "a": [
+      "94,2 cm³",
+      "188,4 cm³",
+      "565,2 cm³",
+      "282,6 cm³"
+    ],
+    "c": 3,
+    "e": "O volume é π × r² × h = 3,14 × 9 × 10 = 282,6 cm³."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMBA Soldado 2019",
+    "ano": 2019,
+    "orgao": "PMBA",
+    "q": "Um triângulo retângulo tem catetos de 6 cm e 8 cm. Qual é a medida da hipotenusa?",
+    "a": [
+      "12 cm",
+      "9 cm",
+      "11 cm",
+      "10 cm"
+    ],
+    "c": 3,
+    "e": "Pelo teorema de Pitágoras: √(6² + 8²) = √(36 + 64) = √100 = 10 cm."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FCC",
+    "edital": "PMBA Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMBA",
+    "q": "Um trapézio tem bases de 12 cm e 8 cm e altura de 5 cm. Qual é a sua área?",
+    "a": [
+      "50 cm²",
+      "45 cm²",
+      "40 cm²",
+      "60 cm²"
+    ],
+    "c": 0,
+    "e": "A área é (12 + 8) × 5 ÷ 2 = 20 × 5 ÷ 2 = 50 cm²."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "Um losango tem diagonais de 10 cm e 8 cm. Qual é a sua área?",
+    "a": [
+      "44 cm²",
+      "80 cm²",
+      "40 cm²",
+      "36 cm²"
+    ],
+    "c": 2,
+    "e": "A área do losango é (10 × 8) ÷ 2 = 40 cm²."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "Qual é a média aritmética dos números 4, 6, 8, 10 e 12?",
+    "a": [
+      "7",
+      "8",
+      "10",
+      "9"
+    ],
+    "c": 1,
+    "e": "A soma é 40 e há 5 números: 40 ÷ 5 = 8."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Qual é a média aritmética das notas 6, 8, 7, 9 e 10?",
+    "a": [
+      "9",
+      "7",
+      "8",
+      "7,5"
+    ],
+    "c": 2,
+    "e": "A soma é 40 e há 5 notas: 40 ÷ 5 = 8."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMBA Soldado 2019",
+    "ano": 2019,
+    "orgao": "PMBA",
+    "q": "Qual é a mediana do conjunto 3, 7, 5, 9 e 11?",
+    "a": [
+      "9",
+      "5",
+      "7",
+      "6"
+    ],
+    "c": 2,
+    "e": "Ordenando: 3, 5, 7, 9, 11; o valor central é 7."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual é a mediana do conjunto 2, 4, 6 e 8?",
+    "a": [
+      "7",
+      "4",
+      "6",
+      "5"
+    ],
+    "c": 3,
+    "e": "Com 4 valores, a mediana é a média dos dois centrais: (4 + 6) ÷ 2 = 5."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "CBMRO Soldado 2022",
+    "ano": 2022,
+    "orgao": "CBMRO",
+    "q": "Qual é a moda do conjunto 2, 3, 3, 5, 7, 3 e 9?",
+    "a": [
+      "3",
+      "7",
+      "2",
+      "5"
+    ],
+    "c": 0,
+    "e": "O valor 3 aparece três vezes, mais do que qualquer outro, logo é a moda."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "Um aluno tirou 6 em uma prova de peso 2 e 8 em uma prova de peso 3. Qual é a sua média ponderada?",
+    "a": [
+      "7,2",
+      "6,8",
+      "7,5",
+      "7"
+    ],
+    "c": 0,
+    "e": "A média ponderada é (6 × 2 + 8 × 3) ÷ 5 = 36 ÷ 5 = 7,2."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PMDF CFO 2025",
+    "ano": 2025,
+    "orgao": "PMDF",
+    "q": "As alturas de quatro recrutas, em centímetros, são 120, 150, 180 e 90. Qual é a média das alturas?",
+    "a": [
+      "135 cm",
+      "130 cm",
+      "140 cm",
+      "125 cm"
+    ],
+    "c": 0,
+    "e": "A soma é 540 e há 4 valores: 540 ÷ 4 = 135 cm."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "PMERJ Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMERJ",
+    "q": "Qual é a moda do conjunto 10, 12, 12, 14, 12 e 16?",
+    "a": [
+      "16",
+      "14",
+      "10",
+      "12"
+    ],
+    "c": 3,
+    "e": "O valor 12 aparece três vezes, mais do que qualquer outro, logo é a moda."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "Qual é a mediana do conjunto 15, 10, 20, 25 e 30?",
+    "a": [
+      "25",
+      "15",
+      "18",
+      "20"
+    ],
+    "c": 3,
+    "e": "Ordenando: 10, 15, 20, 25, 30; o valor central é 20."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Em uma turma de 20 alunos, a soma das notas de Matemática foi 140 pontos. Qual é a média da turma?",
+    "a": [
+      "7",
+      "8",
+      "7,5",
+      "6,5"
+    ],
+    "c": 0,
+    "e": "A média é 140 ÷ 20 = 7."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "PMERJ Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMERJ",
+    "q": "Um capital de R$ 2.000,00 foi aplicado a juros simples de 2% ao mês, durante 5 meses. Qual é o montante ao final do período?",
+    "a": [
+      "R$ 2.100,00",
+      "R$ 2.150,00",
+      "R$ 2.300,00",
+      "R$ 2.200,00"
+    ],
+    "c": 3,
+    "e": "Os juros são 2.000 × 0,02 × 5 = 200; o montante é 2.000 + 200 = 2.200."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Um capital de R$ 1.500,00 foi aplicado a juros simples de 3% ao mês, durante 4 meses. Qual é o montante ao final do período?",
+    "a": [
+      "R$ 1.680,00",
+      "R$ 1.720,00",
+      "R$ 1.640,00",
+      "R$ 1.600,00"
+    ],
+    "c": 0,
+    "e": "Os juros são 1.500 × 0,03 × 4 = 180; o montante é 1.500 + 180 = 1.680."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IDECAN",
+    "edital": "CBMDF Soldado 2017",
+    "ano": 2017,
+    "orgao": "CBMDF",
+    "q": "Qual é o juro simples de um capital de R$ 600,00 aplicado a 5% ao mês, durante 3 meses?",
+    "a": [
+      "R$ 150,00",
+      "R$ 120,00",
+      "R$ 60,00",
+      "R$ 90,00"
+    ],
+    "c": 3,
+    "e": "J = 600 × 0,05 × 3 = 90."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PMDF CFO 2025",
+    "ano": 2025,
+    "orgao": "PMDF",
+    "q": "Um capital de R$ 1.000,00 foi aplicado a juros compostos de 10% ao ano, durante 2 anos. Qual é o montante ao final do período?",
+    "a": [
+      "R$ 1.200,00",
+      "R$ 1.220,00",
+      "R$ 1.300,00",
+      "R$ 1.210,00"
+    ],
+    "c": 3,
+    "e": "M = 1.000 × (1,10)² = 1.000 × 1,21 = 1.210."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMDF Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMDF",
+    "q": "Um capital de R$ 2.000,00 foi aplicado a juros compostos de 5% ao mês, durante 2 meses. Qual é o montante ao final do período?",
+    "a": [
+      "R$ 2.210,00",
+      "R$ 2.250,00",
+      "R$ 2.200,00",
+      "R$ 2.205,00"
+    ],
+    "c": 3,
+    "e": "M = 2.000 × (1,05)² = 2.000 × 1,1025 = 2.205."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMDF Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMDF",
+    "q": "Um capital de R$ 800,00 rendeu R$ 240,00 de juros simples em 6 meses. Qual foi a taxa mensal aplicada?",
+    "a": [
+      "6% ao mês",
+      "3% ao mês",
+      "5% ao mês",
+      "4% ao mês"
+    ],
+    "c": 2,
+    "e": "240 = 800 × i × 6, logo i = 240 ÷ 4.800 = 0,05, ou seja, 5% ao mês."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Um capital de R$ 3.000,00 foi aplicado a juros simples de 4% ao mês, durante 10 meses. Qual é o montante ao final do período?",
+    "a": [
+      "R$ 4.200,00",
+      "R$ 3.900,00",
+      "R$ 4.400,00",
+      "R$ 4.000,00"
+    ],
+    "c": 0,
+    "e": "Os juros são 3.000 × 0,04 × 10 = 1.200; o montante é 3.000 + 1.200 = 4.200."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "CBMRO Soldado 2022",
+    "ano": 2022,
+    "orgao": "CBMRO",
+    "q": "Um capital de R$ 5.000,00 foi aplicado a juros compostos de 10% ao ano, durante 1 ano. Qual é o montante ao final do período?",
+    "a": [
+      "R$ 5.400,00",
+      "R$ 5.500,00",
+      "R$ 5.600,00",
+      "R$ 5.050,00"
+    ],
+    "c": 1,
+    "e": "M = 5.000 × 1,10 = 5.500."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Um capital de R$ 1.000,00 foi aplicado a juros simples de 5% ao mês. Em quantos meses o capital dobrará de valor?",
+    "a": [
+      "15 meses",
+      "20 meses",
+      "10 meses",
+      "25 meses"
+    ],
+    "c": 1,
+    "e": "Para dobrar, os juros devem ser 1.000: 1.000 = 1.000 × 0,05 × t, logo t = 20 meses."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Um capital de R$ 1.000,00 foi aplicado a juros compostos de 20% ao ano, durante 2 anos. Qual é o montante ao final do período?",
+    "a": [
+      "R$ 1.400,00",
+      "R$ 1.440,00",
+      "R$ 1.480,00",
+      "R$ 1.200,00"
+    ],
+    "c": 1,
+    "e": "M = 1.000 × (1,20)² = 1.000 × 1,44 = 1.440."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "CBMRO Soldado 2022",
+    "ano": 2022,
+    "orgao": "CBMRO",
+    "q": "Quantos metros correspondem a 3,5 km?",
+    "a": [
+      "3.050 m",
+      "35.000 m",
+      "3.500 m",
+      "350 m"
+    ],
+    "c": 2,
+    "e": "1 km = 1.000 m, logo 3,5 × 1.000 = 3.500 m."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Quantos mililitros correspondem a 2,5 litros?",
+    "a": [
+      "250 mL",
+      "25.000 mL",
+      "2.050 mL",
+      "2.500 mL"
+    ],
+    "c": 3,
+    "e": "1 litro = 1.000 mL, logo 2,5 × 1.000 = 2.500 mL."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMBA Soldado 2019",
+    "ano": 2019,
+    "orgao": "PMBA",
+    "q": "Quantos gramas correspondem a 4,2 kg?",
+    "a": [
+      "42.000 g",
+      "4.200 g",
+      "420 g",
+      "4.020 g"
+    ],
+    "c": 1,
+    "e": "1 kg = 1.000 g, logo 4,2 × 1.000 = 4.200 g."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FCC",
+    "edital": "PMBA Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMBA",
+    "q": "Quantas minutos correspondem a 3 horas e 25 minutos?",
+    "a": [
+      "195 minutos",
+      "205 minutos",
+      "215 minutos",
+      "185 minutos"
+    ],
+    "c": 1,
+    "e": "3 horas = 180 minutos; 180 + 25 = 205 minutos."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMGO Soldado 2022",
+    "ano": 2022,
+    "orgao": "PMGO",
+    "q": "Quantos quilômetros correspondem a 7.500 metros?",
+    "a": [
+      "7,5 km",
+      "0,75 km",
+      "750 km",
+      "75 km"
+    ],
+    "c": 0,
+    "e": "1.000 m = 1 km, logo 7.500 ÷ 1.000 = 7,5 km."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Quantos centímetros quadrados correspondem a 2 m²?",
+    "a": [
+      "200 cm²",
+      "2.000 cm²",
+      "200.000 cm²",
+      "20.000 cm²"
+    ],
+    "c": 3,
+    "e": "1 m² = 10.000 cm², logo 2 × 10.000 = 20.000 cm²."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Quantos quilogramas correspondem a 1,5 tonelada?",
+    "a": [
+      "1.500 kg",
+      "1.050 kg",
+      "15.000 kg",
+      "150 kg"
+    ],
+    "c": 0,
+    "e": "1 tonelada = 1.000 kg, logo 1,5 × 1.000 = 1.500 kg."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Quantas horas correspondem a 90 minutos?",
+    "a": [
+      "1 h 20 min",
+      "1,5 h",
+      "1 h 40 min",
+      "2 h"
+    ],
+    "c": 1,
+    "e": "90 ÷ 60 = 1,5 hora."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "Quantos litros correspondem a 5.000 cm³?",
+    "a": [
+      "50 L",
+      "500 L",
+      "5 L",
+      "0,5 L"
+    ],
+    "c": 2,
+    "e": "1.000 cm³ = 1 litro, logo 5.000 ÷ 1.000 = 5 L."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Um cabo mede 3,2 m e outro mede 45 cm. Qual é a soma dos dois comprimentos, em centímetros?",
+    "a": [
+      "355 cm",
+      "320 cm",
+      "365 cm",
+      "375 cm"
+    ],
+    "c": 2,
+    "e": "3,2 m = 320 cm; 320 + 45 = 365 cm."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PMDF CFO 2025",
+    "ano": 2025,
+    "orgao": "PMDF",
+    "q": "Dada a função f(x) = 2x + 3, qual é o valor de f(5)?",
+    "a": [
+      "11",
+      "13",
+      "12",
+      "15"
+    ],
+    "c": 1,
+    "e": "f(5) = 2 × 5 + 3 = 10 + 3 = 13."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMGO Soldado 2022",
+    "ano": 2022,
+    "orgao": "PMGO",
+    "q": "Dada a função f(x) = −3x + 12, qual é o valor de f(0)?",
+    "a": [
+      "0",
+      "15",
+      "12",
+      "9"
+    ],
+    "c": 2,
+    "e": "f(0) = −3 × 0 + 12 = 12."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Dada a função f(x) = x² − 4, qual é o valor de f(3)?",
+    "a": [
+      "5",
+      "4",
+      "13",
+      "3"
+    ],
+    "c": 0,
+    "e": "f(3) = 3² − 4 = 9 − 4 = 5."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMDF Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMDF",
+    "q": "Qual é a raiz da função f(x) = 4x − 8, ou seja, o valor de x para o qual f(x) = 0?",
+    "a": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "c": 1,
+    "e": "4x − 8 = 0, logo 4x = 8 e x = 2."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "Dada a função f(x) = 3x − 1, qual é o valor de f(2) + f(−1)?",
+    "a": [
+      "0",
+      "2",
+      "9",
+      "1"
+    ],
+    "c": 3,
+    "e": "f(2) = 5 e f(−1) = −4; 5 + (−4) = 1."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "Uma função afim passa pelos pontos (0, 4) e (2, 10). Qual é o valor de f(5)?",
+    "a": [
+      "17",
+      "21",
+      "18",
+      "19"
+    ],
+    "c": 3,
+    "e": "A função é f(x) = 3x + 4, pois o coeficiente angular é (10 − 4) ÷ 2 = 3; f(5) = 15 + 4 = 19."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Dada a função f(x) = x² + 2x, qual é o valor de f(−2)?",
+    "a": [
+      "0",
+      "4",
+      "2",
+      "−2"
+    ],
+    "c": 0,
+    "e": "f(−2) = (−2)² + 2 × (−2) = 4 − 4 = 0."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PMDF CFO 2025",
+    "ano": 2025,
+    "orgao": "PMDF",
+    "q": "Dada a função f(x) = 5x − 7, para qual valor de x tem-se f(x) = 8?",
+    "a": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "c": 3,
+    "e": "5x − 7 = 8, logo 5x = 15 e x = 3."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Dada a função f(x) = 2x + 1, qual é o valor de f(10)?",
+    "a": [
+      "21",
+      "19",
+      "20",
+      "23"
+    ],
+    "c": 0,
+    "e": "f(10) = 2 × 10 + 1 = 21."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "PMERJ Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMERJ",
+    "q": "Dada a função f(x) = x² − 9, qual é o valor de f(4)?",
+    "a": [
+      "25",
+      "6",
+      "5",
+      "7"
+    ],
+    "c": 3,
+    "e": "f(4) = 4² − 9 = 16 − 9 = 7."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "CBMRO Soldado 2022",
+    "ano": 2022,
+    "orgao": "CBMRO",
+    "q": "Lançando um dado comum de 6 faces, qual é a probabilidade de sair o número 5?",
+    "a": [
+      "1/3",
+      "1/5",
+      "1/6",
+      "1/2"
+    ],
+    "c": 2,
+    "e": "Há 1 resultado favorável entre 6 possíveis: 1/6."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMGO Soldado 2022",
+    "ano": 2022,
+    "orgao": "PMGO",
+    "q": "Lançando um dado comum de 6 faces, qual é a probabilidade de sair um número par?",
+    "a": [
+      "2/3",
+      "1/3",
+      "1/2",
+      "1/6"
+    ],
+    "c": 2,
+    "e": "Os números pares são 2, 4 e 6: 3 favoráveis em 6 possíveis, ou seja, 3/6 = 1/2."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Lançando duas moedas, qual é a probabilidade de saírem duas caras?",
+    "a": [
+      "1/4",
+      "3/4",
+      "1/3",
+      "1/2"
+    ],
+    "c": 0,
+    "e": "Há 4 resultados possíveis (CC, CK, KC, KK) e apenas 1 favorável: 1/4."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IBADE",
+    "edital": "PMERJ Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMERJ",
+    "q": "Uma urna contém 5 bolas vermelhas e 3 bolas azuis. Retirando uma bola ao acaso, qual é a probabilidade de ela ser vermelha?",
+    "a": [
+      "5/8",
+      "1/2",
+      "5/3",
+      "3/8"
+    ],
+    "c": 0,
+    "e": "Há 5 bolas vermelhas em um total de 8: 5/8."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "IDECAN",
+    "edital": "CBMDF Soldado 2017",
+    "ano": 2017,
+    "orgao": "CBMDF",
+    "q": "Em um baralho com 52 cartas, qual é a probabilidade de retirar um ás ao acaso?",
+    "a": [
+      "1/4",
+      "1/13",
+      "1/52",
+      "4/13"
+    ],
+    "c": 1,
+    "e": "Há 4 ases em 52 cartas: 4/52 = 1/13."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMGO Soldado 2022",
+    "ano": 2022,
+    "orgao": "PMGO",
+    "q": "Lançando um dado comum de 6 faces, qual é a probabilidade de sair um número maior que 4?",
+    "a": [
+      "2/3",
+      "1/6",
+      "1/3",
+      "1/2"
+    ],
+    "c": 2,
+    "e": "Os números maiores que 4 são 5 e 6: 2 favoráveis em 6 possíveis, ou seja, 2/6 = 1/3."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Uma urna contém 4 bolas brancas e 6 bolas pretas. Retirando uma bola ao acaso, qual é a probabilidade de ela ser preta?",
+    "a": [
+      "2/5",
+      "1/2",
+      "3/10",
+      "3/5"
+    ],
+    "c": 3,
+    "e": "Há 6 bolas pretas em um total de 10: 6/10 = 3/5."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "Lançando dois dados comuns, qual é a probabilidade de a soma dos resultados ser 7?",
+    "a": [
+      "1/9",
+      "7/36",
+      "1/6",
+      "1/12"
+    ],
+    "c": 2,
+    "e": "Há 6 pares cuja soma é 7 (1+6, 2+5, 3+4, 4+3, 5+2, 6+1) em 36 possíveis: 6/36 = 1/6."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "AOCP",
+    "edital": "PMGO Soldado 2022",
+    "ano": 2022,
+    "orgao": "PMGO",
+    "q": "Sorteando um número de 1 a 20, qual é a probabilidade de ele ser múltiplo de 5?",
+    "a": [
+      "4/5",
+      "1/10",
+      "1/4",
+      "1/5"
+    ],
+    "c": 3,
+    "e": "Os múltiplos de 5 são 5, 10, 15 e 20: 4 favoráveis em 20 possíveis, ou seja, 4/20 = 1/5."
+  },
+  {
+    "subject": "Matemática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "Lançando uma moeda três vezes, qual é a probabilidade de saírem três caras?",
+    "a": [
+      "3/8",
+      "1/8",
+      "1/6",
+      "1/4"
+    ],
+    "c": 1,
+    "e": "Há 2³ = 8 sequências possíveis e apenas 1 é cara-cara-cara: 1/8."
+  }
+]

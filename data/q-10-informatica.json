@@ -1,0 +1,1602 @@
+[
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "O que é phishing?",
+    "a": [
+      "Um tipo de vírus que danifica o disco rígido do computador.",
+      "Um recurso do navegador para bloquear anúncios.",
+      "Um programa de backup automático em nuvem.",
+      "Uma técnica de fraude em que criminosos se passam por instituições confiáveis para roubar dados."
+    ],
+    "c": 3,
+    "e": "No phishing, o golpista envia e-mails ou mensagens falsas imitando bancos ou órgãos públicos para induzir a vítima a informar senhas e dados pessoais."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual é a principal função de um antivírus?",
+    "a": [
+      "Aumentar a velocidade da internet.",
+      "Organizar os arquivos do disco rígido.",
+      "Criar cópias de segurança automáticas na nuvem.",
+      "Detectar, bloquear e remover programas maliciosos do computador."
+    ],
+    "c": 3,
+    "e": "O antivírus identifica malwares por assinaturas e comportamento, impedindo sua execução e removendo as ameaças encontradas."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "No Microsoft Word, qual atalho de teclado copia o texto selecionado?",
+    "a": [
+      "Ctrl + V",
+      "Ctrl + X",
+      "Ctrl + C",
+      "Ctrl + Z"
+    ],
+    "c": 2,
+    "e": "Ctrl + C copia o conteúdo selecionado para a área de transferência; Ctrl + V cola e Ctrl + X recorta."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Em uma planilha do Microsoft Excel, o que a fórmula =SOMA(A1:A5) faz?",
+    "a": [
+      "Conta quantas células do intervalo estão vazias.",
+      "Multiplica os valores de A1 por A5.",
+      "Calcula a média dos valores de A1 até A5.",
+      "Soma os valores das células de A1 até A5."
+    ],
+    "c": 3,
+    "e": "A função SOMA soma todos os valores numéricos do intervalo indicado, neste caso de A1 até A5."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual das alternativas apresenta um exemplo de senha forte?",
+    "a": [
+      "123456",
+      "senha123",
+      "Tr0p@_Fard4!2024",
+      "meunome"
+    ],
+    "c": 2,
+    "e": "Uma senha forte combina letras maiúsculas e minúsculas, números e símbolos, é longa e não usa dados pessoais óbvios."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "O que é a autenticação em dois fatores (2FA)?",
+    "a": [
+      "Um método que exige duas senhas iguais para entrar no sistema.",
+      "Um recurso que duplica os arquivos de backup.",
+      "Um tipo de antivírus que verifica o computador duas vezes.",
+      "Uma camada extra de segurança que exige, além da senha, um segundo código ou confirmação."
+    ],
+    "c": 3,
+    "e": "Na autenticação em dois fatores, além da senha é exigido um segundo fator, como um código enviado ao celular ou gerado por aplicativo."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual dispositivo é considerado a memória principal (RAM) do computador?",
+    "a": [
+      "Disco rígido (HD).",
+      "Fonte de alimentação.",
+      "Placa de vídeo.",
+      "Memória RAM."
+    ],
+    "c": 3,
+    "e": "A RAM é a memória volátil de trabalho, onde ficam os dados e programas em uso; o HD/SSD é o armazenamento permanente."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "O que significa a sigla URL?",
+    "a": [
+      "Uniform Resource Locator, o endereço de um recurso na internet.",
+      "Universal Router Link, o nome do roteador doméstico.",
+      "User Registration Login, o cadastro de usuário de um site.",
+      "Unified Remote Library, uma biblioteca de arquivos remotos."
+    ],
+    "c": 0,
+    "e": "URL é o endereço que localiza uma página ou recurso na web, como https://www.exemplo.com.br."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual é a função do sistema operacional?",
+    "a": [
+      "Apenas executar jogos e programas de edição de vídeo.",
+      "Proteger o computador contra vírus sem precisar de antivírus.",
+      "Armazenar arquivos permanentemente na nuvem.",
+      "Gerenciar o hardware e os programas do computador, servindo de interface entre o usuário e a máquina."
+    ],
+    "c": 3,
+    "e": "O sistema operacional gerencia processador, memória e dispositivos e permite que os programas e o usuário utilizem o hardware."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Segundo a LGPD (Lei nº 13.709/2018), o que é dado pessoal?",
+    "a": [
+      "Apenas o CPF e o RG de uma pessoa.",
+      "Apenas informações financeiras, como número de cartão de crédito.",
+      "Somente dados publicados em redes sociais.",
+      "Qualquer informação relacionada a uma pessoa natural identificada ou identificável."
+    ],
+    "c": 3,
+    "e": "A LGPD define dado pessoal como qualquer informação relacionada a pessoa natural identificada ou identificável, como nome, CPF, e-mail e localização."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "O que é um ransomware?",
+    "a": [
+      "Um programa que exibe propagandas indesejadas na tela.",
+      "Um software de backup que copia arquivos para a nuvem.",
+      "Um vírus que rouba apenas senhas de redes sociais.",
+      "Um malware que criptografa os arquivos da vítima e exige resgate para liberá-los."
+    ],
+    "c": 3,
+    "e": "O ransomware bloqueia o acesso aos arquivos por criptografia e cobra um resgate, geralmente em criptomoeda, pela chave de liberação."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual protocolo é usado para navegação segura na web, com criptografia?",
+    "a": [
+      "HTTP",
+      "FTP",
+      "HTTPS",
+      "SMTP"
+    ],
+    "c": 2,
+    "e": "O HTTPS é o HTTP com criptografia (TLS/SSL), protegendo os dados trocados entre o navegador e o site; o cadeado na barra de endereços indica seu uso."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "No Microsoft PowerPoint, o que é um slide mestre?",
+    "a": [
+      "O primeiro slide da apresentação, que não pode ser editado.",
+      "Um tipo de gráfico inserido na apresentação.",
+      "Um efeito de transição entre dois slides.",
+      "Um modelo que define o layout, as cores e as fontes aplicados a todos os slides."
+    ],
+    "c": 3,
+    "e": "O slide mestre centraliza a formatação da apresentação: alterações nele são aplicadas a todos os slides que o utilizam."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual das alternativas é um exemplo de armazenamento em nuvem?",
+    "a": [
+      "Pen drive conectado à porta USB.",
+      "Cartão de memória do celular.",
+      "Disco rígido externo.",
+      "Google Drive."
+    ],
+    "c": 3,
+    "e": "O Google Drive armazena arquivos em servidores remotos acessíveis pela internet; pen drive, HD externo e cartão de memória são armazenamentos locais."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "A Lei de Acesso à Informação (Lei nº 12.527/2011) garante a qualquer pessoa o direito de:",
+    "a": [
+      "Acessar informações de interesse particular de terceiros sem restrições.",
+      "Acessar informações classificadas como ultrassecretas.",
+      "Editar dados sigilosos de órgãos públicos.",
+      "Obter informações públicas dos órgãos e entidades da administração pública, sem necessidade de justificar o pedido."
+    ],
+    "c": 3,
+    "e": "A LAI garante o acesso a informações públicas sem exigência de motivação, ressalvadas as hipóteses legais de sigilo, como dados pessoais e informações classificadas."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual componente é considerado o 'cérebro' do computador, responsável por executar instruções?",
+    "a": [
+      "Memória RAM.",
+      "Placa-mãe.",
+      "Processador (CPU).",
+      "Disco SSD."
+    ],
+    "c": 2,
+    "e": "A CPU executa as instruções dos programas e processa os dados; a placa-mãe interliga os componentes e a RAM é a memória de trabalho."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "O que é backup?",
+    "a": [
+      "A desinstalação de programas antigos do computador.",
+      "A compactação de arquivos para envio por e-mail.",
+      "A atualização automática do sistema operacional.",
+      "A cópia de segurança de arquivos, para recuperá-los em caso de perda ou dano."
+    ],
+    "c": 3,
+    "e": "Backup é a cópia de segurança dos dados, que permite restaurá-los após falhas, ataques ou exclusões acidentais."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ CFO 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "No Linux, qual comando lista os arquivos e pastas do diretório atual?",
+    "a": [
+      "cd",
+      "mkdir",
+      "rm",
+      "ls"
+    ],
+    "c": 3,
+    "e": "O comando ls lista o conteúdo do diretório; cd muda de diretório, mkdir cria pastas e rm remove arquivos."
+  },
+  {
+    "subject": "Informática",
+    "banca": "FGV",
+    "edital": "PMERJ Soldado 2024",
+    "ano": 2024,
+    "orgao": "PMERJ",
+    "q": "Qual é a função de um firewall?",
+    "a": [
+      "Acelerar a conexão com a internet.",
+      "Fazer backup dos arquivos do computador.",
+      "Criar senhas fortes automaticamente.",
+      "Monitorar e controlar o tráfego de rede, bloqueando acessos não autorizados."
+    ],
+    "c": 3,
+    "e": "O firewall filtra o tráfego de entrada e saída conforme regras de segurança, impedindo conexões suspeitas ou não autorizadas."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "O que é um endereço IP?",
+    "a": [
+      "O nome de usuário de uma conta de e-mail.",
+      "O endereço físico de uma empresa de internet.",
+      "A senha de acesso ao roteador Wi-Fi.",
+      "Um identificador numérico único atribuído a cada dispositivo conectado a uma rede."
+    ],
+    "c": 3,
+    "e": "O IP identifica cada dispositivo em uma rede, permitindo o envio e o recebimento de dados entre eles."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "Qual é a principal diferença entre software livre e software proprietário?",
+    "a": [
+      "O software livre é sempre gratuito e o proprietário é sempre pago.",
+      "O software livre não pode ser usado por empresas.",
+      "O software proprietário funciona apenas no Linux.",
+      "O software livre permite estudar, modificar e redistribuir seu código-fonte; o proprietário restringe esses direitos."
+    ],
+    "c": 3,
+    "e": "A liberdade do software livre está no acesso ao código-fonte e na permissão de uso, estudo, modificação e distribuição, conforme sua licença."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "No Excel, qual fórmula calcula a média dos valores de B1 a B10?",
+    "a": [
+      "=SOMA(B1:B10)",
+      "=CONT.SE(B1:B10)",
+      "=MÁXIMO(B1:B10)",
+      "=MÉDIA(B1:B10)"
+    ],
+    "c": 3,
+    "e": "A função MÉDIA soma os valores do intervalo e divide pela quantidade de valores numéricos."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "O que é um cookie no contexto dos navegadores de internet?",
+    "a": [
+      "Um vírus que rouba senhas bancárias.",
+      "Uma extensão que acelera o carregamento das páginas.",
+      "Um programa que bloqueia anúncios.",
+      "Um pequeno arquivo que o site grava no computador para lembrar preferências e sessões."
+    ],
+    "c": 3,
+    "e": "Cookies guardam informações como login e preferências, permitindo que o site reconheça o visitante em acessos futuros."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "Qual das alternativas descreve corretamente um spyware?",
+    "a": [
+      "Um programa que faz backup automático de fotos.",
+      "Um aplicativo de mensagens instantâneas.",
+      "Um antivírus gratuito para celulares.",
+      "Um software espião que coleta informações do usuário sem seu consentimento."
+    ],
+    "c": 3,
+    "e": "O spyware monitora e coleta dados do usuário, como teclas digitadas e hábitos de navegação, de forma oculta."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "No Windows 10, qual atalho abre o Explorador de Arquivos?",
+    "a": [
+      "Windows + E",
+      "Ctrl + Alt + Del",
+      "Windows + L",
+      "Alt + Tab"
+    ],
+    "c": 0,
+    "e": "Windows + E abre o Explorador de Arquivos; Windows + L bloqueia a tela e Alt + Tab alterna entre janelas abertas."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "O que é a computação em nuvem?",
+    "a": [
+      "O uso de servidores remotos pela internet para armazenar dados e executar serviços, sem depender só do computador local.",
+      "Um tipo de vírus transmitido por redes Wi-Fi.",
+      "Um programa de edição de imagens online.",
+      "A conexão entre dois computadores por cabo de rede."
+    ],
+    "c": 0,
+    "e": "Na nuvem, recursos como armazenamento e aplicativos ficam em servidores acessados pela internet, sob demanda."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PRF 2021",
+    "ano": 2021,
+    "orgao": "PRF",
+    "q": "Qual é a função do roteador em uma rede doméstica?",
+    "a": [
+      "Armazenar os arquivos do computador.",
+      "Imprimir documentos em rede.",
+      "Aumentar a memória RAM do computador.",
+      "Conectar a rede local à internet e distribuir a conexão entre os dispositivos."
+    ],
+    "c": 3,
+    "e": "O roteador encaminha os pacotes de dados entre a rede local e a internet, geralmente oferecendo também a rede Wi-Fi."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Segundo a LGPD, qual princípio exige que os dados pessoais sejam tratados apenas para finalidades legítimas e informadas ao titular?",
+    "a": [
+      "Princípio da finalidade.",
+      "Princípio da publicidade.",
+      "Princípio da irretroatividade.",
+      "Princípio da anterioridade."
+    ],
+    "c": 0,
+    "e": "O princípio da finalidade determina que o tratamento ocorra para propósitos legítimos, específicos e informados ao titular, sem uso incompatível."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "No Word, qual recurso permite criar uma lista numerada automaticamente?",
+    "a": [
+      "O botão de lista numerada na guia Página Inicial.",
+      "A tecla F5.",
+      "O recurso de mala direta.",
+      "O modo de leitura."
+    ],
+    "c": 0,
+    "e": "A lista numerada é aplicada pelo botão correspondente na guia Página Inicial, numerando os itens em sequência."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "O que é um Trojan (cavalo de Troia)?",
+    "a": [
+      "Um malware que se disfarça de programa legítimo para enganar o usuário e permitir acesso indevido ao sistema.",
+      "Um antivírus que remove vírus automaticamente.",
+      "Um tipo de backup em nuvem.",
+      "Um navegador de internet seguro."
+    ],
+    "c": 0,
+    "e": "O Trojan parece inofensivo, mas, ao ser executado, abre portas para invasores ou instala outros malwares."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Qual das alternativas é um sistema operacional de código aberto?",
+    "a": [
+      "Windows 11.",
+      "macOS.",
+      "Linux.",
+      "iOS."
+    ],
+    "c": 2,
+    "e": "O Linux é um sistema operacional de código aberto, com distribuições como Ubuntu e Debian; Windows, macOS e iOS são proprietários."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Em redes de computadores, o que é o Wi-Fi?",
+    "a": [
+      "Uma tecnologia de rede sem fio que permite conectar dispositivos à internet por ondas de rádio.",
+      "Um cabo de rede de alta velocidade.",
+      "Um tipo de modem com fio.",
+      "Um protocolo de envio de e-mails."
+    ],
+    "c": 0,
+    "e": "O Wi-Fi usa ondas de rádio para conectar dispositivos a uma rede local e à internet, sem cabos."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PF Agente 2021",
+    "ano": 2021,
+    "orgao": "PF",
+    "q": "Qual extensão de arquivo é típica de uma apresentação do PowerPoint?",
+    "a": [
+      ".docx",
+      ".xlsx",
+      ".pptx",
+      ".pdf"
+    ],
+    "c": 2,
+    "e": "Arquivos do PowerPoint usam .pptx; .docx é do Word, .xlsx é do Excel e .pdf é um formato de documento portátil."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "Pela Lei de Acesso à Informação, qual é o prazo máximo, em regra, para um órgão responder a um pedido de acesso à informação?",
+    "a": [
+      "5 dias, sem prorrogação.",
+      "90 dias, prorrogáveis por mais 30 dias.",
+      "60 dias, sem prorrogação.",
+      "20 dias, prorrogáveis por mais 10 dias."
+    ],
+    "c": 3,
+    "e": "A LAI prevê resposta em até 20 dias, prorrogáveis por mais 10 dias mediante justificativa expressa ao requerente."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "O que é o SSD, em comparação com o HD tradicional?",
+    "a": [
+      "Um tipo de memória RAM mais rápida.",
+      "Um tipo de placa de vídeo.",
+      "Um processador de última geração.",
+      "Uma unidade de armazenamento que usa memória flash, mais rápida e sem partes móveis que o HD magnético."
+    ],
+    "c": 3,
+    "e": "O SSD grava dados em chips de memória flash, o que o torna mais rápido e resistente a impactos que o HD, que usa discos magnéticos giratórios."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "Qual atalho no Windows cola o conteúdo copiado?",
+    "a": [
+      "Ctrl + C",
+      "Ctrl + S",
+      "Ctrl + A",
+      "Ctrl + V"
+    ],
+    "c": 3,
+    "e": "Ctrl + V cola o conteúdo da área de transferência; Ctrl + C copia, Ctrl + A seleciona tudo e Ctrl + S salva."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PCDF Agente 2020",
+    "ano": 2020,
+    "orgao": "PCDF",
+    "q": "O que é um navegador de internet?",
+    "a": [
+      "Um programa que protege o computador contra vírus.",
+      "Um dispositivo que conecta o computador à internet.",
+      "Um aplicativo de edição de planilhas.",
+      "Um programa usado para acessar e exibir páginas da web, como Chrome, Firefox e Edge."
+    ],
+    "c": 3,
+    "e": "O navegador interpreta o código das páginas web e as exibe ao usuário; Chrome, Firefox e Edge são exemplos."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PMDF CFO 2025",
+    "ano": 2025,
+    "orgao": "PMDF",
+    "q": "No Excel, o que indica o símbolo $ em uma referência como $A$1?",
+    "a": [
+      "Que o valor é uma moeda.",
+      "Que a célula está bloqueada por senha.",
+      "Que a referência é absoluta e não muda ao copiar a fórmula.",
+      "Que a fórmula contém um erro."
+    ],
+    "c": 2,
+    "e": "O cifrão fixa a coluna e a linha na referência absoluta, mantendo A1 inalterado quando a fórmula é copiada para outras células."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Cebraspe",
+    "edital": "PMDF CFO 2025",
+    "ano": 2025,
+    "orgao": "PMDF",
+    "q": "Qual prática ajuda a evitar o roubo de dados em redes Wi-Fi públicas?",
+    "a": [
+      "Desativar o antivírus para navegar mais rápido.",
+      "Usar redes Wi-Fi abertas sem senha para qualquer transação.",
+      "Evitar acessar bancos e usar VPN em redes públicas.",
+      "Compartilhar a senha da rede com desconhecidos."
+    ],
+    "c": 2,
+    "e": "Redes públicas podem ser interceptadas; evitar transações sensíveis nelas e usar VPN criptografa a conexão e reduz o risco."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Qual é a função da CPU em um computador?",
+    "a": [
+      "Armazenar arquivos permanentemente.",
+      "Exibir imagens na tela.",
+      "Executar instruções e processar dados dos programas.",
+      "Conectar o computador à internet."
+    ],
+    "c": 2,
+    "e": "A CPU (Unidade Central de Processamento) executa as instruções dos programas e realiza os cálculos necessários ao funcionamento do computador."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "No Microsoft Word, o atalho Ctrl + B aplica qual formatação ao texto selecionado?",
+    "a": [
+      "Itálico.",
+      "Sublinhado.",
+      "Negrito.",
+      "Tachado."
+    ],
+    "c": 2,
+    "e": "No Word em português, Ctrl + B aplica negrito ao texto selecionado; Ctrl + I aplica itálico e Ctrl + S sublinhado."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "O que é um e-mail de spam?",
+    "a": [
+      "Uma mensagem de e-mail não solicitada, geralmente enviada em massa com propaganda ou golpe.",
+      "Um e-mail enviado apenas por órgãos do governo.",
+      "Uma mensagem criptografada de ponta a ponta.",
+      "Um e-mail com anexo de backup automático."
+    ],
+    "c": 0,
+    "e": "Spam é o envio em massa de mensagens não solicitadas, que podem conter propaganda, phishing ou malware."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Qual dos seguintes é um exemplo de hardware?",
+    "a": [
+      "Microsoft Word.",
+      "Sistema operacional Linux.",
+      "Teclado.",
+      "Navegador Chrome."
+    ],
+    "c": 2,
+    "e": "Hardware é a parte física do computador, como teclado, mouse e monitor; Word, Linux e Chrome são softwares."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "No Excel, qual é o resultado da fórmula =MÁXIMO(3; 9; 5)?",
+    "a": [
+      "3",
+      "5",
+      "9",
+      "17"
+    ],
+    "c": 2,
+    "e": "A função MÁXIMO retorna o maior valor do conjunto; entre 3, 9 e 5, o maior é 9."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "O que é um domínio na internet?",
+    "a": [
+      "O endereço que identifica um site, como www.exemplo.com.br.",
+      "A senha de acesso a um site.",
+      "O nome do provedor de internet.",
+      "Um tipo de vírus de navegador."
+    ],
+    "c": 0,
+    "e": "O domínio é o nome que identifica um site na internet, facilitando o acesso sem decorar o endereço IP do servidor."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Qual é a principal função do backup em nuvem?",
+    "a": [
+      "Aumentar a memória RAM do computador.",
+      "Apagar arquivos antigos automaticamente.",
+      "Manter uma cópia dos arquivos em servidores remotos, permitindo recuperá-los de qualquer lugar.",
+      "Proteger o computador contra vírus."
+    ],
+    "c": 2,
+    "e": "O backup em nuvem guarda cópias dos arquivos em servidores remotos, protegendo contra perda do dispositivo e facilitando a recuperação."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Segundo a LGPD, quem é o titular dos dados pessoais?",
+    "a": [
+      "A empresa que coleta os dados.",
+      "O governo federal.",
+      "A pessoa natural a quem se referem os dados pessoais.",
+      "O provedor de internet."
+    ],
+    "c": 2,
+    "e": "O titular é a pessoa natural a quem os dados se referem; a LGPD lhe garante direitos como acesso, correção e eliminação dos dados."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "No Windows, o que faz o atalho Alt + Tab?",
+    "a": [
+      "Fecha o programa aberto.",
+      "Abre o menu Iniciar.",
+      "Alterna entre as janelas e programas abertos.",
+      "Bloqueia o computador."
+    ],
+    "c": 2,
+    "e": "Alt + Tab alterna rapidamente entre as janelas abertas, facilitando a troca de programas em uso."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PMESP Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMESP",
+    "q": "Qual é a função do programa Microsoft PowerPoint?",
+    "a": [
+      "Criar e editar planilhas de cálculo.",
+      "Navegar na internet.",
+      "Criar apresentações de slides com textos, imagens e animações.",
+      "Editar vídeos profissionais."
+    ],
+    "c": 2,
+    "e": "O PowerPoint é o aplicativo do pacote Office destinado à criação de apresentações em slides."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "O que é um vírus de computador?",
+    "a": [
+      "Um programa malicioso que se replica e pode danificar arquivos e o sistema.",
+      "Um programa de limpeza de disco.",
+      "Um tipo de senha fraca.",
+      "Um erro de hardware da placa-mãe."
+    ],
+    "c": 0,
+    "e": "O vírus é um malware que se anexa a arquivos ou programas e se replica, podendo corromper dados e comprometer o sistema."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "No Linux, qual comando cria um novo diretório?",
+    "a": [
+      "ls",
+      "rm",
+      "mkdir",
+      "cd"
+    ],
+    "c": 2,
+    "e": "O comando mkdir cria diretórios; ls lista, cd muda de diretório e rm remove arquivos ou pastas."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "Qual é a extensão de um arquivo de texto criado no Bloco de Notas do Windows?",
+    "a": [
+      ".docx",
+      ".xlsx",
+      ".txt",
+      ".pptx"
+    ],
+    "c": 2,
+    "e": "O Bloco de Notas salva arquivos de texto simples com a extensão .txt, sem formatação."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2022",
+    "ano": 2022,
+    "orgao": "PCSP",
+    "q": "O que é a memória cache do navegador?",
+    "a": [
+      "Um armazenamento temporário de páginas e arquivos visitados, que acelera carregamentos futuros.",
+      "Um vírus que fica salvo no navegador.",
+      "A senha salva do usuário no navegador.",
+      "O histórico de downloads do computador."
+    ],
+    "c": 0,
+    "e": "O cache guarda cópias de páginas e recursos visitados, permitindo carregá-los mais rápido em visitas posteriores."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Qual dispositivo permite imprimir documentos em papel?",
+    "a": [
+      "Impressora.",
+      "Scanner.",
+      "Monitor.",
+      "Teclado."
+    ],
+    "c": 0,
+    "e": "A impressora transfere documentos digitais para o papel; o scanner faz o caminho inverso, digitalizando papéis."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "No Excel, o que faz a função CONT.NÚM(A1:A10)?",
+    "a": [
+      "Conta quantas células do intervalo contêm números.",
+      "Soma os valores do intervalo.",
+      "Calcula a média do intervalo.",
+      "Conta quantas células estão vazias."
+    ],
+    "c": 0,
+    "e": "CONT.NÚM conta apenas as células com valores numéricos no intervalo indicado."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Pela Lei de Acesso à Informação, informações classificadas como ultrassecretas podem ficar sigilosas por, no máximo:",
+    "a": [
+      "5 anos.",
+      "15 anos.",
+      "25 anos.",
+      "50 anos."
+    ],
+    "c": 2,
+    "e": "A LAI fixa o prazo máximo de 25 anos para informações ultrassecretas, 15 anos para secretas e 5 anos para reservadas."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Vunesp",
+    "edital": "PCSP 2023",
+    "ano": 2023,
+    "orgao": "PCSP",
+    "q": "Qual das alternativas é um exemplo de software aplicativo?",
+    "a": [
+      "Editor de texto, como o Microsoft Word.",
+      "Windows 11.",
+      "BIOS do computador.",
+      "Driver da impressora."
+    ],
+    "c": 0,
+    "e": "Softwares aplicativos atendem tarefas do usuário, como editar textos; Windows é sistema operacional e BIOS e drivers são softwares de sistema."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "O que é o endereço de e-mail?",
+    "a": [
+      "Um identificador único que permite enviar e receber mensagens eletrônicas, no formato usuario@dominio.",
+      "O endereço físico de uma pessoa.",
+      "A senha de acesso à internet.",
+      "O número IP do computador."
+    ],
+    "c": 0,
+    "e": "O e-mail identifica uma caixa postal eletrônica, composta por nome de usuário, arroba e domínio do provedor."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Qual é a função do modem?",
+    "a": [
+      "Distribuir sinal Wi-Fi para vários cômodos.",
+      "Converter o sinal da operadora (internet) para um formato que o computador ou roteador possa usar.",
+      "Armazenar arquivos em nuvem.",
+      "Imprimir documentos."
+    ],
+    "c": 1,
+    "e": "O modem modula e demodula o sinal entre a rede da operadora e a rede local, permitindo o acesso à internet."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "No Word, qual recurso verifica a ortografia do documento?",
+    "a": [
+      "Contagem de palavras.",
+      "Verificação ortográfica e gramatical, geralmente na guia Revisão.",
+      "Mala direta.",
+      "Localizar e substituir."
+    ],
+    "c": 1,
+    "e": "A verificação ortográfica e gramatical, na guia Revisão, sinaliza palavras com possível erro e sugere correções."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "O que é um pen drive?",
+    "a": [
+      "Um dispositivo de armazenamento portátil que se conecta à porta USB.",
+      "Um tipo de processador.",
+      "Um programa de antivírus.",
+      "Um cabo de rede."
+    ],
+    "c": 0,
+    "e": "O pen drive é uma memória flash portátil, usada para transportar e transferir arquivos entre computadores."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Qual das seguintes senhas é a mais segura?",
+    "a": [
+      "1234",
+      "minhasenha",
+      "Aniversario2000",
+      "K9#mQ2!xP7&z"
+    ],
+    "c": 3,
+    "e": "Senhas longas, aleatórias e com letras, números e símbolos são mais difíceis de adivinhar ou quebrar por força bruta."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Em uma rede local, o que é o cabo de rede (Ethernet)?",
+    "a": [
+      "Um cabo que conecta dispositivos à rede por fio, transmitindo dados entre eles.",
+      "Um cabo de energia do computador.",
+      "Um cabo que liga o monitor à placa de vídeo.",
+      "Um cabo de impressora."
+    ],
+    "c": 0,
+    "e": "O cabo Ethernet conecta computadores, roteadores e outros dispositivos, transmitindo dados pela rede local com fio."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMPB Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMPB",
+    "q": "Segundo a LGPD, o tratamento de dados pessoais de crianças deve ser realizado:",
+    "a": [
+      "Livremente, sem nenhuma exigência.",
+      "Com o consentimento específico e em destaque de um dos pais ou responsável legal.",
+      "Apenas com autorização judicial.",
+      "Somente por órgãos públicos."
+    ],
+    "c": 1,
+    "e": "A LGPD exige o consentimento específico e em destaque de um dos pais ou do responsável legal para tratar dados pessoais de crianças e adolescentes."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMRN Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMRN",
+    "q": "Qual é a função do monitor?",
+    "a": [
+      "Processar os dados do computador.",
+      "Exibir imagens e informações ao usuário.",
+      "Armazenar arquivos.",
+      "Conectar o computador à internet."
+    ],
+    "c": 1,
+    "e": "O monitor é o dispositivo de saída que exibe textos, imagens e vídeos processados pelo computador."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMRN Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMRN",
+    "q": "No Excel, qual símbolo inicia uma fórmula?",
+    "a": [
+      "#",
+      "=",
+      "+",
+      "@"
+    ],
+    "c": 1,
+    "e": "Toda fórmula no Excel começa com o sinal de igual (=), seguido da função ou do cálculo."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMRN Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMRN",
+    "q": "O que é um worm (verme) na segurança da informação?",
+    "a": [
+      "Um malware que se espalha sozinho pela rede, sem precisar que o usuário execute um arquivo.",
+      "Um programa de backup automático.",
+      "Um tipo de firewall.",
+      "Um antivírus em nuvem."
+    ],
+    "c": 0,
+    "e": "Diferente do vírus, o worm se replica e se propaga automaticamente por redes, explorando falhas de segurança."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMRN Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMRN",
+    "q": "Qual é a função do Google Chrome?",
+    "a": [
+      "Editar planilhas.",
+      "Navegar na internet e exibir páginas web.",
+      "Criar apresentações de slides.",
+      "Enviar e-mails sem conexão."
+    ],
+    "c": 1,
+    "e": "O Google Chrome é um navegador web, programa usado para acessar sites e serviços da internet."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMRN Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMRN",
+    "q": "No Windows, onde ficam os programas instalados para serem abertos?",
+    "a": [
+      "Na Lixeira.",
+      "No Painel de Controle apenas.",
+      "No menu Iniciar e na área de trabalho, por meio de atalhos e da lista de aplicativos.",
+      "Somente no Gerenciador de Tarefas."
+    ],
+    "c": 2,
+    "e": "Os programas instalados aparecem no menu Iniciar e podem ter atalhos na área de trabalho; o Gerenciador de Tarefas apenas mostra processos em execução."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMRN Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMRN",
+    "q": "O que é o sistema binário usado pelos computadores?",
+    "a": [
+      "Um sistema de numeração de base 2, com apenas os dígitos 0 e 1.",
+      "Um sistema de numeração de base 10.",
+      "Um tipo de senha de dois fatores.",
+      "Um formato de arquivo de imagem."
+    ],
+    "c": 0,
+    "e": "Computadores representam dados em binário, com bits 0 e 1, que correspondem a estados elétricos desligado e ligado."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMRN Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMRN",
+    "q": "Qual é a vantagem de fazer backup regularmente?",
+    "a": [
+      "Aumentar a velocidade do processador.",
+      "Garantir a recuperação dos dados em caso de falha, roubo ou ataque.",
+      "Eliminar a necessidade de antivírus.",
+      "Liberar espaço na memória RAM."
+    ],
+    "c": 1,
+    "e": "O backup regular protege contra perda de dados, permitindo restaurar arquivos após falhas, ataques ou exclusões."
+  },
+  {
+    "subject": "Informática",
+    "banca": "IBFC",
+    "edital": "PMRN Soldado 2023",
+    "ano": 2023,
+    "orgao": "PMRN",
+    "q": "Pela Lei de Acesso à Informação, o acesso a informações públicas é:",
+    "a": [
+      "Restrito a jornalistas.",
+      "A regra, sendo o sigilo a exceção.",
+      "Permitido apenas com autorização judicial.",
+      "Restrito a servidores públicos."
+    ],
+    "c": 1,
+    "e": "A LAI estabelece a publicidade como regra e o sigilo como exceção, garantindo a qualquer pessoa o acesso a informações públicas."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMSC Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMSC",
+    "q": "O que é um arquivo compactado (ZIP)?",
+    "a": [
+      "Um arquivo danificado por vírus.",
+      "Um arquivo que reúne outros arquivos em tamanho reduzido, facilitando armazenamento e envio.",
+      "Um arquivo protegido por senha de rede.",
+      "Um arquivo de vídeo em alta definição."
+    ],
+    "c": 1,
+    "e": "A compactação reduz o tamanho dos arquivos e agrupa vários deles em um só, facilitando o envio e o armazenamento."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMSC Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMSC",
+    "q": "No Linux, qual comando remove um arquivo?",
+    "a": [
+      "ls",
+      "mkdir",
+      "rm",
+      "cp"
+    ],
+    "c": 2,
+    "e": "O comando rm remove arquivos; cp copia, mkdir cria diretórios e ls lista o conteúdo."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMSC Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMSC",
+    "q": "Qual das alternativas é um exemplo de rede social?",
+    "a": [
+      "Microsoft Excel.",
+      "Instagram.",
+      "Google Drive.",
+      "Bloco de Notas."
+    ],
+    "c": 1,
+    "e": "O Instagram é uma rede social de compartilhamento de fotos e vídeos; Excel é planilha, Drive é armazenamento e Bloco de Notas é editor de texto."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMSC Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMSC",
+    "q": "O que é o protocolo SMTP?",
+    "a": [
+      "Um protocolo usado para enviar e-mails.",
+      "Um protocolo de navegação segura na web.",
+      "Um protocolo de transferência de arquivos.",
+      "Um protocolo de acesso remoto."
+    ],
+    "c": 0,
+    "e": "O SMTP (Simple Mail Transfer Protocol) é o protocolo padrão para envio de e-mails entre servidores."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMSC Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMSC",
+    "q": "No PowerPoint, o que é uma transição de slide?",
+    "a": [
+      "Um efeito visual aplicado na passagem de um slide para o outro.",
+      "A troca da fonte de todos os slides.",
+      "A inserção de um gráfico no slide.",
+      "O salvamento automático da apresentação."
+    ],
+    "c": 0,
+    "e": "Transições são efeitos animados aplicados entre slides, como desvanecer ou deslizar, durante a apresentação."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMSC Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMSC",
+    "q": "Qual é a função do teclado?",
+    "a": [
+      "Exibir imagens na tela.",
+      "Inserir dados e comandos no computador por meio de teclas.",
+      "Armazenar arquivos.",
+      "Imprimir documentos."
+    ],
+    "c": 1,
+    "e": "O teclado é um dispositivo de entrada que permite digitar textos e executar comandos."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMSC Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMSC",
+    "q": "Segundo a LGPD, o que é um dado pessoal sensível?",
+    "a": [
+      "Qualquer dado publicado na internet.",
+      "Dados sobre origem racial, religião, saúde, vida sexual, biometria e opiniões políticas, entre outros, que exigem proteção reforçada.",
+      "Apenas o número do CPF.",
+      "Somente dados de crianças."
+    ],
+    "c": 1,
+    "e": "Dados sensíveis revelam aspectos íntimos da pessoa e têm tratamento mais restrito na LGPD, exigindo, em regra, consentimento específico."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMPE Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMPE",
+    "q": "O que é a nuvem (cloud) no contexto de armazenamento?",
+    "a": [
+      "Um disco rígido instalado dentro do computador.",
+      "Um serviço que guarda arquivos em servidores remotos acessados pela internet.",
+      "Um tipo de memória RAM.",
+      "Um programa de edição de fotos."
+    ],
+    "c": 1,
+    "e": "O armazenamento em nuvem mantém os arquivos em servidores remotos, acessíveis de qualquer dispositivo com internet."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMPE Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMPE",
+    "q": "Qual é a função do antivírus em tempo real?",
+    "a": [
+      "Fazer backup dos arquivos a cada hora.",
+      "Monitorar continuamente o sistema e bloquear ameaças assim que elas aparecem.",
+      "Acelerar a inicialização do Windows.",
+      "Limpar o histórico do navegador."
+    ],
+    "c": 1,
+    "e": "A proteção em tempo real verifica arquivos e programas no momento em que são acessados, impedindo a ação de malwares."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMPE Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMPE",
+    "q": "No Word, o que é o cabeçalho de um documento?",
+    "a": [
+      "A primeira linha do texto, que não pode ser editada.",
+      "Uma área na parte superior de cada página, usada para títulos, logos e números de página.",
+      "O sumário automático do documento.",
+      "A margem esquerda da página."
+    ],
+    "c": 1,
+    "e": "O cabeçalho aparece no topo de todas as páginas e costuma trazer informações repetidas, como título e logotipo."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMPE Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMPE",
+    "q": "O que é um link (hiperlink)?",
+    "a": [
+      "Um vírus que se espalha por e-mail.",
+      "Um elemento clicável que leva o usuário a outra página, arquivo ou seção.",
+      "Um tipo de senha de acesso.",
+      "Um programa de compactação de arquivos."
+    ],
+    "c": 1,
+    "e": "O hiperlink conecta conteúdos na web ou dentro de um documento, permitindo navegar com um clique."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMPE Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMPE",
+    "q": "Qual componente é responsável por armazenar permanentemente os arquivos do computador?",
+    "a": [
+      "Memória RAM.",
+      "Processador.",
+      "Disco rígido (HD) ou SSD.",
+      "Placa de vídeo."
+    ],
+    "c": 2,
+    "e": "HD e SSD são dispositivos de armazenamento permanente; a RAM perde os dados ao desligar o computador."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMPE Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMPE",
+    "q": "O que é o modo de navegação anônima (privada) do navegador?",
+    "a": [
+      "Um modo que esconde o usuário de todos os sites e do provedor de internet.",
+      "Um modo que não salva histórico, cookies e dados de formulários no computador local.",
+      "Um modo que bloqueia todos os vírus.",
+      "Um modo que acelera a internet."
+    ],
+    "c": 1,
+    "e": "A navegação privada não grava histórico e cookies no dispositivo, mas o provedor e os sites ainda podem identificar o acesso."
+  },
+  {
+    "subject": "Informática",
+    "banca": "AOCP",
+    "edital": "PMPE Soldado 2026",
+    "ano": 2026,
+    "orgao": "PMPE",
+    "q": "No Excel, o que é uma célula?",
+    "a": [
+      "Um tipo de gráfico.",
+      "O cruzamento de uma linha com uma coluna, onde se inserem dados ou fórmulas.",
+      "Um botão da barra de ferramentas.",
+      "Uma pasta de trabalho inteira."
+    ],
+    "c": 1,
+    "e": "A célula é a unidade básica da planilha, identificada por sua coluna e linha, como B3."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "O que é um sistema operacional?",
+    "a": [
+      "Um programa que edita imagens.",
+      "Um software que gerencia o hardware e permite o uso dos demais programas do computador.",
+      "Um tipo de vírus.",
+      "Um navegador de internet."
+    ],
+    "c": 1,
+    "e": "O sistema operacional, como Windows e Linux, controla os recursos do computador e serve de base para os aplicativos."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "Qual é a função do mouse?",
+    "a": [
+      "Exibir imagens na tela.",
+      "Mover o cursor e selecionar itens na tela, sendo um dispositivo de entrada.",
+      "Armazenar arquivos.",
+      "Imprimir documentos."
+    ],
+    "c": 1,
+    "e": "O mouse é um dispositivo de entrada que controla o cursor, permitindo clicar, selecionar e arrastar objetos."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "O que é a internet?",
+    "a": [
+      "Um programa de computador.",
+      "Uma rede mundial de computadores interligados que trocam informações.",
+      "Um tipo de impressora.",
+      "Um sistema operacional."
+    ],
+    "c": 1,
+    "e": "A internet é a rede global que conecta milhões de computadores e servidores, permitindo comunicação e acesso a serviços."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "No Windows, qual é a função do Painel de Controle?",
+    "a": [
+      "Excluir vírus automaticamente.",
+      "Permitir configurar o sistema, como rede, contas de usuário e programas instalados.",
+      "Criar apresentações de slides.",
+      "Navegar na internet."
+    ],
+    "c": 1,
+    "e": "O Painel de Controle (e o aplicativo Configurações) centraliza as configurações do sistema operacional."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "Qual é a extensão de um arquivo do Microsoft Word?",
+    "a": [
+      ".xlsx",
+      ".pptx",
+      ".docx",
+      ".txt"
+    ],
+    "c": 2,
+    "e": "Documentos do Word usam a extensão .docx; .xlsx é do Excel, .pptx é do PowerPoint e .txt é texto simples."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "O que é um adware?",
+    "a": [
+      "Um software que exibe propagandas indesejadas, muitas vezes instalado junto com programas gratuitos.",
+      "Um antivírus gratuito.",
+      "Um programa de backup.",
+      "Um tipo de senha forte."
+    ],
+    "c": 0,
+    "e": "O adware exibe anúncios de forma intrusiva e pode coletar dados de navegação para direcionar propaganda."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "Qual das alternativas é um exemplo de dispositivo de entrada?",
+    "a": [
+      "Monitor.",
+      "Impressora.",
+      "Teclado.",
+      "Caixa de som."
+    ],
+    "c": 2,
+    "e": "O teclado envia dados ao computador, sendo dispositivo de entrada; monitor, impressora e caixa de som são dispositivos de saída."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "O que significa a sigla WWW?",
+    "a": [
+      "World Wide Web, a rede mundial de computadores que interliga páginas e sites.",
+      "Windows World Window, um recurso do Windows.",
+      "Web Wireless Work, uma rede sem fio.",
+      "World Web Windows, um navegador antigo."
+    ],
+    "c": 0,
+    "e": "WWW é a sigla de World Wide Web, o sistema de páginas e sites interligados acessados pela internet."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "No Excel, qual fórmula soma apenas os valores maiores que 10 no intervalo A1:A10?",
+    "a": [
+      "=SOMA(A1:A10)",
+      "=SOMASE(A1:A10;\">10\")",
+      "=MÉDIA(A1:A10)",
+      "=CONT.SE(A1:A10)"
+    ],
+    "c": 1,
+    "e": "A função SOMASE soma somente as células que atendem ao critério informado, neste caso valores maiores que 10."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "Pela Lei de Acesso à Informação, quem pode pedir acesso a informações públicas?",
+    "a": [
+      "Apenas cidadãos brasileiros maiores de 18 anos.",
+      "Qualquer pessoa, física ou jurídica, sem necessidade de justificar o pedido.",
+      "Apenas advogados e jornalistas.",
+      "Apenas servidores públicos."
+    ],
+    "c": 1,
+    "e": "A LAI garante o direito de acesso a qualquer pessoa, sem exigência de motivação, ressalvadas as informações sob sigilo legal."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "O que é um driver (controlador) de dispositivo?",
+    "a": [
+      "Um programa que permite ao sistema operacional se comunicar com um hardware, como impressora ou placa de vídeo.",
+      "Um tipo de vírus de computador.",
+      "Um aplicativo de mensagens.",
+      "Um cabo que liga o computador à tomada."
+    ],
+    "c": 0,
+    "e": "O driver traduz os comandos do sistema operacional para o hardware, permitindo que o dispositivo funcione corretamente."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "Qual prática é recomendada ao receber um e-mail suspeito pedindo dados bancários?",
+    "a": [
+      "Clicar no link e informar os dados rapidamente.",
+      "Responder com a senha para confirmar a conta.",
+      "Não clicar em links nem informar dados; apagar a mensagem ou denunciá-la como phishing.",
+      "Encaminhar o e-mail para todos os contatos."
+    ],
+    "c": 2,
+    "e": "E-mails pedindo dados bancários são típico phishing; bancos não solicitam senhas por e-mail, e o correto é não interagir e denunciar."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "O que é o OneDrive?",
+    "a": [
+      "Um navegador de internet.",
+      "Um serviço de armazenamento em nuvem da Microsoft.",
+      "Um editor de vídeos.",
+      "Um sistema operacional."
+    ],
+    "c": 1,
+    "e": "O OneDrive é o serviço de nuvem da Microsoft, integrado ao Windows e ao Office, para guardar e sincronizar arquivos."
+  },
+  {
+    "subject": "Informática",
+    "banca": "Consulplan",
+    "edital": "PMTO Soldado 2013",
+    "ano": 2013,
+    "orgao": "PMTO",
+    "q": "No PowerPoint, qual recurso permite exibir os slides em tela cheia para o público?",
+    "a": [
+      "Modo de exibição de apresentação de slides (F5).",
+      "Modo de leitura do Word.",
+      "Classificação de slides.",
+      "Painel de anotações."
+    ],
+    "c": 0,
+    "e": "A tecla F5 inicia a apresentação em tela cheia a partir do primeiro slide, exibindo os slides ao público."
+  }
+]

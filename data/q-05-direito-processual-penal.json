@@ -1,0 +1,1602 @@
+[
+ {
+  "a": [
+   "O delegado de polícia, autoridade responsável pela investigação.",
+   "O promotor de justiça, titular da ação penal pública.",
+   "O oficial de justiça, por delegação do magistrado.",
+   "O juiz de direito, que conduz pessoalmente as investigações."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 0,
+  "e": "O inquérito policial é presidido pelo delegado de polícia (art. 4º do CPP), que dirige as investigações e determina as diligências.",
+  "edital": "PMERJ Soldado 2024",
+  "orgao": "PMERJ",
+  "q": "O inquérito policial é um procedimento administrativo, presidido pela autoridade policial, destinado a apurar a infração penal e sua autoria. Quem preside o inquérito policial?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Somente por requisição do Ministério Público.",
+   "De ofício pela autoridade policial, por requisição do Ministério Público ou do juiz, ou por requerimento do ofendido.",
+   "Somente após autorização judicial prévia.",
+   "Somente mediante requerimento da vítima."
+  ],
+  "ano": 2020,
+  "banca": "Cebraspe",
+  "c": 1,
+  "e": "O art. 5º do CPP prevê a instauração de ofício, por requisição do MP ou do juiz e por requerimento do ofendido ou de quem tenha qualidade para representá-lo.",
+  "edital": "PCDF Agente 2020",
+  "orgao": "PCDF",
+  "q": "Nos crimes de ação penal pública incondicionada, o inquérito policial pode ser instaurado:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Determinar a prisão preventiva sem fundamentação.",
+   "Arquivá-lo diretamente, sem comunicar o juiz.",
+   "Oferecer denúncia, requerer novas diligências ou promover o arquivamento.",
+   "Condenar o indiciado, se houver prova suficiente."
+  ],
+  "ano": 2022,
+  "banca": "Vunesp",
+  "c": 2,
+  "e": "Recebido o inquérito, o MP pode oferecer denúncia, requerer diligências imprescindíveis ou promover o arquivamento, conforme os arts. 10 e 28 do CPP.",
+  "edital": "PCSP 2022",
+  "orgao": "PCSP",
+  "q": "Concluídas as investigações, o inquérito policial é relatado pela autoridade policial e remetido ao juízo competente. Ao receber o inquérito, o Ministério Público poderá:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "30 dias, se o indiciado estiver preso, e 10 dias, se estiver solto.",
+   "5 dias em qualquer hipótese, sem prorrogação.",
+   "90 dias, se o indiciado estiver preso, e 60 dias, se estiver solto.",
+   "10 dias, se o indiciado estiver preso em flagrante, e 30 dias, se estiver solto."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 3,
+  "e": "O art. 10 do CPP fixa 10 dias para o indiciado preso e 30 dias para o indiciado solto, admitida prorrogação pelo juiz no segundo caso.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "Assinale a alternativa correta sobre o prazo para conclusão do inquérito policial, nos termos do art. 10 do CPP:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Não, pois o arquivamento cabe ao Ministério Público, com controle judicial.",
+   "Não, pois somente a vítima pode pedir o arquivamento.",
+   "Sim, pois o delegado é quem preside o inquérito.",
+   "Sim, desde que comunique o Ministério Público."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 0,
+  "e": "O art. 17 do CPP veda à autoridade policial mandar arquivar autos de inquérito; o arquivamento é promovido pelo MP, nos termos do art. 28 do CPP.",
+  "edital": "PMBA Soldado 2019",
+  "orgao": "PMBA",
+  "q": "O delegado de polícia pode determinar o arquivamento do inquérito policial quando entender que não há crime?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Somente se o crime for hediondo.",
+   "Tiver notícia de outras provas, podendo desarquivar o inquérito.",
+   "Nunca, pois o arquivamento faz coisa julgada material.",
+   "Somente com autorização do indiciado."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 1,
+  "e": "O art. 18 do CPP permite novas pesquisas se houver notícia de outras provas, pois o arquivamento por falta de provas não faz coisa julgada material.",
+  "edital": "PMSC Soldado 2026",
+  "orgao": "PMSC",
+  "q": "Arquivado o inquérito policial por falta de provas, a autoridade policial poderá proceder a novas pesquisas se:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O sigilo impede até mesmo o Ministério Público de acompanhar a investigação.",
+   "O inquérito é público e qualquer pessoa pode consultá-lo livremente.",
+   "A autoridade policial deve assegurar o sigilo necessário à elucidação do fato, sem prejuízo do acesso do advogado aos elementos já documentados.",
+   "O advogado nunca pode ter acesso aos autos do inquérito."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 2,
+  "e": "O art. 20 do CPP impõe o sigilo necessário à elucidação do fato, mas a Súmula Vinculante 14 garante ao defensor acesso aos elementos de prova já documentados.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "Sobre o sigilo do inquérito policial, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Sim, mas apenas por meio do Ministério Público.",
+   "Não, o indiciado não tem nenhum direito durante a investigação.",
+   "Sim, e o delegado é obrigado a realizar todas as diligências requeridas.",
+   "Sim, mas a realização fica a juízo da autoridade policial, que pode indeferir de forma fundamentada."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 3,
+  "e": "O art. 14 do CPP permite ao ofendido e ao indiciado requerer diligências, cuja realização fica a juízo da autoridade policial, que deve indeferir fundamentadamente.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "O indiciado pode requerer diligências durante o inquérito policial?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Dirigir-se ao local, providenciando para que não se alterem o estado e a conservação das coisas.",
+   "Aguardar a decisão do juiz antes de qualquer diligência.",
+   "Encaminhar o caso diretamente ao júri.",
+   "Julgar o autor do fato e aplicar a pena."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 0,
+  "e": "O art. 6º, I, do CPP determina que a autoridade policial se dirija ao local e providencie para que não se alterem o estado e a conservação das coisas.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "Ao tomar conhecimento de um crime, a autoridade policial, nos termos do art. 6º do CPP, deve, entre outras providências:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Peça indispensável para o oferecimento da denúncia, sem a qual a ação penal não pode ser proposta.",
+   "Peça dispensável, pois o Ministério Público pode oferecer denúncia com base em outros elementos de convicção.",
+   "Um processo judicial, com contraditório pleno.",
+   "Uma fase processual presidida pelo juiz."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 1,
+  "e": "O inquérito é dispensável: o MP pode denunciar com base em peças de informação, pois o inquérito é procedimento administrativo pré-processual e inquisitivo.",
+  "edital": "PRF 2021",
+  "orgao": "PRF",
+  "q": "O inquérito policial é considerado:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Confessa um crime cometido há meses.",
+   "É encontrado dias depois com objetos do crime, sem perseguição.",
+   "Está cometendo a infração penal ou acaba de cometê-la.",
+   "É apenas suspeito de ter cometido um crime no passado."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 2,
+  "e": "O art. 302, I e II, do CPP considera em flagrante quem está cometendo a infração ou acaba de cometê-la.",
+  "edital": "PMERJ CFO 2024",
+  "orgao": "PMERJ",
+  "q": "Considera-se em flagrante delito, nos termos do art. 302 do CPP, quem:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Flagrante presumido, pois ele foi encontrado com o produto do roubo.",
+   "Prisão preventiva, e não flagrante.",
+   "Flagrante próprio.",
+   "Flagrante impróprio, pois houve perseguição logo após o crime."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 3,
+  "e": "O art. 302, III, do CPP define o flagrante impróprio: o agente é perseguido logo após o crime e alcançado em situação que faça presumir ser ele o autor.",
+  "edital": "PMESP Soldado 2023",
+  "orgao": "PMESP",
+  "q": "João é perseguido logo após cometer um roubo e capturado minutos depois, ainda na fuga. Essa situação caracteriza:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Flagrante presumido (ou ficto), previsto no art. 302, IV, do CPP.",
+   "Crime impossível, pois não houve perseguição.",
+   "Flagrante próprio.",
+   "Flagrante impróprio."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 0,
+  "e": "O art. 302, IV, do CPP prevê o flagrante presumido: o agente é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele o autor.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "Pedro é encontrado, logo depois de um furto, com os objetos subtraídos, sem que tenha havido perseguição. Trata-se de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Não, somente policiais podem efetuar a prisão em flagrante.",
+   "Sim, qualquer pessoa do povo pode, e as autoridades policiais devem prender quem estiver em flagrante.",
+   "Sim, mas apenas com mandado judicial.",
+   "Não, pois o flagrante só pode ser decretado pelo juiz."
+  ],
+  "ano": 2023,
+  "banca": "IBFC",
+  "c": 1,
+  "e": "O art. 301 do CPP permite que qualquer do povo prenda quem esteja em flagrante delito, e impõe às autoridades policiais o dever de fazê-lo.",
+  "edital": "PMPB Soldado 2023",
+  "orgao": "PMPB",
+  "q": "Qualquer pessoa do povo pode prender quem se encontra em flagrante delito?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "10 dias, contadas da prisão.",
+   "48 horas, contadas da lavratura.",
+   "24 horas, contadas da prisão, com comunicação imediata ao juiz, ao MP e à família do preso.",
+   "5 dias, contadas da prisão."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 2,
+  "e": "O art. 306 do CPP determina que a prisão seja comunicada imediatamente ao juiz, ao MP e à família, e que o auto seja encaminhado ao juiz em até 24 horas.",
+  "edital": "PF Agente 2021",
+  "orgao": "PF",
+  "q": "Lavrada a prisão em flagrante, o auto deve ser encaminhado ao juiz competente no prazo de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Determinar o arquivamento imediato do inquérito.",
+   "Remeter os autos ao júri.",
+   "Condenar o preso, se houver confissão.",
+   "Relaxar a prisão se for ilegal, convertê-la em preventiva se presentes os requisitos, ou conceder liberdade provisória."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 3,
+  "e": "O art. 310 do CPP impõe ao juiz, em 24 horas, relaxar a prisão ilegal, convertê-la em preventiva quando cabível ou conceder liberdade provisória.",
+  "edital": "PMPE Soldado 2026",
+  "orgao": "PMPE",
+  "q": "Ao receber o auto de prisão em flagrante, o juiz deverá, nos termos do art. 310 do CPP:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Sim, nos casos de infração cuja pena privativa de liberdade máxima não seja superior a 4 anos.",
+   "Sim, em qualquer crime, inclusive hediondo.",
+   "Não, a fiança foi extinta no Brasil.",
+   "Não, a fiança somente pode ser concedida pelo juiz."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 0,
+  "e": "O art. 322 do CPP autoriza a autoridade policial a conceder fiança nas infrações com pena máxima não superior a 4 anos; nos demais casos, só o juiz.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "A autoridade policial pode conceder fiança nos casos de prisão em flagrante?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Furto simples e lesão corporal leve.",
+   "Racismo, tortura, tráfico de drogas, terrorismo e crimes hediondos.",
+   "Desacato e desobediência.",
+   "Contravenções penais em geral."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 1,
+  "e": "O art. 323 do CPP veda a fiança nos crimes de racismo, tortura, tráfico ilícito de entorpecentes, terrorismo e crimes hediondos, entre outros.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "Não será concedida fiança, nos termos do art. 323 do CPP, nos crimes de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Autorização do Ministério Público antes da prisão.",
+   "Apenas da vontade do policial que efetua a prisão.",
+   "Representação do ofendido, mas a prisão em flagrante pode ocorrer antes dela, devendo a autoridade aguardar o prazo para a representação.",
+   "Mandado judicial prévio, sem exceção."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 2,
+  "e": "A prisão em flagrante pode ser efetuada, mas a lavratura do auto e o prosseguimento dependem da representação; sem ela no prazo, o preso deve ser solto.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "A prisão em flagrante por crime de ação penal pública condicionada à representação depende de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Realizada apenas por policiais militares.",
+   "Precedida de mandado de prisão.",
+   "Iniciada dias após o crime, sem limite de tempo.",
+   "Iniciada logo após o crime, de forma ininterrupta, até a captura do agente."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 3,
+  "e": "A perseguição deve começar logo após o crime e ser ininterrupta; se houver interrupção relevante, não se configura o flagrante impróprio.",
+  "edital": "PMERJ Soldado 2024",
+  "orgao": "PMERJ",
+  "q": "A perseguição, para fins de flagrante impróprio (art. 302, III, do CPP), deve ser:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+   "Apenas da ordem pública, em qualquer caso.",
+   "Somente para crimes hediondos.",
+   "Apenas quando o réu for reincidente."
+  ],
+  "ano": 2025,
+  "banca": "Cebraspe",
+  "c": 0,
+  "e": "O art. 312 do CPP autoriza a preventiva para garantia da ordem pública, da ordem econômica, por conveniência da instrução criminal ou para assegurar a aplicação da lei penal.",
+  "edital": "PMDF CFO 2025",
+  "orgao": "PMDF",
+  "q": "A prisão preventiva, nos termos do art. 312 do CPP, pode ser decretada como garantia:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Confissão do acusado.",
+   "Prova da existência do crime e indício suficiente de autoria.",
+   "Sentença condenatória transitada em julgado.",
+   "Apenas a gravidade abstrata do delito."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 1,
+  "e": "O art. 312 do CPP exige prova da existência do crime e indício suficiente de autoria, além do periculum libertatis (risco gerado pela liberdade do agente).",
+  "edital": "PCSP 2023",
+  "orgao": "PCSP",
+  "q": "Além dos fundamentos do art. 312, a prisão preventiva exige, nos termos do caput do mesmo artigo:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "12 anos.",
+   "2 anos.",
+   "4 anos, nos termos do art. 313, I, do CPP.",
+   "8 anos."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 2,
+  "e": "O art. 313, I, do CPP admite a preventiva nos crimes dolosos com pena máxima superior a 4 anos, ressalvadas as outras hipóteses do mesmo artigo.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "A prisão preventiva pode ser decretada nos crimes dolosos punidos com pena privativa de liberdade máxima superior a:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Sim, mas apenas durante o inquérito policial.",
+   "Sim, mas apenas após a sentença.",
+   "Sim, em qualquer fase da investigação ou do processo.",
+   "Não, somente mediante requerimento do Ministério Público, representação da autoridade policial ou do querelante, conforme o art. 311 do CPP."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 3,
+  "e": "Após a Lei 13.964/2019, o art. 311 do CPP veda a decretação de ofício; a preventiva depende de requerimento do MP, representação do delegado ou do querelante.",
+  "edital": "PMBA Soldado 2019",
+  "orgao": "PMBA",
+  "q": "A prisão preventiva pode ser decretada de ofício pelo juiz?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Fundamentada, com base em fatos concretos, sob pena de nulidade.",
+   "Proferida apenas oralmente, sem registro.",
+   "Fundamentada apenas na gravidade abstrata do crime.",
+   "Sucinta, sem necessidade de fundamentação."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 0,
+  "e": "Os arts. 312, § 2º, e 315 do CPP exigem decisão fundamentada, com fatos concretos que demonstrem o risco; a gravidade abstrata, sozinha, não basta.",
+  "edital": "PMSC Soldado 2026",
+  "orgao": "PMSC",
+  "q": "A decisão que decreta a prisão preventiva deve ser:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A cada 60 dias.",
+   "A cada 90 dias, com decisão fundamentada.",
+   "A cada 180 dias.",
+   "A cada 30 dias."
+  ],
+  "ano": 2020,
+  "banca": "Cebraspe",
+  "c": 1,
+  "e": "O art. 316, parágrafo único, do CPP exige a revisão da necessidade da prisão preventiva a cada 90 dias, mediante decisão fundamentada.",
+  "edital": "PCDF Agente 2020",
+  "orgao": "PCDF",
+  "q": "A necessidade da prisão preventiva deve ser reexaminada pelo juiz:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Não, pois o réu primário nunca pode ser preso preventivamente.",
+   "Sim, mas apenas em crimes hediondos.",
+   "Sim, se estiverem presentes os requisitos da preventiva e houver risco à ordem pública.",
+   "Não, a preventiva exige prisão anterior em flagrante."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 2,
+  "e": "A preventiva pode ser decretada em qualquer fase da investigação ou do processo, desde que presentes prova do crime, indício de autoria e um dos fundamentos do art. 312.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "A prisão preventiva pode ser decretada mesmo sem que o agente tenha sido preso em flagrante?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Quando o réu for primário.",
+   "Quando o crime for culposo.",
+   "Quando o réu tiver residência fixa.",
+   "Quando houver prova de que o agente praticou o fato em legítima defesa, estado de necessidade ou outra excludente de ilicitude."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 3,
+  "e": "O art. 314 do CPP veda a prisão preventiva quando houver prova da existência de causa de exclusão da ilicitude.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "A prisão preventiva não será decretada quando:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A prisão preventiva pode ser revogada a qualquer tempo pelo juiz, se não subsistirem os motivos que a justificaram.",
+   "A prisão preventiva é irrevogável.",
+   "A preventiva só pode ser revogada pelo tribunal.",
+   "A preventiva só pode ser revogada após a sentença."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 0,
+  "e": "O art. 316 do CPP permite ao juiz revogar a prisão preventiva se, no correr do processo, verificar a falta de motivo para que subsista.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "Sobre a revogação da prisão preventiva, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Apenas crimes de menor potencial ofensivo.",
+   "Violência doméstica e familiar contra a mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência.",
+   "Apenas crimes contra a Administração Pública.",
+   "Apenas crimes culposos."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 1,
+  "e": "O art. 313, III, do CPP admite a preventiva se o crime envolver violência doméstica e familiar contra mulher, criança, adolescente, idoso, enfermo ou pessoa com deficiência.",
+  "edital": "PMERJ Soldado 2024",
+  "orgao": "PMERJ",
+  "q": "A prisão preventiva também pode ser decretada quando o crime envolver:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "60 dias, sem prorrogação.",
+   "30 dias, prorrogáveis por igual período, em caso de extrema e comprovada necessidade.",
+   "5 dias, prorrogáveis por igual período, em caso de extrema e comprovada necessidade.",
+   "10 dias, sem prorrogação."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 2,
+  "e": "A Lei 7.960/1989, art. 2º, fixa o prazo de 5 dias, prorrogável por igual período em caso de extrema e comprovada necessidade.",
+  "edital": "PRF 2021",
+  "orgao": "PRF",
+  "q": "O prazo da prisão temporária, nos termos da Lei 7.960/1989, é de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Somente em crimes culposos.",
+   "Somente em contravenções penais.",
+   "Em qualquer crime, a critério do delegado.",
+   "Somente nos crimes previstos no rol do art. 1º, III, da Lei 7.960/1989, como homicídio doloso, sequestro, roubo, extorsão e tráfico de drogas."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 3,
+  "e": "A prisão temporária só cabe nos crimes do rol taxativo do art. 1º, III, da Lei 7.960/1989, além dos requisitos dos incisos I e II do mesmo artigo.",
+  "edital": "PMESP Soldado 2023",
+  "orgao": "PMESP",
+  "q": "A prisão temporária pode ser decretada:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Quando for imprescindível para as investigações do inquérito policial.",
+   "Quando o juiz entender conveniente, sem outros requisitos.",
+   "Quando o réu for primário.",
+   "Quando o crime for de menor potencial ofensivo."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 0,
+  "e": "O art. 1º, I, da Lei 7.960/1989 exige que a prisão temporária seja imprescindível para as investigações do inquérito policial.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "Um dos requisitos da prisão temporária é que ela seja:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Não, somente o ofendido pode requerê-la.",
+   "Sim, pois a temporária é decretada pelo juiz a requerimento do MP ou por representação do delegado, nunca de ofício.",
+   "Não, o juiz pode decretá-la de ofício.",
+   "Sim, mas apenas o delegado pode requerê-la."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 1,
+  "e": "O art. 2º da Lei 7.960/1989 veda a decretação de ofício: a temporária depende de representação da autoridade policial ou requerimento do Ministério Público.",
+  "edital": "PMBA Soldado 2019",
+  "orgao": "PMBA",
+  "q": "A prisão temporária pode ser decretada de ofício pelo juiz?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "90 dias, sem prorrogação.",
+   "5 dias, sem prorrogação.",
+   "30 dias, prorrogáveis por igual período, em caso de extrema e comprovada necessidade.",
+   "15 dias, prorrogáveis por igual período."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 2,
+  "e": "A Lei 7.960/1989, art. 2º, § 4º, prevê 30 dias, prorrogáveis por igual período, quando se tratar de crime hediondo ou equiparado.",
+  "edital": "PMPE Soldado 2026",
+  "orgao": "PMPE",
+  "q": "Tratando-se de crime hediondo, o prazo da prisão temporária é de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O preso temporário não tem direito a advogado.",
+   "O preso temporário pode ser mantido incomunicável por 30 dias.",
+   "O preso temporário deve ser mantido junto com os demais presos.",
+   "O preso temporário deve ser mantido separado dos demais detentos, sempre que possível."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 3,
+  "e": "A Lei 7.960/1989, art. 3º, determina que o preso temporário seja mantido, sempre que possível, em local separado dos demais detentos.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "Sobre o cumprimento da prisão temporária, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Decorrido o prazo, o preso deve ser posto imediatamente em liberdade, salvo se decretada a prisão preventiva.",
+   "O prazo é prorrogado automaticamente por mais 30 dias.",
+   "O preso permanece detido até o fim do inquérito.",
+   "O delegado pode prorrogar o prazo por conta própria."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 0,
+  "e": "Findo o prazo da temporária sem nova decretação, o preso deve ser libertado imediatamente; a prorrogação depende de decisão judicial fundamentada.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "Esgotado o prazo da prisão temporária, sem que tenha sido decretada a prisão preventiva, o que deve ocorrer?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Quando o indiciado tiver bons antecedentes.",
+   "Quando o indiciado não tiver residência fixa ou não fornecer elementos para esclarecer sua identidade.",
+   "Quando o indiciado for primário.",
+   "Quando o crime for culposo."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 1,
+  "e": "O art. 1º, II, da Lei 7.960/1989 admite a temporária quando o indiciado não tiver residência fixa ou não fornecer elementos necessários ao esclarecimento de sua identidade.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "A prisão temporária também pode ser decretada quando:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Para crimes de trânsito.",
+   "Para contravenções penais.",
+   "Apenas para os crimes do rol da Lei 7.960/1989, como homicídio doloso e roubo.",
+   "Para qualquer delito, a critério do juiz."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 2,
+  "e": "A temporária exige crime do rol do art. 1º, III, da Lei 7.960/1989; fora desse rol, ela é incabível.",
+  "edital": "PMERJ CFO 2024",
+  "orgao": "PMERJ",
+  "q": "A prisão temporária é cabível:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Apenas na prisão temporária.",
+   "Apenas na prisão preventiva.",
+   "Apenas na prisão em flagrante.",
+   "A prisão temporária é uma prisão cautelar, de natureza processual, decretada pelo juiz durante a investigação."
+  ],
+  "ano": 2025,
+  "banca": "Cebraspe",
+  "c": 3,
+  "e": "A prisão temporária é medida cautelar decretada pelo juiz, por prazo certo, durante a investigação, para garantir a eficácia do inquérito policial.",
+  "edital": "PMDF CFO 2025",
+  "orgao": "PMDF",
+  "q": "A prisão temporária é uma medida:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "As provas ilícitas são inadmissíveis e devem ser desentranhadas do processo.",
+   "Provas ilícitas só são inadmissíveis em crimes hediondos.",
+   "O juiz pode usar provas ilícitas para condenar, mas não para absolver.",
+   "Provas ilícitas são admissíveis, desde que obtidas de boa-fé."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 0,
+  "e": "O art. 157 do CPP e o art. 5º, LVI, da Constituição determinam que as provas obtidas por meios ilícitos são inadmissíveis e devem ser desentranhadas.",
+  "edital": "PF Agente 2021",
+  "orgao": "PF",
+  "q": "Sobre as provas ilícitas, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O ofendido, sempre.",
+   "A acusação, que deve provar a materialidade e a autoria do crime.",
+   "A defesa, em qualquer hipótese.",
+   "O juiz, que deve investigar de ofício."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 1,
+  "e": "O art. 156 do CPP atribui à acusação o ônus de provar a materialidade e a autoria, sem prejuízo do poder do juiz de determinar diligências.",
+  "edital": "PCSP 2022",
+  "orgao": "PCSP",
+  "q": "A quem cabe o ônus da prova no processo penal?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O juiz só pode considerar a confissão do réu.",
+   "O juiz pode fundamentar a condenação exclusivamente em elementos colhidos no inquérito policial.",
+   "O juiz formará sua convicção pela livre apreciação da prova produzida em contraditório judicial, não podendo fundamentar sua decisão exclusivamente nos elementos do inquérito.",
+   "O juiz está vinculado à prova pericial."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 2,
+  "e": "O art. 155 do CPP veda a condenação fundamentada exclusivamente em elementos informativos colhidos na investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "Sobre a livre apreciação da prova, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "É dispensável em qualquer crime.",
+   "Pode ser suprido pela confissão, em qualquer hipótese.",
+   "Só é necessário em crimes contra a vida.",
+   "É indispensável nos crimes que deixam vestígios, não podendo ser suprido pela confissão do acusado."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 3,
+  "e": "O art. 158 do CPP exige o exame de corpo de delito, direto ou indireto, nos crimes que deixam vestígios, e ele não pode ser suprido pela confissão.",
+  "edital": "PMBA Soldado 2019",
+  "orgao": "PMBA",
+  "q": "O exame de corpo de delito, nos crimes não transeuntes:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "É o conjunto de procedimentos para manter e documentar a história cronológica do vestígio, garantindo sua idoneidade.",
+   "É o prazo para a realização da perícia.",
+   "É a cadeia de comando da polícia judiciária.",
+   "É o procedimento de arquivamento do inquérito."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 0,
+  "e": "O art. 158-A do CPP define a cadeia de custódia como o conjunto de procedimentos para manter e documentar a história cronológica do vestígio coletado.",
+  "edital": "PMSC Soldado 2026",
+  "orgao": "PMSC",
+  "q": "A cadeia de custódia, prevista no art. 158-A do CPP, é:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O acusado é obrigado a responder a todas as perguntas.",
+   "O acusado tem o direito de permanecer em silêncio, sem que isso possa ser interpretado em seu prejuízo.",
+   "O silêncio do acusado é prova de sua culpa.",
+   "O interrogatório só pode ser feito na presença do Ministério Público."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 1,
+  "e": "O art. 186 do CPP e o art. 5º, LXIII, da Constituição garantem o direito ao silêncio, que não pode ser interpretado em prejuízo do acusado.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "Durante o interrogatório, o acusado:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A confissão só vale se feita na delegacia.",
+   "A confissão é prova absoluta e irretratável.",
+   "A confissão tem valor relativo e pode ser retratada, devendo ser confrontada com as demais provas.",
+   "A confissão dispensa qualquer outra prova."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 2,
+  "e": "O art. 197 do CPP estabelece que a confissão tem valor relativo, devendo ser confrontada com as demais provas; ela é retratável.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "Sobre a confissão no processo penal, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O ofendido não pode ser ouvido.",
+   "A testemunha pode mentir livremente.",
+   "Apenas as pessoas maiores de 18 anos podem depor.",
+   "Os parentes do acusado, como cônjuge e ascendentes, não são obrigados a depor."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 3,
+  "e": "O art. 206 do CPP dispensa do dever de depor o ascendente, descendente, cônjuge, irmão e afins do acusado, salvo quando não for possível obter a prova de outro modo.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "Sobre a prova testemunhal, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A busca domiciliar, salvo flagrante delito, desastre ou para prestar socorro, depende de mandado judicial e, durante o dia, pode ser realizada com ordem judicial.",
+   "A busca pessoal nunca depende de mandado.",
+   "A busca domiciliar pode ser feita à noite com autorização do delegado.",
+   "A busca domiciliar pode ser realizada a qualquer hora, sem mandado."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 0,
+  "e": "O art. 5º, XI, da Constituição e o art. 240 do CPP exigem mandado judicial para busca domiciliar, salvo flagrante, desastre ou socorro; à noite, só com consentimento do morador.",
+  "edital": "PMERJ Soldado 2024",
+  "orgao": "PMERJ",
+  "q": "Sobre a busca e apreensão domiciliar, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A busca pessoal é proibida em qualquer hipótese.",
+   "A busca pessoal independe de mandado quando houver fundada suspeita de que a pessoa oculta arma proibida ou objetos que constituam corpo de delito.",
+   "A busca pessoal sempre exige mandado judicial.",
+   "A busca pessoal só pode ser feita por juiz."
+  ],
+  "ano": 2025,
+  "banca": "Cebraspe",
+  "c": 1,
+  "e": "O art. 244 do CPP dispensa o mandado na busca pessoal quando houver fundada suspeita de ocultação de arma proibida ou de objetos que constituam corpo de delito.",
+  "edital": "PMDF CFO 2025",
+  "orgao": "PMDF",
+  "q": "A busca pessoal, nos termos do art. 244 do CPP:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Pública, mas que depende de requisição do juiz.",
+   "Pública condicionada à representação do ofendido.",
+   "Pública incondicionada, promovida pelo Ministério Público.",
+   "Privada, promovida exclusivamente pela vítima."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 2,
+  "e": "O art. 24 do CPP e o art. 100 do CP estabelecem que a ação penal é pública incondicionada, salvo quando a lei declarar expressamente que é de iniciativa privada.",
+  "edital": "PCDF Agente 2020",
+  "orgao": "PCDF",
+  "q": "A regra geral no processo penal brasileiro é que a ação penal seja:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "30 dias, contados do conhecimento do fato.",
+   "1 ano, contados da data do crime.",
+   "90 dias, contados do arquivamento.",
+   "6 meses, contados do dia em que se esgotar o prazo para oferecimento da denúncia."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 3,
+  "e": "O art. 38 do CPP fixa em 6 meses o prazo para o ofendido oferecer queixa na ação privada, contados do dia em que vier a saber quem é o autor do crime.",
+  "edital": "PCSP 2023",
+  "orgao": "PCSP",
+  "q": "Na ação penal de iniciativa privada, o prazo decadencial para o oferecimento da queixa-crime é de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A denúncia deve conter a exposição do fato criminoso, a qualificação do acusado e a classificação do crime, entre outros requisitos do art. 41 do CPP.",
+   "A denúncia pode ser genérica, sem descrever o fato.",
+   "A denúncia não precisa indicar testemunhas.",
+   "A denúncia pode ser oferecida por qualquer pessoa."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 0,
+  "e": "O art. 41 do CPP exige que a denúncia exponha o fato criminoso com suas circunstâncias, qualifique o acusado e classifique o crime.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "Sobre os requisitos da denúncia, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A ação privada subsidiária depende de autorização do juiz.",
+   "A ação privada subsidiária da pública pode ser intentada se o MP não oferecer denúncia no prazo legal.",
+   "A ação privada subsidiária só cabe em crimes hediondos.",
+   "O ofendido nunca pode propor ação penal."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 1,
+  "e": "O art. 29 do CPP e o art. 5º, LIX, da Constituição admitem a ação privada subsidiária quando o MP não oferece denúncia no prazo legal.",
+  "edital": "PMBA Soldado 2019",
+  "orgao": "PMBA",
+  "q": "Sobre a ação penal privada subsidiária da pública, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Sim, a representação pode ser retratada a qualquer tempo.",
+   "Não, a representação é irretratável.",
+   "Sim, a representação pode ser retratada até o oferecimento da denúncia.",
+   "Sim, a representação pode ser retratada até a sentença."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 2,
+  "e": "O art. 25 do CPP permite a retratação da representação até o oferecimento da denúncia; depois disso, ela se torna irretratável.",
+  "edital": "PMSC Soldado 2026",
+  "orgao": "PMSC",
+  "q": "A representação do ofendido, nos crimes de ação penal pública condicionada, pode ser retratada?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O prazo é de 1 ano.",
+   "Não há prazo para a representação.",
+   "O prazo é de 30 dias.",
+   "O prazo para a representação é de 6 meses, contados do dia em que o ofendido souber quem é o autor do crime."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 3,
+  "e": "O art. 38 do CPP, aplicável à representação por força do art. 103 do CP, fixa o prazo decadencial de 6 meses a contar do conhecimento da autoria.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "O prazo decadencial para o ofendido oferecer representação é de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O juiz pode rejeitar a denúncia quando o fato narrado não constituir crime, já estiver extinta a punibilidade ou faltar condição para o exercício da ação penal.",
+   "O juiz é obrigado a receber qualquer denúncia.",
+   "O juiz só pode rejeitar a denúncia após a instrução.",
+   "A rejeição da denúncia é irrecorrível."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 0,
+  "e": "O art. 395 do CPP prevê a rejeição da denúncia quando o fato não constituir crime, houver extinção da punibilidade ou faltar pressuposto processual ou condição da ação.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "Sobre a rejeição da denúncia, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O arquivamento é decidido pelo juiz, sem participação do MP.",
+   "O MP ordena o arquivamento, comunicando a vítima e a autoridade policial, com possibilidade de revisão pela instância superior do MP.",
+   "O delegado arquiva o inquérito diretamente.",
+   "O arquivamento depende de autorização da vítima."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 1,
+  "e": "Após a Lei 13.964/2019, o art. 28 do CPP atribui ao MP o arquivamento, com comunicação à vítima e revisão pela instância superior do MP, sem decisão judicial.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "Com a redação dada pela Lei 13.964/2019 ao art. 28 do CPP, o arquivamento do inquérito policial ocorre quando:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A queixa-crime dispensa a descrição do fato.",
+   "A queixa-crime pode ser oferecida por qualquer pessoa.",
+   "A queixa-crime é a peça inicial da ação penal de iniciativa privada, oferecida pelo ofendido ou seu representante legal.",
+   "A queixa-crime é oferecida pelo Ministério Público."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 2,
+  "e": "A queixa-crime é a petição inicial da ação penal privada, devendo observar os requisitos do art. 41 do CPP, conforme o art. 44 do mesmo código.",
+  "edital": "PMERJ Soldado 2024",
+  "orgao": "PMERJ",
+  "q": "Sobre a queixa-crime, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O ofendido não pode participar do processo.",
+   "O ofendido só pode participar como testemunha.",
+   "O assistente de acusação substitui o Ministério Público.",
+   "O ofendido pode intervir como assistente de acusação, atuando ao lado do Ministério Público."
+  ],
+  "ano": 2025,
+  "banca": "Cebraspe",
+  "c": 3,
+  "e": "Os arts. 268 a 273 do CPP permitem ao ofendido, seu representante ou sucessor habilitar-se como assistente de acusação, atuando junto ao MP.",
+  "edital": "PMDF CFO 2025",
+  "orgao": "PMDF",
+  "q": "Na ação penal pública, o ofendido:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Ordinário, quando a pena máxima for igual ou superior a 4 anos; sumário, quando for superior a 2 e inferior a 4 anos; sumaríssimo, para as infrações de menor potencial ofensivo.",
+   "Ordinário para todos os crimes, sem exceção.",
+   "Sumário para crimes hediondos.",
+   "Sumaríssimo para crimes com pena máxima superior a 4 anos."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 0,
+  "e": "O art. 394 do CPP define os procedimentos comum ordinário (pena máxima igual ou superior a 4 anos), sumário (superior a 2 e inferior a 4) e sumaríssimo (JECRIM).",
+  "edital": "PRF 2021",
+  "orgao": "PRF",
+  "q": "O procedimento comum, nos termos do art. 394 do CPP, divide-se em:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A resposta à acusação só pode ser apresentada pelo Ministério Público.",
+   "A resposta à acusação deve ser apresentada em 10 dias, por escrito, podendo o acusado arguir preliminares e arrolar testemunhas.",
+   "A resposta à acusação é oral e apresentada na audiência.",
+   "Não há resposta à acusação no procedimento ordinário."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 1,
+  "e": "O art. 396 do CPP fixa o prazo de 10 dias para a resposta à acusação, na qual o acusado pode arguir preliminares, alegar o que interessar e arrolar testemunhas.",
+  "edital": "PMESP Soldado 2023",
+  "orgao": "PMESP",
+  "q": "Recebida a denúncia, o acusado é citado para apresentar resposta à acusação. O prazo é de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Quando o crime for hediondo.",
+   "Quando houver confissão.",
+   "Quando o fato for manifestamente atípico, houver causa excludente da ilicitude ou da culpabilidade, ou estiver extinta a punibilidade.",
+   "Quando o réu for primário."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 2,
+  "e": "O art. 397 do CPP autoriza a absolvição sumária quando o fato for atípico, houver excludente de ilicitude ou culpabilidade, ou estiver extinta a punibilidade.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "O juiz absolverá sumariamente o acusado quando:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Interrogatório do acusado primeiro, e só depois as testemunhas.",
+   "Apenas o interrogatório do acusado.",
+   "Apenas as testemunhas de acusação.",
+   "Declarações do ofendido, inquirição das testemunhas de acusação e de defesa, esclarecimentos de peritos, acareações e reconhecimento de pessoas e coisas, interrogatório do acusado."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 3,
+  "e": "O art. 400 do CPP fixa a ordem da audiência: ofendido, testemunhas de acusação e defesa, peritos, acareações, reconhecimentos e, por último, o interrogatório.",
+  "edital": "PMBA Soldado 2019",
+  "orgao": "PMBA",
+  "q": "Na audiência de instrução e julgamento do procedimento comum, a ordem dos atos é:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Os crimes dolosos contra a vida, como o homicídio doloso, são julgados pelo Tribunal do Júri.",
+   "Todos os crimes são julgados pelo júri.",
+   "Apenas as contravenções são julgadas pelo júri.",
+   "O júri julga somente crimes de trânsito."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 0,
+  "e": "O art. 5º, XXXVIII, da Constituição e o art. 74 do CPP reservam ao Tribunal do Júri o julgamento dos crimes dolosos contra a vida.",
+  "edital": "PMPE Soldado 2026",
+  "orgao": "PMPE",
+  "q": "Compete ao Tribunal do Júri julgar:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Pronúncia e condenação, apenas.",
+   "Pronúncia, impronúncia, desclassificação e absolvição sumária.",
+   "Condenação e absolvição, apenas.",
+   "Arquivamento e transação penal."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 1,
+  "e": "Na primeira fase do júri (judicium accusationis), o juiz pode pronunciar, impronunciar, desclassificar ou absolver sumariamente o acusado (arts. 413 a 415 do CPP).",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "Na primeira fase do procedimento do júri, o juiz pode proferir as seguintes decisões:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A pronúncia extingue a punibilidade.",
+   "A pronúncia é a decisão que absolve o réu.",
+   "A pronúncia é a decisão que admite a acusação e submete o réu a julgamento pelo júri, quando houver indícios suficientes de autoria e prova da materialidade.",
+   "A pronúncia é a sentença condenatória do júri."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 2,
+  "e": "O art. 413 do CPP define a pronúncia como a decisão que submete o réu ao júri, exigindo prova da materialidade e indícios suficientes de autoria.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "A pronúncia, no procedimento do júri, é a decisão que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O promotor decide a pena.",
+   "A defesa decide os quesitos.",
+   "O juiz, sozinho, decide sobre a condenação.",
+   "Os jurados respondem aos quesitos formulados pelo juiz, decidindo sobre materialidade, autoria e absolvição."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 3,
+  "e": "No julgamento pelo júri, os jurados respondem aos quesitos sobre materialidade, autoria, absolvição e causas de diminuição ou aumento de pena (arts. 482 e 483 do CPP).",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "No julgamento pelo Tribunal do Júri, a decisão sobre a condenação ou absolvição cabe:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A citação é o ato que chama o réu ao processo, e sua falta acarreta nulidade absoluta.",
+   "A citação pode ser feita por telefone, em qualquer caso.",
+   "A citação por edital é a regra.",
+   "A citação do réu é dispensável."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 0,
+  "e": "A citação válida é pressuposto de existência do processo; sua ausência gera nulidade absoluta, e a citação por edital só é admitida quando o réu não é encontrado.",
+  "edital": "PMERJ CFO 2024",
+  "orgao": "PMERJ",
+  "q": "Sobre a citação no processo penal, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Apenas os crimes com pena máxima superior a 4 anos.",
+   "As infrações penais de menor potencial ofensivo, assim consideradas as contravenções e os crimes com pena máxima não superior a 2 anos.",
+   "Todos os crimes dolosos contra a vida.",
+   "Apenas os crimes hediondos."
+  ],
+  "ano": 2025,
+  "banca": "Cebraspe",
+  "c": 1,
+  "e": "O art. 61 da Lei 9.099/1995 define como infração de menor potencial ofensivo as contravenções e os crimes com pena máxima não superior a 2 anos.",
+  "edital": "PMDF CFO 2025",
+  "orgao": "PMDF",
+  "q": "O Juizado Especial Criminal é competente para julgar:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A denúncia oral, sem qualquer registro.",
+   "O auto de prisão em flagrante, em todos os casos.",
+   "O termo circunstanciado, que substitui o inquérito policial nas infrações de menor potencial ofensivo.",
+   "O inquérito policial, sempre."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 2,
+  "e": "O art. 69 da Lei 9.099/1995 prevê a lavratura do termo circunstanciado pela autoridade policial, que o encaminha ao Juizado, dispensando o inquérito.",
+  "edital": "PF Agente 2021",
+  "orgao": "PF",
+  "q": "A autoridade policial, ao tomar conhecimento de uma infração de menor potencial ofensivo, deve lavrar:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A transação penal é a condenação do autor do fato.",
+   "A transação penal só cabe em crimes hediondos.",
+   "A transação penal exige confissão do autor do fato.",
+   "A transação penal é a proposta do Ministério Público de aplicação imediata de pena restritiva de direitos ou multa, sem que haja condenação."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 3,
+  "e": "O art. 76 da Lei 9.099/1995 permite ao MP propor a aplicação imediata de pena restritiva de direitos ou multa, sem gerar condenação nem antecedentes.",
+  "edital": "PCSP 2022",
+  "orgao": "PCSP",
+  "q": "A transação penal, prevista no art. 76 da Lei 9.099/1995, consiste em:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Não ter sido condenado por crime, com pena privativa de liberdade, por sentença definitiva.",
+   "Ter bons antecedentes, apenas.",
+   "Ser primário, apenas.",
+   "Não ter praticado contravenção penal."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 0,
+  "e": "O art. 76, § 2º, I, da Lei 9.099/1995 veda a transação penal a quem já tenha sido condenado por crime, com pena privativa de liberdade, por sentença definitiva.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "Um dos requisitos para a concessão da transação penal é:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "1 ano.",
+   "5 anos.",
+   "2 anos.",
+   "10 anos."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 1,
+  "e": "O art. 76, § 2º, III, da Lei 9.099/1995 veda nova transação penal no prazo de 5 anos, contados da concessão da anterior.",
+  "edital": "PMPB Soldado 2023",
+  "orgao": "PMPB",
+  "q": "Quem já se beneficiou da transação penal só poderá obter novo benefício após o decurso de:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A suspensão condicional só cabe em crimes hediondos.",
+   "A suspensão condicional exige condenação prévia.",
+   "A suspensão condicional do processo é a proposta do MP, nos crimes com pena mínima não superior a 1 ano, de suspensão do processo por 2 a 4 anos, mediante condições.",
+   "A suspensão condicional do processo extingue a pena aplicada."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 2,
+  "e": "O art. 89 da Lei 9.099/1995 prevê a suspensão condicional do processo nos crimes com pena mínima igual ou inferior a 1 ano, por 2 a 4 anos, com condições.",
+  "edital": "PMSC Soldado 2026",
+  "orgao": "PMSC",
+  "q": "A suspensão condicional do processo, prevista no art. 89 da Lei 9.099/1995, é:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A composição dos danos civis nunca extingue a punibilidade.",
+   "A composição dos danos civis só é possível em crimes hediondos.",
+   "A composição dos danos civis é obrigatória.",
+   "A composição dos danos civis, quando homologada, extingue a punibilidade nos crimes de ação penal privada e pública condicionada à representação."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 3,
+  "e": "O art. 74 da Lei 9.099/1995 prevê que a composição dos danos civis, homologada, acarreta a renúncia ao direito de queixa ou de representação e extingue a punibilidade.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "Na audiência preliminar do Juizado Especial Criminal, a composição dos danos civis tem como efeito:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A audiência preliminar, para tentativa de conciliação, transação penal e composição civil dos danos.",
+   "A audiência de instrução, diretamente.",
+   "O julgamento pelo júri.",
+   "A audiência de custódia."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 0,
+  "e": "O art. 72 da Lei 9.099/1995 prevê a audiência preliminar, na qual se busca a conciliação, a composição civil dos danos e a transação penal.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "No Juizado Especial Criminal, a primeira audiência realizada após o recebimento do termo circunstanciado é:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O autor do fato é obrigado a comparecer, sob pena de prisão preventiva automática.",
+   "O não comparecimento do autor do fato à audiência preliminar acarreta a sua condução coercitiva e a possibilidade de decretação de prisão, conforme o caso.",
+   "O processo é arquivado automaticamente.",
+   "Nada acontece com o autor do fato."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 1,
+  "e": "O art. 69, parágrafo único, da Lei 9.099/1995 prevê que o autor do fato que não comparecer será conduzido coercitivamente, podendo ser preso em flagrante se for o caso.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "O autor do fato que, intimado, não comparece à audiência preliminar do Juizado Especial Criminal:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "No domicílio da vítima, sempre.",
+   "Em qualquer juizado do estado.",
+   "No local onde a infração foi praticada, nos termos do art. 63 da Lei 9.099/1995.",
+   "No domicílio do autor do fato, sempre."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 2,
+  "e": "O art. 63 da Lei 9.099/1995 fixa a competência do Juizado Especial Criminal no lugar onde a infração foi praticada.",
+  "edital": "PMERJ Soldado 2024",
+  "orgao": "PMERJ",
+  "q": "A competência do Juizado Especial Criminal é determinada:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Em até 5 dias após a prisão.",
+   "Em até 10 dias após a prisão.",
+   "Somente após o oferecimento da denúncia.",
+   "Em até 24 horas após a prisão, para que o juiz verifique a legalidade da prisão e a necessidade de sua manutenção."
+  ],
+  "ano": 2025,
+  "banca": "Cebraspe",
+  "c": 3,
+  "e": "A audiência de custódia deve ocorrer em até 24 horas após a prisão em flagrante, para que o juiz analise sua legalidade e a necessidade de medidas cautelares.",
+  "edital": "PMDF CFO 2025",
+  "orgao": "PMDF",
+  "q": "A audiência de custódia deve ser realizada:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Verificar a legalidade da prisão, a integridade física do preso e a necessidade de manutenção da prisão ou de aplicação de medidas cautelares.",
+   "Julgar o mérito da acusação e condenar o preso.",
+   "Ouvir as testemunhas do crime.",
+   "Decidir sobre o arquivamento do inquérito."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 0,
+  "e": "Na audiência de custódia o juiz verifica a legalidade da prisão, a integridade do preso e decide sobre relaxamento, liberdade provisória, cautelares ou conversão em preventiva.",
+  "edital": "PRF 2021",
+  "orgao": "PRF",
+  "q": "A finalidade da audiência de custódia é:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A audiência de custódia é realizada sem a presença do Ministério Público e da defesa.",
+   "A audiência de custódia conta com a participação do Ministério Público e da defesa, garantindo o contraditório.",
+   "A audiência de custódia é realizada apenas pelo delegado.",
+   "A audiência de custódia dispensa a presença do preso."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 1,
+  "e": "A audiência de custódia é realizada com a presença do preso, do Ministério Público e da defesa, assegurando o contraditório sobre a legalidade e a necessidade da prisão.",
+  "edital": "PMESP Soldado 2023",
+  "orgao": "PMESP",
+  "q": "Sobre a audiência de custódia, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O juiz deve condenar o preso.",
+   "O juiz não pode decidir nada na audiência de custódia.",
+   "O juiz pode relaxar a prisão, conceder liberdade provisória, aplicar medidas cautelares diversas da prisão ou converter a prisão em flagrante em preventiva.",
+   "O juiz só pode manter a prisão."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 2,
+  "e": "O art. 310 do CPP autoriza o juiz, após a audiência de custódia, a relaxar a prisão ilegal, conceder liberdade provisória, aplicar cautelares ou converter em preventiva.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "Na audiência de custódia, o juiz pode:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Não, a integridade do preso não é verificada na audiência.",
+   "Sim, mas apenas se o preso pedir expressamente.",
+   "Não, essa apuração cabe somente ao delegado.",
+   "Sim, o juiz deve apurar eventual indício de tortura ou maus-tratos e adotar as providências cabíveis."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 3,
+  "e": "Na audiência de custódia o juiz deve verificar a integridade física e psíquica do preso e, havendo indício de tortura ou maus-tratos, encaminhar o caso para apuração.",
+  "edital": "PMBA Soldado 2019",
+  "orgao": "PMBA",
+  "q": "Durante a audiência de custódia, o juiz deve verificar se houve tortura ou maus-tratos contra o preso?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Na audiência de custódia não se discute o mérito da acusação; o foco é a legalidade e a necessidade da prisão.",
+   "Na audiência de custódia o preso é obrigado a confessar.",
+   "Na audiência de custódia são ouvidas todas as testemunhas.",
+   "A audiência de custódia substitui o interrogatório do acusado sobre o mérito da acusação."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 0,
+  "e": "A audiência de custódia não é juízo de mérito: nela não se produz prova sobre o crime, apenas se avalia a legalidade e a necessidade da prisão.",
+  "edital": "PMPE Soldado 2026",
+  "orgao": "PMPE",
+  "q": "Sobre o conteúdo da audiência de custódia, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Não, a audiência de custódia só pode ser presencial.",
+   "Sim, a audiência de custódia pode ser realizada por videoconferência, quando houver justificativa e impossibilidade de apresentação pessoal.",
+   "Não, a videoconferência é proibida em qualquer hipótese.",
+   "Sim, mas apenas se o preso concordar."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 1,
+  "e": "A legislação admite a realização da audiência de custódia por videoconferência em situações excepcionais, quando a apresentação pessoal for inviável, preservadas as garantias do preso.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "A audiência de custódia pode ser realizada por videoconferência?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A audiência de custódia é obrigatória apenas para crimes hediondos.",
+   "A audiência de custódia é prevista apenas para a prisão temporária.",
+   "A audiência de custódia é realizada após a prisão em flagrante, mas também pode ocorrer em outras prisões cautelares, a critério do juízo.",
+   "A audiência de custódia não se aplica à prisão preventiva."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 2,
+  "e": "A audiência de custódia é obrigatória após a prisão em flagrante e pode ser realizada também quando da decretação de outras prisões cautelares, conforme a regulamentação do CNJ.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "A audiência de custódia aplica-se:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O preso não pode falar com o advogado antes da audiência.",
+   "O advogado só pode atuar após a audiência.",
+   "O preso não tem direito a advogado na audiência de custódia.",
+   "O preso tem direito à entrevista prévia e reservada com seu advogado antes da audiência de custódia."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 3,
+  "e": "O preso tem direito à assistência de advogado e à entrevista prévia e reservada com seu defensor antes da audiência de custódia, garantindo a ampla defesa.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "Antes da audiência de custódia, o preso:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O juiz deve relaxar a prisão imediatamente, pois a prisão é ilegal.",
+   "O juiz deve manter a prisão, pois o prazo é apenas orientativo.",
+   "O juiz deve converter a prisão em preventiva automaticamente.",
+   "O juiz deve aguardar o oferecimento da denúncia."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 0,
+  "e": "Se a prisão em flagrante for ilegal, o juiz deve relaxá-la, nos termos do art. 310, I, do CPP, independentemente do prazo da audiência.",
+  "edital": "PMERJ CFO 2024",
+  "orgao": "PMERJ",
+  "q": "Na audiência de custódia, constatando que a prisão em flagrante foi ilegal, o juiz deve:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Somente a monitoração eletrônica.",
+   "Comparecimento periódico em juízo, proibição de acesso a determinados lugares, proibição de contato com determinadas pessoas e monitoração eletrônica.",
+   "Prisão preventiva e prisão temporária, apenas.",
+   "Fiança e prisão domiciliar, apenas."
+  ],
+  "ano": 2025,
+  "banca": "Cebraspe",
+  "c": 1,
+  "e": "O art. 319 do CPP lista as medidas cautelares diversas da prisão, como comparecimento periódico, proibição de acesso a lugares e de contato, e monitoração eletrônica.",
+  "edital": "PMDF CFO 2025",
+  "orgao": "PMDF",
+  "q": "São exemplos de medidas cautelares diversas da prisão, previstas no art. 319 do CPP:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "As medidas cautelares são mais gravosas que a prisão preventiva.",
+   "As medidas cautelares só podem ser aplicadas após a sentença.",
+   "As medidas cautelares devem ser adequadas à gravidade do crime e às circunstâncias do fato, observando a necessidade e a proporcionalidade.",
+   "As medidas cautelares podem ser aplicadas em qualquer caso, sem fundamentação."
+  ],
+  "ano": 2021,
+  "banca": "Cebraspe",
+  "c": 2,
+  "e": "O art. 282 do CPP exige que as medidas cautelares observem a necessidade e a adequação, com fundamentação, sendo a prisão a última medida (ultima ratio).",
+  "edital": "PF Agente 2021",
+  "orgao": "PF",
+  "q": "Sobre as medidas cautelares diversas da prisão, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A prisão domiciliar nunca pode substituir a preventiva.",
+   "A prisão domiciliar só cabe para réus primários.",
+   "A prisão domiciliar só cabe em crimes culposos.",
+   "A prisão domiciliar pode substituir a prisão preventiva para a gestante, a mãe de filho de até 12 anos, o maior de 80 anos e a pessoa com doença grave, entre outros casos do art. 318 do CPP."
+  ],
+  "ano": 2023,
+  "banca": "Vunesp",
+  "c": 3,
+  "e": "O art. 318 do CPP permite ao juiz substituir a preventiva pela domiciliar nos casos nele previstos, como gestante, mãe de filho até 12 anos, maior de 80 anos e doente grave.",
+  "edital": "PCSP 2023",
+  "orgao": "PCSP",
+  "q": "A prisão domiciliar, prevista nos arts. 317 e 318 do CPP, pode substituir a prisão preventiva quando o agente for, por exemplo:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A fiança é uma medida cautelar que pode ser aplicada isolada ou cumulativamente com outras medidas, para assegurar o comparecimento do acusado aos atos do processo.",
+   "A fiança é uma pena.",
+   "A fiança só pode ser aplicada pelo delegado.",
+   "A fiança é proibida em qualquer hipótese."
+  ],
+  "ano": 2022,
+  "banca": "FCC",
+  "c": 0,
+  "e": "A fiança, prevista nos arts. 319, VIII, e 325 a 350 do CPP, é medida cautelar que visa assegurar o comparecimento do acusado e pode ser cumulada com outras cautelares.",
+  "edital": "PMBA Soldado 2022",
+  "orgao": "PMBA",
+  "q": "Sobre a fiança como medida cautelar, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "O recolhimento domiciliar é vedado para réus primários.",
+   "O recolhimento domiciliar no período noturno e nos dias de folga é uma das medidas cautelares previstas no art. 319 do CPP.",
+   "O recolhimento domiciliar noturno é uma pena, e não uma cautelar.",
+   "O recolhimento domiciliar só pode ser aplicado após a sentença."
+  ],
+  "ano": 2019,
+  "banca": "IBFC",
+  "c": 1,
+  "e": "O art. 319, V, do CPP prevê o recolhimento domiciliar no período noturno e nos dias de folga como medida cautelar diversa da prisão.",
+  "edital": "PMPB Soldado 2023",
+  "orgao": "PMPB",
+  "q": "O recolhimento domiciliar no período noturno:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A suspensão de função pública é uma pena acessória automática.",
+   "A suspensão de função pública nunca pode ser decretada.",
+   "A suspensão do exercício de função pública ou de atividade de natureza econômica ou financeira é medida cautelar prevista no art. 319, VI, do CPP.",
+   "A suspensão de função pública só pode ser aplicada após a sentença condenatória."
+  ],
+  "ano": 2026,
+  "banca": "AOCP",
+  "c": 2,
+  "e": "O art. 319, VI, do CPP autoriza a suspensão do exercício de função pública ou de atividade econômica ou financeira quando houver justo receio de sua utilização para a prática de infrações penais.",
+  "edital": "PMSC Soldado 2026",
+  "orgao": "PMSC",
+  "q": "A suspensão do exercício de função pública pode ser aplicada como medida cautelar?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A proibição de ausentar-se da comarca é uma pena.",
+   "A proibição de ausentar-se da comarca só pode ser aplicada em crimes hediondos.",
+   "A proibição de ausentar-se da comarca é vedada pela Constituição.",
+   "A proibição de ausentar-se da comarca é medida cautelar prevista no art. 319, IV, do CPP, que pode ser aplicada para assegurar a aplicação da lei penal."
+  ],
+  "ano": 2024,
+  "banca": "IDECAN",
+  "c": 3,
+  "e": "O art. 319, IV, do CPP prevê a proibição de ausentar-se da comarca quando a permanência do acusado for conveniente ou necessária à investigação ou instrução.",
+  "edital": "CBMMG Soldado 2024",
+  "orgao": "CBMMG",
+  "q": "A proibição de ausentar-se da comarca:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "A internação provisória do acusado nas hipóteses de crimes praticados com violência ou grave ameaça, quando os peritos concluírem ser ele inimputável ou semi-imputável e houver risco de reiteração.",
+   "A internação provisória é uma pena.",
+   "A internação provisória só cabe para réus primários.",
+   "A internação provisória é vedada no Brasil."
+  ],
+  "ano": 2013,
+  "banca": "Consulplan",
+  "c": 0,
+  "e": "O art. 319, VII, do CPP prevê a internação provisória quando houver risco de reiteração e os peritos concluírem pela inimputabilidade ou semi-imputabilidade do agente.",
+  "edital": "PMTO Soldado 2013",
+  "orgao": "PMTO",
+  "q": "A internação provisória, prevista no art. 319, VII, do CPP, é cabível quando:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "Não, a cumulação é vedada pela Constituição.",
+   "Sim, o juiz pode aplicar as medidas cautelares de forma cumulada, desde que adequadas e necessárias.",
+   "Não, as medidas cautelares são sempre aplicadas de forma isolada.",
+   "Sim, mas apenas duas medidas podem ser cumuladas."
+  ],
+  "ano": 2025,
+  "banca": "IBADE",
+  "c": 1,
+  "e": "O art. 282, § 1º, do CPP permite a aplicação isolada ou cumulativa das medidas cautelares, observados os critérios de necessidade e adequação.",
+  "edital": "PCES 2025",
+  "orgao": "PCES",
+  "q": "As medidas cautelares diversas da prisão podem ser aplicadas cumulativamente?",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "a": [
+   "As medidas cautelares só podem ser revogadas pelo tribunal.",
+   "As medidas cautelares só podem ser revogadas após a sentença.",
+   "O juiz pode revogar ou substituir as medidas cautelares quando verificar a falta de motivo para que subsistam, ou impor outras mais gravosas se houver necessidade.",
+   "As medidas cautelares são irrevogáveis."
+  ],
+  "ano": 2024,
+  "banca": "FGV",
+  "c": 2,
+  "e": "O art. 282, § 5º, do CPP permite ao juiz revogar a medida cautelar, substituí-la ou impor outra mais gravosa, conforme a necessidade do caso.",
+  "edital": "PMERJ Soldado 2024",
+  "orgao": "PMERJ",
+  "q": "Sobre a revogação e a substituição das medidas cautelares, é correto afirmar que:",
+  "subject": "Direito Processual Penal"
+ },
+ {
+  "subject": "Direito Processual Penal",
+  "banca": "Vunesp",
+  "edital": "PCSP 2022",
+  "ano": 2022,
+  "orgao": "PCSP",
+  "q": "Encerrada a instrução, o juiz pode determinar diligências complementares, a requerimento das partes, antes de abrir prazo para as alegações finais. O prazo para as partes requererem essas diligências, nos termos do art. 402 do CPP, é de:",
+  "a": [
+   "15 dias.",
+   "10 dias.",
+   "2 dias.",
+   "5 dias."
+  ],
+  "c": 3,
+  "e": "O art. 402 do CPP prevê que, encerrada a instrução, as partes podem requerer diligências complementares no prazo de 5 dias, antes das alegações finais."
+ }
+]

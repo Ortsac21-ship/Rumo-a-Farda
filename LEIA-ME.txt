@@ -1,4 +1,4 @@
-RUMO À FARDA — VERSÃO 3.6 (REPOSITÓRIO DE PRODUÇÃO — GITHUB PAGES)
+RUMO À FARDA — VERSÃO 3.7 (REPOSITÓRIO DE PRODUÇÃO — GITHUB PAGES)
 
 Este é o repositório que serve o site publicado em https://ortsac21-ship.github.io/Rumo-a-Farda/.
 
@@ -15,6 +15,9 @@ O QUE ESTÁ IMPLEMENTADO NESTA VERSÃO
 - Personal TAF com cronômetros independentes e histórico local.
 - Confraria em modo local: rascunhos/publicações neste aparelho, preferência de privacidade local e exclusão de publicações.
 - Inteligência de Editais: central filtrável de 17 fontes oficiais para RJ, SP, MG, DF e carreiras federais, organizada por estado e área.
+- Banco de questões com 1.200 questões (12 matérias × 100), cada uma com banca, edital/concurso e ano de referência, usado no treino do módulo de bancas.
+- Central de editais por estado e força (SP, RJ, MG, DF e federais; PM, CBM, PC, PF e PRF) com conteúdo programático e TAF; vagas e salário só aparecem quando verificados.
+- Temas de redação (40) no estilo das provas das bancas, com dica de abordagem e referência, filtráveis por força e estado.
 - Exportação e importação de backup JSON com validação básica.
 
 INTELIGÊNCIA DE EDITAIS — COBERTURA INICIAL
@@ -26,7 +29,7 @@ INTELIGÊNCIA DE EDITAIS — COBERTURA INICIAL
 
 LIMITAÇÕES IMPORTANTES
 - Esta versão NÃO é uma rede social multiusuário. Publicações e preferências da Confraria não são transmitidas a outras pessoas.
-- Autenticação obrigatória: o app só libera o conteúdo após login com conta Supabase (tela de login ao abrir; quem já entrou continua logado neste aparelho). A sincronização entre aparelhos continua manual via botão “Minha conta”: nada é sobrescrito automaticamente. A tabela e as políticas RLS estão em supabase/schema.sql; a execução desse SQL no painel Supabase e o teste de login de ponta a ponta ainda precisam ser confirmados.
+- Autenticação obrigatória: o app só libera o conteúdo após login com conta Firebase (tela de login ao abrir; quem já entrou continua logado neste aparelho). A sincronização entre aparelhos continua manual via botão “Minha conta”: nada é sobrescrito automaticamente. Os dados ficam num documento por usuário na coleção rf_users do Firestore (ver regras em "VERSÃO 3.7 — MIGRAÇÃO PARA FIREBASE" acima); a configuração precisa ser colada em firebase-config.js e o teste de login de ponta a ponta ainda precisa ser confirmado.
 - A seleção de carreira é guardada localmente, mas a central ainda não contém curadoria completa de editais, provas, gabaritos, requisitos, matérias e índices de TAF para todas as instituições brasileiras.
 - Não há previsão automática de editais. Não tratar estimativas como informação oficial.
 - O Personal TAF registra tempos e resultados, mas não prescreve treinamento nem valida índices oficiais.
@@ -38,6 +41,39 @@ PUBLICAÇÃO
 - Este é o repositório de PRODUÇÃO: Rumo-a-Farda (ortsac21-ship).
 - Depois de atualizar o código, o GitHub Pages pode levar alguns instantes para publicar.
 - Para evitar arquivos antigos em cache, feche e reabra o app ou atualize a página. O service worker usa cache versionado.
+
+VERSÃO 3.7 — MIGRAÇÃO PARA FIREBASE
+- Por que migrou: o e-mail de confirmação do Supabase nunca chegava aos usuários (o enviador de e-mail gratuito/compartilhado do Supabase é instável), e sem confirmar o e-mail ninguém passava da tela de login. A conta ficava travada logo no cadastro.
+- O que mudou: a autenticação saiu do Supabase e foi para o Firebase Auth (e-mail/senha com verificação por e-mail + login com Google) e a sincronização saiu da tabela rf_user_data para o Firestore (coleção rf_users, um documento por usuário, identificado pelo uid). O login continua obrigatório, com a mesma tela de bloqueio, o botão "Reenviar e-mail de confirmação" e o botão "Minha conta" para enviar/baixar o progresso manualmente. Os dados locais (localStorage) e o comportamento offline do conteúdo não mudaram.
+- Configuração obrigatória antes do login funcionar: o Lucas precisa criar o projeto em console.firebase.google.com, ativar Authentication > E-mail/senha e Google, criar o Firestore em modo de produção (localização southamerica-east1), registrar o app web e colar os valores reais em firebase-config.js (o arquivo hoje só tem placeholders "COLE_AQUI_..."). Enquanto a configuração não for colada, o painel de login avisa que a autenticação ainda não foi configurada, em vez de quebrar com erro técnico.
+- Regras do Firestore (colar em Firestore Database > Regras): só o próprio usuário lê e escreve o próprio documento:
+  rules_version = '2';
+  service cloud.firestore {
+    match /databases/{database}/documents {
+      match /rf_users/{userId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+- Arquivos antigos supabase-config.js e supabase/schema.sql ficaram órfãos no disco (não são mais carregados pelo app) e podem ser removidos depois que a migração for validada.
+- Atenção: o teste de login de ponta a ponta ainda não foi feito, pois depende da configuração real do Firebase, que só o Lucas pode criar e colar.
+
+CORREÇÕES APLICADAS EM 06/12/2026 (VERSÃO 3.7)
+- Redesign visual completo (identidade aprovada): fundo preto fosco #0A0A0A, dourado #C9A227/#D4AF37 para prestígio (logo, anel de progresso, insígnias), laranja vivo #FF6B1A para ação (botões principais, barras de progresso, desafio da semana) e verde-oliva #5A6B3F como cor secundária (ícones, links, cards de trilha). Títulos em caixa alta estilo stencil com fontes do sistema (sem download externo, para funcionar offline).
+- Tela de abertura (splash): imagem da capa aprovada (soldado de costas com a bandeira do Brasil como capa e luz dourada) em tela cheia por ~1,8s, com barra de carregamento dourada animada; não interfere no login obrigatório da 3.6 — após o splash, sem sessão aparece a tela de login.
+- Tela de login reestilizada no mesmo padrão (fundo com a arte épica, card escuro com borda dourada, botão Entrar laranja, links em oliva). A lógica de autenticação (sync.js) não foi alterada.
+- Telas reestilizadas: home (anel dourado, botão laranja Continuar Estudos), trilhas (card herói oliva, barra laranja), simulado, conquistas (insígnias douradas), ranking, perfil (patente e divisas), desafios, aula/quiz, jornada, TAF, confraria e plano diário.
+- Nenhum número de exemplo dos mockups foi fixado: progresso, aulas, pontos e patentes continuam calculados a partir dos dados reais do usuário.
+- Rodapé agora exibe "Versão 3.7" e o cache do service worker foi para v15 (inclui assets/splash.webp e assets/login-bg.webp).
+- Atenção: as imagens .webp são binárias e não passam pelo push de texto do conector GitHub; precisam de upload pelo navegador (mesma rota usada para os PNGs dos ícones) antes da publicação oficial.
+
+CONTEÚDO NOVO EM 06/12/2026 (VERSÃO 3.7 — BANCO DE QUESTÕES, EDITAIS E REDAÇÃO)
+- Banco de questões: 1.200 questões em 12 matérias (Língua Portuguesa, Direito Constitucional, Direito Administrativo, Direito Penal, Direito Processual Penal, Direito Penal Militar, Legislação Específica, Raciocínio Lógico, Matemática, Informática, Legislação de Trânsito e Atualidades e Conhecimentos Gerais), 100 por matéria. Cada questão exibe sua fonte de referência (banca — edital/concurso e ano) abaixo do enunciado e no feedback após a correção. Fontes originais em data/q-01..q-12.json; o app carrega o arquivo único questoes.js.
+- Central de editais: 25 editais (SP, RJ, MG, DF e federais; PM, CBM, PC, PF e PRF) com órgão, cargo, estado, força, status (aberto/previsto/encerrado), banca, ano, vagas, salário, link oficial, conteúdo programático expansível e tabela do TAF com metas. Dados em editais.js.
+- Temas de redação: 40 temas dissertativo-argumentativos no estilo das provas das bancas (FGV, Vunesp, Cebraspe, IBFC e IDECAN), com dica de abordagem e referência, filtráveis por força e estado. Dados em redacao.js.
+- Nota de honestidade: as questões são escritas no estilo das provas reais das bancas indicadas e a fonte exibida é uma referência de estilo e concurso — não são cópias literais garantidas de provas aplicadas. Vagas, salário e metas de TAF só aparecem quando verificados; quando não verificados, o app exibe "a confirmar no edital oficial". O usuário deve sempre conferir o edital oficial do órgão responsável.
+- O módulo de bancas mantém o banco demonstrativo autoral como fallback, usado apenas se o banco novo não carregar.
+- Service worker: questoes.js, editais.js e redacao.js entram no cache v15; supabase-config.js (órfão, não carregado pelo app) foi removido da lista de cache.
 
 CORREÇÕES APLICADAS EM 06/12/2026 (VERSÃO 3.6)
 - Login obrigatório: ao abrir o app, só aparece a tela de entrar ou criar conta; o conteúdo (cabeçalho e abas) fica escondido até haver sessão válida. Quem já entrou continua logado, pois a sessão fica salva no aparelho. O botão “Sair” volta a exibir a tela de login.

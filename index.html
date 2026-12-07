@@ -96,11 +96,11 @@ main{width:min(100% - 32px,1180px);max-width:1180px;margin:26px auto 54px;paddin
 .rf-principle{display:flex;align-items:center;gap:20px;margin-top:16px;padding:22px 24px}
 .rf-motivacao{display:flex;align-items:center;gap:18px;margin:0 0 16px;padding:20px 22px;border:1px solid #C9A227;border-radius:6px 24px 6px 24px;background:linear-gradient(110deg,#1a1607 0%,#100f0d 55%,#0A0A0A 100%);box-shadow:0 14px 35px #000a}
 .rf-motivacao-mark{color:#D4AF37;font-size:34px;line-height:1}
-.rf-motivacao-copy{flex:1}
+.rf-motivacao-copy{flex:1;min-width:0}
 .rf-motivacao-copy p{margin:8px 0 4px;color:#f5f2e8;font-size:clamp(17px,3.4vw,22px);font-weight:700;line-height:1.35}
 .rf-motivacao-copy small{color:#c6a45b;font-size:12px;letter-spacing:.4px}
 .rf-motivacao-side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
-.rf-motivacao-side small{color:#9ba8af;font-size:11px}
+.rf-motivacao-side small{max-width:170px;color:#9ba8af;font-size:11px;text-align:right}
 .rf-motivacao-side button{white-space:nowrap}
 .rf-principle-mark{color:#D4AF37;font-size:55px;font-family:Georgia,serif;line-height:.8}
 .rf-principle>div:nth-child(2){flex:1}
@@ -184,6 +184,9 @@ footer{padding:20px 10px;border-top:1px solid #2e2a22;color:#8f8a7a;text-align:c
  .panel{padding:15px}
  .subjects{grid-template-columns:repeat(2,minmax(0,1fr))}
  .tab>.panel:first-child>h2,.tab>.panel:first-child>h3{font-size:20px}
+ .rf-motivacao{flex-wrap:wrap;gap:10px 14px;padding:16px 18px}
+ .rf-motivacao-side{flex:1 1 100%;flex-direction:row;align-items:center;justify-content:space-between}
+ .rf-motivacao-side small{max-width:none;text-align:left}
 }
 @media(max-width:360px){.rf-brand-lockup .brand{font-size:20px}.rf-brand-lockup .brand-mark{width:50px;height:50px;flex-basis:50px}.rf-command h1{font-size:27px}.rf-launch-card{min-height:122px}}
 /* ===== RUMO À FARDA 3.7 — splash, login e identidade por seção ===== */
@@ -754,14 +757,14 @@ const subjects=[
 {name:"Inglês / Espanhol",icon:"🌐",lesson:"Estratégias de leitura",body:"<p>Em língua estrangeira, comece pelo contexto. Observe título, imagens, palavras semelhantes ao português e conectivos.</p><p>Não é necessário traduzir cada palavra. Identifique o assunto geral, procure palavras-chave e use o restante da frase para inferir o sentido.</p>"}
 ];
 const channels=[
-{channel:"Professor Noslen",query:"interpretação de texto"},
-{channel:"Professor Ferretto",query:"quatro operações matemática básica"},
-{channel:"Professor Paulo Jubilut",query:"célula biologia"},
-{channel:"Professor Boaro",query:"grandezas físicas unidades"},
-{channel:"Marcelão da Química",query:"matéria e átomo"},
-{channel:"Débora Aladim",query:"introdução ao estudo da História"},
-{channel:"YouTube Edu",query:"cartografia escala legenda orientação geografia"},
-{channel:"English in Brazil",query:"estratégias de leitura inglês"}
+{channel:"Professor Noslen",query:"interpretação de texto",video:"https://www.youtube.com/watch?v=XsN0e_xPyNI",videoTitle:"Compreensão e Interpretação de Texto – Revisão ENEM"},
+{channel:"Professor Ferretto",query:"quatro operações matemática básica",video:"https://www.youtube.com/watch?v=SgJpB78R7x0",videoTitle:"FRAÇÕES (Parte 2): Operações Básicas | Matemática Básica – Aula 5"},
+{channel:"Professor Paulo Jubilut",query:"célula biologia",video:"https://www.youtube.com/watch?v=PFJGmUr3CBs",videoTitle:"27 – Introdução à Citologia"},
+{channel:"Professor Boaro",query:"grandezas físicas unidades",video:"https://www.youtube.com/watch?v=FtLtDqE-VX0",videoTitle:"Notação Científica, Sistema Internacional (SI) e Ordem de Grandeza"},
+{channel:"Marcelão da Química",query:"matéria e átomo",video:"https://www.youtube.com/watch?v=FRtMMJuUMGY",videoTitle:"LEIS Ponderais e EVOLUÇÃO MODELOS ATÔMICOS | Aula 03 (Química I)"},
+{channel:"Débora Aladim",query:"introdução ao estudo da História",video:"https://www.youtube.com/watch?v=-8gzAYNfeXM",videoTitle:"TODA A HISTÓRIA DO MUNDO PARA O ENEM"},
+{channel:"Ricardo Marcílio",query:"cartografia escala legenda orientação geografia",video:"https://www.youtube.com/watch?v=kTuh98rQZeo",videoTitle:"CARTOGRAFIA (aula completa)"},
+{channel:"Distinct Motion Media",query:"estratégias de leitura inglês",video:"https://www.youtube.com/watch?v=RtcXr0_201A",videoTitle:"IELTS Reading – Skimming and Scanning"}
 ];
 function localDate(){const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 const week=[["SEG","Português","Interpretação de texto"],["TER","Matemática","Quatro operações"],["QUA","Biologia","A célula"],["QUI","Física","Grandezas e unidades"],["SEX","Química","Matéria e átomo"],["SÁB","Geografia","Cartografia"],["DOM","Revisão","5 questões da semana"]];
@@ -793,11 +796,9 @@ function openLesson(i){
   document.getElementById("lessonTitle").textContent=s.icon+" "+s.lesson;
   document.getElementById("lessonBody").innerHTML=s.body;
   document.getElementById("lessonChannel").textContent=
-    "Canal recomendado: "+c.channel+
-    ". Pesquise pelo conteúdo específico desta aula e confira se o vídeo corresponde ao tema estudado.";
-  const busca=s.lesson+" "+c.query+" "+c.channel+" aula completa";
+    "Vídeo recomendado: "+(c.videoTitle||c.channel)+" — "+c.channel+".";
   document.getElementById("youtubeLesson").href=
-    "https://www.youtube.com/results?search_query="+encodeURIComponent(busca);
+    c.video||("https://www.youtube.com/results?search_query="+encodeURIComponent(s.lesson+" "+c.query+" "+c.channel+" aula completa"));
   document.getElementById("lessonQuizPanel").classList.add("hidden");
   document.getElementById("lessonPanel").scrollIntoView({behavior:"smooth"});
 }

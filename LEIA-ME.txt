@@ -1,5 +1,9 @@
 RUMO À FARDA — VERSÃO 3.7 (REPOSITÓRIO DE PRODUÇÃO — GITHUB PAGES)
 
+VERSÃO 3.7.1 (HOTFIX 07/12/2026)
+- Corrige o botão "Minha conta": quando o usuário já estava logado, o toque abria o painel e ele fechava na mesma hora, parecendo que o botão não fazia nada. Agora o painel abre e fica aberto, mostrando a conta e os botões de sincronização.
+- Rodapé atualizado para VERSÃO 3.7.1 e cache do service worker atualizado (v16) para entregar a correção.
+
 Este é o repositório que serve o site publicado em https://ortsac21-ship.github.io/Rumo-a-Farda/.
 
 O QUE ESTÁ IMPLEMENTADO NESTA VERSÃO

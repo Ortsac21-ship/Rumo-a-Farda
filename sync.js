@@ -182,7 +182,7 @@ function panel() {
   };
   onAuthStateChanged(auth, () => setTimeout(refresh, 0));
   refresh();
-  btn.onclick = () => { wrap.style.display = 'flex'; refresh(); };
+  btn.onclick = () => { refresh(); wrap.style.display = 'flex'; };
 }
 function start() { panel(); }
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

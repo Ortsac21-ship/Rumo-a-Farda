@@ -213,6 +213,221 @@ body #rfAccountBtn{background:linear-gradient(135deg,#ff8c42,#e04e00)!important;
 #plano>.panel:first-child{border-top:2px solid #FF6B1A!important}
 @media(prefers-reduced-motion:reduce){#rfSplash:before{animation:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+/* ===== RUMO À FARDA 3.8 — reconstrução das telas (header, hero, anel, missão, desafio, ações, nav inferior, login épico) ===== */
+/* 1. HEADER — marca centralizada e ampliada, estrela dourada acima do nome */
+.rf-top{flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}
+.rf-brand-lockup{flex-direction:column;align-items:center;gap:6px;text-align:center}
+.rf-brand-lockup .brand-mark{width:92px;height:92px;flex-basis:92px}
+.rf-brand-star{display:block;color:var(--rf-gold2);font-size:30px;line-height:1;text-shadow:0 0 18px #d4af3766}
+.rf-brand-lockup .brand{font-size:clamp(34px,7vw,52px)}
+.rf-header-meta{justify-content:center}
+/* 2. HERO — saudação e lema do exemplo */
+.rf-hero-eyebrow{display:block;margin-bottom:12px;color:#D4AF37;font-family:var(--rf-stencil);font-size:clamp(15px,2.6vw,19px);font-weight:900;letter-spacing:2.5px;text-transform:uppercase}
+.rf-hero-sub{display:block;margin-top:12px;color:#8a9a5b;font-family:var(--rf-stencil);font-size:clamp(13px,2.4vw,17px);font-weight:900;letter-spacing:2.2px;text-transform:uppercase}
+/* 3. OVERVIEW — anel dourado com o % real + 3 cartões */
+.rf-ring-wrap{display:flex;justify-content:center;margin:6px 0 20px}
+.rf-ring{position:relative;width:212px;height:212px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;border:7px solid #C9A227;background:radial-gradient(circle at 50% 32%,#1c1a12 0%,#0d0d0d 70%);box-shadow:0 0 0 4px #0d0d0d,0 0 0 5px #d4af3744,0 0 44px #d4af3733,inset 0 0 34px #d4af3722;text-align:center}
+.rf-ring:before{content:"";position:absolute;inset:-16px;border:1px dashed #d4af3755;border-radius:50%}
+.rf-ring-label{color:#D4AF37;font-family:var(--rf-stencil);font-size:11px;font-weight:900;letter-spacing:2.4px;text-transform:uppercase}
+.rf-ring strong{display:block;margin:0;color:#f6e27a;font-family:var(--rf-stencil);font-size:56px;font-weight:900;line-height:1;letter-spacing:.02em;text-shadow:0 0 24px #d4af3755}
+.rf-ring-sub{color:#a39e8d;font-family:var(--rf-stencil);font-size:10px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+.rf-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+/* 4. MISSÃO — botão de ação laranja grande em largura total */
+.rf-mission-panel .rf-primary-action{min-height:56px;margin-top:18px;font-size:13px;letter-spacing:1.6px}
+/* 5. SEMANA — cartão laranja "Desafio da semana" com os dados reais */
+.rf-week-panel{background:linear-gradient(150deg,#ff8c42 0%,#e04e00 100%)!important;border-color:#ff8c42!important;box-shadow:0 13px 30px #0008,0 0 30px #ff6b1a33!important}
+.rf-week-panel .rf-kicker{color:#3d1c05}
+.rf-week-panel h3{color:#14090a}
+.rf-week-panel .rf-week-mark{color:#14090a}
+.rf-week-panel .task{border-color:#14090a2e}
+.rf-week-panel .task p,.rf-week-panel .task b{color:#14090a}
+.rf-week-panel .task small{color:#4a2408}
+.rf-week-panel .day{background:#14090a;color:#ff8c42;border-color:#14090a}
+.rf-week-panel .progress{background:#14090a59;border-color:#14090a40}
+.rf-week-panel .progress i{background:linear-gradient(90deg,#D4AF37,#f6e27a);box-shadow:0 0 14px #d4af3755}
+.rf-week-panel #weekText{color:#4a2408}
+.rf-week-note{margin:12px 0 0;color:#4a2408;font-size:12px;font-weight:700}
+/* 6. LAUNCH GRID — ícones em oliva, títulos claros */
+.rf-launch-card .rf-launch-icon{color:#8a9a5b}
+.rf-launch-card .rf-launch-arrow{color:#8a9a5b}
+.rf-launch-card b{color:#f3f1ea}
+/* 7. NAV SUPERIOR — barra compacta com rolagem horizontal; NAV INFERIOR — fixa */
+.nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.nav button{flex:0 0 auto;min-width:max-content;padding:9px 14px;white-space:nowrap}
+body{padding-bottom:88px}
+body #rfAccountBtn{bottom:88px!important}
+.rf-bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:9000;display:flex;background:linear-gradient(180deg,#141210,#0d0d0d);border-top:1px solid #C9A227;box-shadow:0 -10px 30px #000a;padding:0 4px calc(6px + env(safe-area-inset-bottom))}
+.rf-bottom-nav button{flex:1 1 0;min-width:0;min-height:60px;margin:0;padding:8px 2px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:transparent!important;border:0!important;border-radius:0;box-shadow:none!important;color:#8a9a5b;font-family:var(--rf-stencil);font-size:9px;font-weight:900;letter-spacing:1.2px;text-transform:uppercase}
+.rf-bottom-nav button:hover{transform:none;filter:brightness(1.2)}
+.rf-bottom-nav .rf-bottom-icon{font-size:20px;line-height:1;color:#D4AF37}
+.rf-bottom-nav button:first-child{color:#D4AF37}
+/* 8. LOGIN ÉPICO — título metálico, subtítulo, estrela no card, botão laranja total */
+body #rfAccountPanel{flex-direction:column!important;gap:16px;padding:24px 16px;overflow-y:auto}
+body #rfAccountPanel:before{content:"RUMO À FARDA";display:block;margin-top:auto;text-align:center;font-family:var(--rf-stencil);font-size:clamp(34px,9vw,48px);font-weight:900;letter-spacing:.06em;line-height:1.05;background:linear-gradient(180deg,#fdf6d8 0%,#e8c85a 38%,#a87b31 62%,#f6e27a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 3px 0 #000) drop-shadow(0 0 18px #d4af3766)}
+body #rfAccountPanel:after{content:"★ CENTRO DE PREPARAÇÃO ★";display:block;order:1;text-align:center;color:#D4AF37;font-family:var(--rf-stencil);font-size:13px;font-weight:900;letter-spacing:4px}
+body #rfAccountPanel .rf-card{order:2;margin-bottom:auto;text-align:center}
+body #rfAccountPanel .rf-card:before{content:"★";display:block;margin:2px 0 6px;color:#D4AF37;font-size:38px;line-height:1;text-shadow:0 0 22px #d4af3788}
+body #rfAccountPanel .rf-card p{text-align:center}
+body #rfAccountPanel input{border-color:#c9a22788!important;text-align:left!important}
+body #rfAccountPanel input:focus{border-color:#D4AF37!important}
+body #rfAccountPanel button:not(.rf-secondary){width:100%!important;min-height:52px;margin:8px 0 0!important;font-size:13px;letter-spacing:1.4px}
+body #rfAccountPanel button.rf-secondary{background:#1c2413!important;color:#a8b878!important;border:1px solid #5A6B3F!important}
+@media(max-width:650px){
+ .rf-top{align-items:center}
+ .rf-brand-lockup .brand-mark{width:72px;height:72px;flex-basis:72px}
+ .rf-brand-lockup .brand{font-size:clamp(28px,8.5vw,34px)}
+ .rf-brand-star{font-size:24px}
+ .rf-command-copy{text-align:center}
+ .rf-command-copy h1{margin-left:auto;margin-right:auto}
+ .rf-command-copy p{margin-left:auto;margin-right:auto}
+ .rf-command-tags{justify-content:center}
+ .rf-ring{width:190px;height:190px}
+ .rf-ring strong{font-size:48px}
+ .rf-stats{gap:8px}
+ .rf-stat{padding:11px}
+ .nav{display:flex;flex-wrap:nowrap;overflow-x:auto;margin:16px -2px 14px;padding:8px 2px 10px}
+ .nav button{width:auto;min-width:max-content;min-height:40px;padding:8px 12px;font-size:8px;letter-spacing:.55px}
+}
+/* ===== RUMO À FARDA 3.8 — implementador B: trilhas, aula, quiz, simulado, jornada, TAF, confraria, plano, perfil ===== */
+.rf-full-cta{width:100%;min-height:54px;margin-top:14px;font-size:13px;letter-spacing:1.4px}
+.rf-field-card{margin-top:12px;padding:14px;border:1px solid #33302a;border-radius:5px 14px 5px 14px;background:linear-gradient(145deg,#161616,#0d0d0d)}
+.rf-field-card label{margin-top:0;color:#D4AF37;font-family:var(--rf-stencil);font-size:11px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase}
+.rf-field-card input,.rf-field-card select,.rf-field-card textarea{border-color:#3a352c;background:#0d0d0d}
+.rf-field-card input:focus,.rf-field-card select:focus,.rf-field-card textarea:focus{border-color:#D4AF37}
+/* 1. TRILHAS — cartão-herói oliva de cantos recortados, abas, linhas de aula, banner do desafio */
+#estudar .rf-hero-olive{border-radius:0;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px))}
+.rf-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0}
+.rf-tabs button{min-height:46px;padding:10px 6px;border:1px solid #33302a;border-radius:4px 10px 4px 10px;background:linear-gradient(145deg,#1a1a1a,#0d0d0d);color:#d8d3c2;font-family:var(--rf-stencil);font-size:12px;font-weight:900;letter-spacing:1.4px;box-shadow:none;text-transform:uppercase}
+.rf-tabs button.rf-tab-active{border-color:#ff8c42;background:linear-gradient(135deg,#ff8c42,#e04e00);color:#14090a;box-shadow:0 7px 18px #0008,0 0 18px #ff6b1a33}
+#estudar .subjects{grid-template-columns:1fr}
+#estudar .tile{position:relative;min-height:74px;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;padding:14px 46px 14px 66px!important;text-align:left}
+#estudar .tile:before{content:"▶";position:absolute;left:14px;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:2px solid #8a9a5b;background:#1c2413;color:#8a9a5b;display:grid;place-items:center;font-size:14px;text-indent:2px}
+#estudar .tile:after{content:"›";position:absolute;right:16px;top:50%;transform:translateY(-50%);color:#D4AF37;font-size:26px;line-height:1}
+#estudar .tile b{font-family:var(--rf-stencil);font-size:15px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#f3f1ea}
+#estudar .tile small{color:#a39e8d;font-size:11px}
+.rf-week-banner{padding:0!important;overflow:hidden;border-color:#ff8c42!important}
+.rf-week-banner button{width:100%;min-height:86px;margin:0;padding:18px;border:0;border-radius:0;background:linear-gradient(135deg,#ff8c42,#e04e00);color:#14090a;display:flex;align-items:center;gap:14px;text-align:left;box-shadow:none}
+.rf-week-banner button:hover{transform:none;filter:brightness(1.08)}
+.rf-week-banner-star{flex:0 0 auto;font-size:34px;line-height:1;color:#14090a}
+.rf-week-banner button b{display:block;font-family:var(--rf-stencil);font-size:19px;font-weight:900;letter-spacing:1.2px}
+.rf-week-banner button small{display:block;margin-top:3px;color:#4a2408;font-size:12px;font-weight:700;letter-spacing:0;text-transform:none}
+.rf-week-banner-arrow{margin-left:auto;font-size:30px;line-height:1;color:#14090a}
+/* 2. AULA — cabeçalho em pílula, cartão de vídeo, resumo, CTA laranja */
+#lessonPanel .section-head{padding:12px 16px;border:1px solid #C9A227;border-radius:99px;background:#171512}
+#lessonPanel .section-head h3{margin:0;font-size:17px}
+#lessonPanel .section-head .pill{flex:0 0 auto}
+.rf-video-card{position:relative;display:block;min-height:180px;margin:16px 0;overflow:hidden;border:1px solid #C9A227;border-radius:5px 14px 5px 14px;background:linear-gradient(rgba(5,5,5,.25),rgba(5,5,5,.55)),url("assets/login-bg.webp") center/cover no-repeat #0d0d0d;text-decoration:none}
+.rf-video-card:hover{text-decoration:none;filter:brightness(1.1)}
+.rf-video-card:after{content:"▶";position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;border:2px solid #D4AF37;background:#0d0d0db3;color:#D4AF37;display:grid;place-items:center;font-size:26px;text-indent:4px;box-shadow:0 0 30px #d4af3755}
+.rf-video-card span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 12px;background:linear-gradient(transparent,#000d);color:#f3f1ea;font-size:13px;font-weight:800;text-align:center}
+.rf-lesson-summary{margin:16px 0;padding:18px;border:1px solid #C9A227;border-radius:5px 14px 5px 14px;background:#0d0d0d}
+.rf-lesson-summary h4{margin:0 0 10px;color:#D4AF37;font-family:var(--rf-stencil);font-size:15px;font-weight:900;letter-spacing:2px;text-transform:uppercase;text-align:center}
+.rf-lesson-summary h4:before{content:"▤ ";color:#8a9a5b}
+.rf-lesson-summary #lessonBody h4{text-align:left}
+/* 3. QUIZ — letras A–E via contadores CSS, pergunta em destaque, seleção com brilho dourado */
+.question{counter-reset:rf-opt}
+.question b{font-size:17px;font-weight:800;color:#fff}
+.option{position:relative;counter-increment:rf-opt;display:flex;align-items:center;gap:12px;padding:13px 14px 13px 16px}
+.option:before{content:counter(rf-opt,upper-alpha);flex:0 0 36px;width:36px;height:36px;border-radius:50%;border:2px solid #C9A227;background:#0d0d0d;color:#D4AF37;display:grid;place-items:center;font-family:var(--rf-stencil);font-size:16px;font-weight:900}
+.option input{position:absolute;opacity:0;pointer-events:none}
+.option:has(input:checked){border-color:#D4AF37;background:#2a230d;box-shadow:0 0 0 1px #D4AF37,0 0 22px #d4af3744}
+.option:has(input:checked):before{background:linear-gradient(135deg,#e8c85a,#a87b31);color:#0d0d0d;border-color:#f3dc99}
+.option:has(input:checked):after{content:"✓";margin-left:auto;flex:0 0 30px;width:30px;height:30px;border-radius:50%;border:2px solid #D4AF37;color:#D4AF37;display:grid;place-items:center;font-size:16px;font-weight:900}
+#lessonQuizPanel>button,#questoes .rf-simulado-panel>button,#cfoQuiz+button{width:100%;min-height:52px;margin-top:14px;font-size:13px;letter-spacing:1.4px}
+/* 4. SIMULADO — cartão-herói com alvo */
+.rf-simulado-hero{display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:26px;border:1px solid #C9A227;border-radius:6px 22px 6px 22px;background:linear-gradient(145deg,#171512,#0d0d0d);box-shadow:0 13px 30px #0008,0 0 30px #d4af3722}
+.rf-simulado-hero-icon{flex:0 0 84px;width:84px;height:84px;border-radius:50%;border:2px solid #D4AF37;color:#D4AF37;display:grid;place-items:center;font-size:44px;box-shadow:0 0 26px #d4af3733}
+.rf-simulado-hero-copy{flex:1 1 220px}
+.rf-simulado-hero-copy h3{margin:0 0 6px;color:#e8c85a;font-size:26px}
+.rf-simulado-hero-copy p{margin:0}
+.rf-simulado-hero button{flex:1 1 100%;min-height:54px;font-size:14px;letter-spacing:1.6px}
+/* 5. JORNADA — avatar com anel de louros, persona GUERREIRO, grade de insígnias, pódio */
+.rf-rank-panel{text-align:center}
+.rf-rank-avatar{position:relative;width:150px;height:150px;margin:16px auto 32px;border-radius:50%;border:3px solid #C9A227;outline:2px solid #d4af3766;outline-offset:7px;background:url("assets/login-bg.webp") center 18%/cover no-repeat #0d0d0d;box-shadow:0 0 40px #d4af3733}
+.rf-rank-avatar:before{content:"★";position:absolute;left:50%;top:-30px;transform:translateX(-50%);color:#D4AF37;font-size:22px;text-shadow:0 0 14px #d4af3788}
+.rf-rank-avatar:after{content:"★ ★ ★";position:absolute;left:50%;bottom:-28px;transform:translateX(-50%);color:#D4AF37;font-size:13px;letter-spacing:4px;white-space:nowrap;text-shadow:0 0 12px #d4af3788}
+.rf-rank-persona{display:block;color:#D4AF37;font-family:var(--rf-stencil);font-size:clamp(30px,6vw,40px);font-weight:900;letter-spacing:.08em;line-height:1;text-transform:uppercase;text-shadow:0 0 24px #d4af3755}
+.rf-rank-head{justify-content:center;text-align:center}
+#rankTitle{font-size:clamp(24px,4vw,30px)}
+.rf-rank-panel .progress{height:12px;margin:18px 0 8px}
+#rankProgress{color:#D4AF37;font-weight:800}
+.rf-badges-title{margin:26px 0 12px;color:#D4AF37;font-family:var(--rf-stencil);font-size:15px;font-weight:900;letter-spacing:2.4px;text-transform:uppercase}
+.rf-badges-title:before,.rf-badges-title:after{content:"—";margin:0 10px;color:#8a6d1f}
+#badgesList{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-top:4px}
+#jornada #badgesList .task{flex-direction:column;align-items:center;gap:6px;padding:16px 10px;border:1px solid #C9A227;border-radius:5px 14px 5px 14px;background:linear-gradient(160deg,#1c1a12,#0d0d0d);text-align:center;box-shadow:0 8px 20px #0008}
+#badgesList .task>div:first-child{font-size:32px;line-height:1}
+#badgesList .task b{color:#e8c85a;font-size:12px;letter-spacing:.4px}
+#badgesList .task small{color:#a39e8d;font-size:11px}
+#badgesList>p{grid-column:1/-1}
+.rf-podium-note{margin-top:22px;padding:16px;border:1px dashed #C9A227;border-radius:5px 14px 5px 14px;background:#171512;text-align:center}
+.rf-podium-note h4{margin:0 0 8px;color:#D4AF37;font-family:var(--rf-stencil);font-size:15px;font-weight:900;letter-spacing:2.2px;text-transform:uppercase}
+.rf-podium-note p{margin:0;color:#d8d3c2;font-size:13px}
+/* 6. GUERREIRO — caminho dourado com nós-escudo */
+#guerreiro .task{position:relative;padding:16px 0 16px 66px;border-left:0}
+#guerreiro .task:before{content:"";position:absolute;left:22px;top:0;bottom:0;width:2px;background:linear-gradient(180deg,#8a6d1f,#D4AF37,#8a6d1f);box-shadow:0 0 10px #d4af3744}
+#guerreiro .task:first-of-type:before{top:36px}
+#guerreiro .task:last-of-type:before{bottom:auto;height:36px}
+#guerreiro .task .day{position:absolute;left:0;top:14px;min-width:46px;width:46px;height:46px;padding:0;border:2px solid #D4AF37;border-radius:50% 50% 50% 6px;background:radial-gradient(circle at 50% 30%,#2a230d,#0d0d0d);color:#D4AF37;display:grid;place-items:center;font-size:12px;box-shadow:0 0 16px #d4af3744;z-index:1}
+#guerreiro .task b{color:#f3f1ea;font-size:15px;letter-spacing:.02em}
+#guerreiro .rf-warrior-goal .day{border-color:#f6e27a;color:#f6e27a;background:radial-gradient(circle at 50% 30%,#3a2f10,#0d0d0d);font-size:18px}
+#guerreiro .rf-warrior-path>button{margin-top:18px}
+/* 7. TAF — mostradores circulares, grade de controles, recordes */
+.rf-taf-mark{color:#D4AF37;text-shadow:0 0 16px #d4af3766}
+#taf .rf-taf-clocks{grid-template-columns:repeat(2,minmax(0,1fr));justify-items:center;gap:14px}
+#taf .rf-taf-clocks .stat{width:150px;height:150px;padding:10px;border:2px solid #C9A227;border-radius:50%;background:radial-gradient(circle at 50% 32%,#1c1a12,#0d0d0d 72%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;box-shadow:0 0 0 4px #0d0d0d,0 0 0 5px #d4af3744,0 0 30px #d4af3733;text-align:center}
+#taf .rf-taf-clocks .stat strong{margin:0;font-size:32px}
+#taf .rf-taf-clocks .stat span{color:#a39e8d;font-size:10px;letter-spacing:1.6px;text-transform:uppercase}
+.rf-taf-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.rf-taf-controls button{min-height:46px}
+.rf-taf-controls button.gold{grid-column:1/-1}
+.rf-taf-records-title{margin:24px 0 10px;color:#D4AF37;font-family:var(--rf-stencil);font-size:15px;font-weight:900;letter-spacing:2.2px;text-transform:uppercase;text-align:center}
+.rf-taf-records-title:before{content:"★ ";color:#8a6d1f}
+#tafHistory:has(p){background:transparent;border-color:transparent;padding:0}
+#tafHistory p{padding:13px 14px;border:1px solid #C9A227;border-radius:5px 14px 5px 14px;background:linear-gradient(145deg,#161616,#0d0d0d);color:#e8e4d6}
+#tafHistory p b{color:#e8c85a}
+#tafHistory p div{color:#a39e8d;font-size:12px}
+/* 8. CONFRARIA — compositor, feed da tropa, posts */
+.rf-confraria-sub{color:#D4AF37;font-family:var(--rf-stencil);font-size:15px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase;text-align:center}
+.rf-composer{display:flex;gap:14px;padding:16px;border:1px solid #5A6B3F;border-radius:5px 14px 5px 14px;background:linear-gradient(145deg,#232b18,#161616 65%,#0d0d0d)}
+.rf-composer-avatar{flex:0 0 56px;width:56px;height:56px;border-radius:50%;border:2px solid #C9A227;outline:1px solid #d4af3755;outline-offset:3px;background:url("assets/login-bg.webp") center 18%/cover no-repeat #0d0d0d}
+.rf-composer-main{flex:1;min-width:0}
+.rf-composer-main label{margin-top:0}
+.rf-composer-main textarea{min-height:74px;margin-bottom:10px}
+.rf-composer-row{display:flex;align-items:flex-end;gap:10px}
+.rf-composer-row label{flex:1;margin:0;color:#a39e8d;font-size:10px}
+.rf-composer-row select{margin-top:4px}
+.rf-composer-row button{flex:0 0 auto;min-height:46px}
+.rf-feed-title{margin:24px 0 12px;color:#D4AF37;font-family:var(--rf-stencil);font-size:15px;font-weight:900;letter-spacing:2px;text-transform:uppercase}
+#communityFeed .feedback{padding:16px;border:1px solid #C9A227;border-radius:5px 14px 5px 14px;background:linear-gradient(145deg,#161616,#0d0d0d)}
+#communityFeed .feedback small{color:#a39e8d;font-size:11px;letter-spacing:.4px}
+#communityFeed .feedback p{margin:10px 0;color:#f3f1ea}
+#communityFeed .feedback button{margin-top:4px;min-height:34px;padding:6px 12px;font-size:9px;background:transparent;border-color:#3a352c;color:#a39e8d;box-shadow:none}
+.rf-privacy-block{margin-top:18px;padding-top:14px;border-top:1px solid #2e2a22}
+/* 9. PLANO — campos em cartões, Missão de Hoje com check dourado */
+#plano .grid>div,#carreira .grid>div{padding:14px;border:1px solid #33302a;border-radius:5px 14px 5px 14px;background:linear-gradient(145deg,#161616,#0d0d0d)}
+#plano .grid>div label,#carreira .grid>div label{margin-top:0;color:#D4AF37;font-family:var(--rf-stencil);font-size:11px;font-weight:900;letter-spacing:1.6px;text-transform:uppercase}
+#plano .grid>div input,#plano .grid>div select,#carreira .grid>div input,#carreira .grid>div select{border-color:#3a352c;background:#0d0d0d}
+#plano .rf-plan-form .rf-field-card{margin-top:12px}
+#daysPicker label{margin:0}
+#personalPlanOutput .task{position:relative;padding-right:54px;border-left:3px solid #D4AF37}
+#personalPlanOutput .task:after{content:"✓";position:absolute;right:10px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:2px solid #D4AF37;border-radius:50%;color:#D4AF37;display:grid;place-items:center;font-size:17px;font-weight:900}
+#personalPlanOutput .feedback{border-color:#C9A227;background:#1c1708}
+/* 10. PERFIL — feedback dourado */
+#careerSaved{border-color:#C9A227;background:#1c1708;color:#e8c85a}
+/* 11. Conteúdo gerado — borda esquerda dourada nas listas das seções reconstruídas */
+#estudar .task,#jornada .task,#taf .task,#confraria .task,#plano .task,#carreira .task,#questoes .task,#registro .task{border-left:3px solid #d4af3744}
+@media(max-width:650px){
+ #taf .rf-taf-clocks .stat{width:132px;height:132px}
+ #taf .rf-taf-clocks .stat strong{font-size:27px}
+ #estudar .tile{padding:12px 40px 12px 58px!important}
+ #estudar .tile:before{width:32px;height:32px;font-size:12px}
+ .rf-composer{flex-direction:column}
+ .rf-composer-avatar{align-self:center}
+ .rf-composer-row{flex-direction:column;align-items:stretch}
+ .rf-composer-row button{width:100%}
+ #badgesList{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rf-simulado-hero{padding:20px}
+}
 
 </style>
 </head>
@@ -221,23 +436,23 @@ body #rfAccountBtn{background:linear-gradient(135deg,#ff8c42,#e04e00)!important;
 <script>(function(){var s=document.getElementById('rfSplash');if(!s)return;var done=false;function hide(){if(done)return;done=true;s.classList.add('rf-splash-hide');setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s)},700)}if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){hide();return}setTimeout(hide,1800);s.addEventListener('click',hide)})();</script>
 <header class="rf-header">
  <div class="top rf-top">
-  <div class="rf-brand-lockup"><img class="brand-mark" src="icon.svg" alt="Símbolo Rumo à Farda"><div><div class="eyebrow">CENTRO DE PREPARAÇÃO • BRASIL</div><div class="brand">RUMO <span>À</span> FARDA</div><div class="sub">DISCIPLINA • FOCO • CONQUISTA</div></div></div>
+  <div class="rf-brand-lockup"><img class="brand-mark" src="icon.svg" alt="Símbolo Rumo à Farda"><div><span class="rf-brand-star" aria-hidden="true">★</span><div class="eyebrow">CENTRO DE PREPARAÇÃO • BRASIL</div><div class="brand">RUMO <span>À</span> FARDA</div><div class="sub">DISCIPLINA • FOCO • CONQUISTA</div></div></div>
   <div class="rf-header-meta"><span class="rf-live-dot"></span> PLATAFORMA GRATUITA <span class="rf-meta-divider">|</span> MISSÃO EM ANDAMENTO</div>
  </div>
  <div class="rf-header-rule"><i></i><i></i><i></i></div>
 </header>
 <main>
 <section class="rf-command">
- <div class="rf-command-copy"><div class="rf-kicker"><span></span> SEU CENTRO DE COMANDO</div><h1 id="hello">Sua missão começa aqui.</h1><p>Constância constrói preparo. Um passo por dia aproxima você da farda.</p><div class="rf-command-tags"><span>PLANO INDIVIDUAL</span><span>ACESSO GRATUITO</span><span>FOCO NO EDITAL</span></div></div>
+ <div class="rf-command-copy"><div class="rf-kicker"><span></span> SEU CENTRO DE COMANDO</div><span class="rf-hero-eyebrow">Bem-vindo(a), guerreiro(a)!</span><h1 id="hello">Sua missão começa aqui.</h1><span class="rf-hero-sub">Disciplina hoje • Conquista amanhã!</span><p>Constância constrói preparo. Um passo por dia aproxima você da farda.</p><div class="rf-command-tags"><span>PLANO INDIVIDUAL</span><span>ACESSO GRATUITO</span><span>FOCO NO EDITAL</span></div></div>
  <div class="rf-command-emblem" aria-hidden="true"><img src="insignia-brasil.svg" alt=""></div>
  <div class="rf-command-index"><span>RF</span><small>PREPARAÇÃO<br>CONTÍNUA</small></div>
 </section>
 <section class="rf-overview">
  <div class="rf-section-label"><span>01</span><div><b>PAINEL DE DESEMPENHO</b><small>Seu progresso, missão após missão</small></div><i></i></div>
+ <div class="rf-ring-wrap"><div class="rf-ring"><span class="rf-ring-label">Seu progresso</span><strong id="done">0%</strong><span class="rf-ring-sub">Evolução semanal</span></div></div>
  <div class="grid rf-stats">
   <div class="stat rf-stat"><div class="rf-stat-top"><span>CONSISTÊNCIA</span><span class="rf-stat-icon">◷</span></div><strong id="days">0</strong><span>dias de estudo registrados</span></div>
   <div class="stat rf-stat"><div class="rf-stat-top"><span>TEMPO INVESTIDO</span><span class="rf-stat-icon">⌁</span></div><strong id="minutes">0</strong><span>minutos estudados</span></div>
-  <div class="stat rf-stat"><div class="rf-stat-top"><span>EVOLUÇÃO SEMANAL</span><span class="rf-stat-icon">↗</span></div><strong id="done">0%</strong><span>da primeira semana concluída</span></div>
   <div class="stat rf-stat"><div class="rf-stat-top"><span>APROVEITAMENTO</span><span class="rf-stat-icon">◎</span></div><strong id="accuracy">—</strong><span>nos exercícios e avaliações</span></div>
  </div>
 </section>
@@ -246,27 +461,29 @@ body #rfAccountBtn{background:linear-gradient(135deg,#ff8c42,#e04e00)!important;
 </div>
 <section id="inicio" class="tab rf-dashboard">
  <div class="rf-dashboard-grid">
-  <div class="panel rf-mission-panel"><div class="rf-card-heading"><div><span class="rf-kicker">02 / ORDEM DO DIA</span><h3>Missão de hoje</h3></div><span class="pill" id="missionPill">15–20 MIN</span></div><div id="todayTask"></div><button class="rf-primary-action" onclick="startToday()">INICIAR MISSÃO <span>→</span></button></div>
-  <div class="panel rf-week-panel"><div class="rf-card-heading"><div><span class="rf-kicker">03 / REGULARIDADE</span><h3>Primeira semana</h3></div><span class="rf-week-mark">07</span></div><div id="weekList"></div><div class="progress"><i id="weekBar"></i></div><small class="muted" id="weekText">0 de 7 dias concluídos</small></div>
+  <div class="panel rf-mission-panel"><div class="rf-card-heading"><div><span class="rf-kicker">02 / ORDEM DO DIA</span><h3>Missão de hoje</h3></div><span class="pill" id="missionPill">15–20 MIN</span></div><div id="todayTask"></div><button class="rf-primary-action" onclick="startToday()">COMEÇAR PRÓXIMA MISSÃO <span>→</span></button></div>
+  <div class="panel rf-week-panel"><div class="rf-card-heading"><div><span class="rf-kicker">03 / REGULARIDADE</span><h3>Desafio da semana</h3></div><span class="rf-week-mark">07</span></div><div id="weekList"></div><div class="progress"><i id="weekBar"></i></div><small class="muted" id="weekText">0 de 7 dias concluídos</small><p class="rf-week-note">Complete sua semana e avance de patente.</p></div>
  </div>
  <div class="rf-launch-section">
   <div class="rf-section-label"><span>04</span><div><b>ACESSO OPERACIONAL</b><small>Entre direto na próxima etapa da sua preparação</small></div><i></i></div>
   <div class="rf-launch-grid">
-   <button class="rf-launch-card" onclick="go('estudar')"><span class="rf-launch-icon">▤</span><b>BASE DE ESTUDOS</b><small>Aulas e disciplinas</small><span class="rf-launch-arrow">↗</span></button>
-   <button class="rf-launch-card" onclick="go('questoes')"><span class="rf-launch-icon">◎</span><b>CENTRO DE QUESTÕES</b><small>Treino e desempenho</small><span class="rf-launch-arrow">↗</span></button>
-   <button class="rf-launch-card" onclick="go('editais')"><span class="rf-launch-icon">⌑</span><b>INTELIGÊNCIA DE EDITAIS</b><small>Fontes oficiais e seleções</small><span class="rf-launch-arrow">↗</span></button>
-   <button class="rf-launch-card" onclick="go('taf')"><span class="rf-launch-icon">⚑</span><b>PREPARAÇÃO TAF</b><small>Condicionamento e registros</small><span class="rf-launch-arrow">↗</span></button>
+   <button class="rf-launch-card" onclick="go('estudar')"><span class="rf-launch-icon">▤</span><b>TRILHAS DE ESTUDO</b><small>Trilhas e aulas</small><span class="rf-launch-arrow">↗</span></button>
+   <button class="rf-launch-card" onclick="go('questoes')"><span class="rf-launch-icon">◎</span><b>SIMULADOS</b><small>Simulados e questões</small><span class="rf-launch-arrow">↗</span></button>
+   <button class="rf-launch-card" onclick="go('jornada')"><span class="rf-launch-icon">⌑</span><b>DESAFIOS</b><small>Patentes e insígnias</small><span class="rf-launch-arrow">↗</span></button>
+   <button class="rf-launch-card" onclick="go('carreira')"><span class="rf-launch-icon">⚑</span><b>MEU PERFIL</b><small>Perfil e carreira</small><span class="rf-launch-arrow">↗</span></button>
   </div>
  </div>
  <div class="panel rf-principle"><div class="rf-principle-mark">“</div><div><span class="rf-kicker">DIRETRIZ DO GUERREIRO</span><h3>Disciplina antes da intensidade.</h3><p class="muted">Faça o possível hoje, sem transformar o estudo em peso. Se perder um dia, retome no seguinte. A evolução é construída na constância.</p></div><div class="rf-principle-seal">HONRA<br><b>&</b><br>DISCIPLINA</div></div>
 </section>
 <section id="estudar" class="tab hidden">
  <div class="panel"><div class="section-head"><h3>Centro de estudos</h3><span class="pill">Aprender • praticar • registrar</span></div><button class="secondary" onclick="go(&quot;questoes&quot;)">Abrir centro de questões</button> <button class="secondary" onclick="go(&quot;registro&quot;)">Abrir meu diário</button></div>
- <div class="panel rf-hero-olive"><h3>Biblioteca de estudos</h3><p class="muted">Selecione uma matéria para abrir a primeira aula. Cada aula introdutória agora possui avaliação específica de 10 questões com correção comentada.</p><div class="subjects" id="subjectGrid"></div></div>
- <div class="panel hidden" id="lessonPanel"><div class="section-head"><h3 id="lessonTitle"></h3><span class="pill">Aula inicial</span></div><div id="lessonBody"></div><p class="muted" id="lessonChannel"></p><a id="youtubeLesson" class="btn" href="#" target="_blank" rel="noopener">▶ Assistir aula gratuita no YouTube</a> <button class="gold" onclick="startLessonQuiz()">Fazer avaliação da aula (10 questões)</button> <button class="secondary" onclick="go('registro')">Registrar esta sessão</button></div>
+ <div class="panel rf-hero-olive"><h3>Biblioteca de estudos</h3><p class="muted">Selecione uma matéria para abrir a primeira aula. Cada aula introdutória agora possui avaliação específica de 10 questões com correção comentada.</p><div class="rf-tabs"><button class="rf-tab-active" type="button">AULAS</button><button type="button" onclick="go('questoes')">SIMULADOS</button><button type="button" onclick="go('cfo')">MATERIAL</button></div><div class="subjects" id="subjectGrid"></div></div>
+ <div class="panel hidden rf-lesson-panel" id="lessonPanel"><div class="section-head"><h3 id="lessonTitle"></h3><span class="pill">Aula inicial</span></div><a id="youtubeLesson" class="rf-video-card" href="#" target="_blank" rel="noopener"><span>Assistir aula gratuita no YouTube</span></a><div class="rf-lesson-summary"><h4>RESUMO DA AULA</h4><div id="lessonBody"></div></div><p class="muted" id="lessonChannel"></p><button class="rf-full-cta" onclick="startLessonQuiz()">Fazer o Quiz da Aula</button> <button class="secondary" onclick="go('registro')">Registrar esta sessão</button></div>
 <div class="panel hidden" id="lessonQuizPanel"><h3 id="lessonQuizTitle">Avaliação da aula</h3><p class="muted">Questões específicas do assunto selecionado. Ao concluir, você recebe orientação para revisar ou avançar.</p><div id="lessonQuiz"></div><button onclick="gradeLessonQuiz()">Finalizar avaliação</button><div id="lessonQuizResult"></div></div>
+ <div class="panel rf-week-banner"><button type="button" onclick="go('inicio')"><span class="rf-week-banner-star" aria-hidden="true">★</span><span><b>DESAFIO DA SEMANA</b><small>Complete sua semana e avance de patente</small></span><span class="rf-week-banner-arrow" aria-hidden="true">›</span></button></div>
 </section>
 <section id="questoes" class="tab hidden">
+ <div class="panel rf-simulado-hero"><div class="rf-simulado-hero-icon" aria-hidden="true">◎</div><div class="rf-simulado-hero-copy"><h3>Simulado Geral</h3><p class="muted">Simulado completo para testar sua preparação.</p></div><button type="button" onclick="document.getElementById('quiz').scrollIntoView({behavior:'smooth'})">INICIAR SIMULADO <span aria-hidden="true">→</span></button></div>
  <div class="panel rf-simulado-panel"><h3>Treino rápido</h3><p class="muted">Responda sem consultar o material. Ao finalizar, veja a correção.</p><div id="quiz"></div><button onclick="gradeQuiz()">Corrigir respostas</button><div id="quizResult"></div></div>
 </section>
 <section id="registro" class="tab hidden">
@@ -282,26 +499,26 @@ body #rfAccountBtn{background:linear-gradient(135deg,#ff8c42,#e04e00)!important;
  <div class="panel"><h3>Histórico</h3><div id="history"></div></div>
 </section>
 <section id="plano" class="tab hidden">
- <div class="panel">
+ <div class="panel rf-plan-form">
   <div class="section-head"><h2>Plano inteligente de estudos</h2><span class="pill">Individualizado</span></div>
   <p class="muted">O plano combina seu objetivo, o edital informado, suas dificuldades e o tempo disponível. Sem edital cadastrado, o resultado será identificado como provisório.</p>
   <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px">
    <div><label>Minutos por sessão</label><input id="dailyMinutes" type="number" min="5" max="300" value="30"></div>
    <div><label>Horário preferido</label><input id="studyTime" type="time" value="19:00"></div>
   </div>
-  <label>Dias disponíveis</label><div class="grid" id="daysPicker">
+  <div class="rf-field-card"><label>Dias disponíveis</label><div class="grid" id="daysPicker">
    <label><input type="checkbox" value="1" checked> Segunda</label><label><input type="checkbox" value="2" checked> Terça</label><label><input type="checkbox" value="3" checked> Quarta</label><label><input type="checkbox" value="4" checked> Quinta</label><label><input type="checkbox" value="5" checked> Sexta</label><label><input type="checkbox" value="6"> Sábado</label><label><input type="checkbox" value="0"> Domingo</label>
-  </div>
-  <button onclick="saveStudyPlan()">Salvar disponibilidade</button> <button class="secondary" onclick="generatePersonalPlan()">Gerar meu plano individual</button>
+  </div></div>
+  <button class="secondary" onclick="saveStudyPlan()">Salvar disponibilidade</button> <button class="rf-full-cta" onclick="generatePersonalPlan()">Gerar meu plano individual</button>
   <p id="reminderStatus" class="muted">Defina sua disponibilidade e gere o plano. Lembretes dependem do navegador e do app aberto.</p>
  </div>
- <div class="panel"><div class="section-head"><h3>Minha semana de preparação</h3><span class="pill" id="personalPlanStatus">Ainda não gerado</span></div><div id="personalPlanOutput"><p class="muted">Preencha seu perfil em Minha Preparação e gere seu primeiro plano.</p></div></div>
+ <div class="panel rf-plan-mission"><div class="section-head"><h3>Missão de Hoje</h3><span class="pill" id="personalPlanStatus">Ainda não gerado</span></div><div id="personalPlanOutput"><p class="muted">Preencha seu perfil em Minha Preparação e gere seu primeiro plano.</p></div><button class="rf-full-cta" onclick="go('estudar')">Começar próxima missão</button></div>
  <div class="panel"><h3>Backup dos seus dados</h3><p class="muted">Exporte seu progresso para guardar uma cópia ou transferir para outro aparelho.</p><button class="secondary" onclick="exportData()">Exportar meus dados</button><label>Importar backup JSON</label><input type="file" id="importFile" accept="application/json"><button class="secondary" onclick="importData()">Importar backup</button><div id="backupMsg"></div></div>
 </section>
 
 <section id="jornada" class="tab hidden">
  <div class="panel"><button class="secondary" onclick="go(&quot;guerreiro&quot;)">Abrir passo a passo da jornada</button></div>
- <div class="panel rf-rank-panel"><h3>Minha patente e insígnias</h3><div class="section-head"><div><span class="pill" id="rankName">Recruta</span><h2 id="rankTitle">Recruta</h2><p class="muted" id="rankDescription">Sua jornada começa agora.</p></div><div style="font-size:42px">🎖️</div></div><div class="progress"><i id="rankBar"></i></div><p class="muted" id="rankProgress">0 pontos de evolução</p><div id="badgesList"></div></div>
+ <div class="panel rf-rank-panel"><h3>Minha patente e insígnias</h3><div class="rf-rank-avatar" aria-hidden="true"></div><span class="rf-rank-persona">GUERREIRO</span><div class="section-head rf-rank-head"><div><span class="pill" id="rankName">Recruta</span><h2 id="rankTitle">Recruta</h2><p class="muted" id="rankDescription">Sua jornada começa agora.</p></div></div><div class="progress"><i id="rankBar"></i></div><p class="muted" id="rankProgress">0 pontos de evolução</p><h4 class="rf-badges-title">MINHAS INSÍGNIAS</h4><div id="badgesList"></div><div class="rf-podium-note"><h4>SEU LUGAR NA TROPA</h4><p>O ranking entre guerreiros ainda não está ativo — o app guarda seu progresso só neste aparelho.</p></div></div>
 <div class="panel"><h3>Contas e sincronização</h3><p class="muted">O acesso ao app exige conta: ao abrir, entre ou crie sua conta na tela de login — sem conta não dá para usar o conteúdo. Quem já entrou continua logado neste aparelho. Você escolhe quando enviar seu progresso deste aparelho para a nuvem ou baixar o progresso da nuvem — nada é sobrescrito automaticamente. Seus dados ficam privados: só você acessa seu progresso.</p><span class="pill">Conta obrigatória • Firebase</span></div>
  <div class="panel"><h3>Notificações com o aplicativo fechado</h3><p class="muted">O lembrete desta versão funciona com o aplicativo aberto. Para notificações push em segundo plano, é necessário conectar um serviço de push e configurar permissões. O aplicativo não promete alertas quando o navegador suspender a página.</p><span class="pill">Push pendente de configuração</span></div>
   <div class="panel"><h3>Preparação física — em desenvolvimento</h3><p class="muted">Futuramente: planos de TAF por carreira, estado, cargo e edital, com metas de corrida, força, resistência e acompanhamento. Os índices serão configurados conforme o edital oficial de cada seleção.</p><span class="pill">Próxima expansão</span></div>
@@ -323,10 +540,10 @@ body #rfAccountBtn{background:linear-gradient(135deg,#ff8c42,#e04e00)!important;
    <div><label>Cargo / carreira</label><input id="careerRole" placeholder="Ex.: Soldado, Oficial, Agente"></div>
    <div><label>Edital / ano (se conhecido)</label><input id="profileNotice" placeholder="Ex.: Edital 01/2026 ou ainda não publicado"></div>
   </div>
-  <label>Disciplinas e conteúdos do edital (cole aqui, um por linha)</label><textarea id="profileSyllabus" rows="5" placeholder="Língua Portuguesa&#10;Raciocínio lógico&#10;Direito Constitucional&#10;Legislação específica"></textarea>
-  <label>Matérias em que tenho mais dificuldade</label><textarea id="profileWeaknesses" rows="3" placeholder="Ex.: Matemática, interpretação de texto, legislação"></textarea>
-  <label>Matérias que já domino ou tenho facilidade</label><textarea id="profileStrengths" rows="2" placeholder="Ex.: Português, informática"></textarea>
-  <label>Experiência atual de preparação</label><select id="profileLevel"><option value="iniciante">Estou começando</option><option value="intermediario">Já estudo há algum tempo</option><option value="avancado">Já faço simulados e revisões</option></select>
+  <div class="rf-field-card"><label>Disciplinas e conteúdos do edital (cole aqui, um por linha)</label><textarea id="profileSyllabus" rows="5" placeholder="Língua Portuguesa&#10;Raciocínio lógico&#10;Direito Constitucional&#10;Legislação específica"></textarea></div>
+  <div class="rf-field-card"><label>Matérias em que tenho mais dificuldade</label><textarea id="profileWeaknesses" rows="3" placeholder="Ex.: Matemática, interpretação de texto, legislação"></textarea></div>
+  <div class="rf-field-card"><label>Matérias que já domino ou tenho facilidade</label><textarea id="profileStrengths" rows="2" placeholder="Ex.: Português, informática"></textarea></div>
+  <div class="rf-field-card"><label>Experiência atual de preparação</label><select id="profileLevel"><option value="iniciante">Estou começando</option><option value="intermediario">Já estudo há algum tempo</option><option value="avancado">Já faço simulados e revisões</option></select></div>
   <button onclick="savePersonalProfile()">Salvar meu perfil</button>
   <div id="careerSaved" class="feedback">Seu perfil ainda não foi configurado.</div>
  </div>
@@ -403,7 +620,7 @@ body #rfAccountBtn{background:linear-gradient(135deg,#ff8c42,#e04e00)!important;
  <div class="panel"><h3>Plano de aprofundamento</h3><p>Esta primeira entrega organiza o programa oficial e as etapas. Próxima camada de conteúdo: aulas completas por tópico, cada uma com vídeo/recurso específico, resumo, exemplos resolvidos e 10 questões autorais comentadas. Não vamos chamar um resumo de aula completa nem apresentar questões autorais como prova oficial.</p></div>
 </section>
 <section id="guerreiro" class="tab hidden">
- <div class="panel"><h2>Passo a Passo do Guerreiro</h2><p class="muted">A patente representa domínio de estudo, não posto militar real. A preparação física começa conforme os requisitos e a condição individual, sem esperar uma patente.</p>
+ <div class="panel rf-warrior-path"><h2>Passo a Passo do Guerreiro</h2><p class="muted">A patente representa domínio de estudo, não posto militar real. A preparação física começa conforme os requisitos e a condição individual, sem esperar uma patente.</p>
  <div class="task"><span class="day">R1</span><p><b>Recruta — Diagnóstico</b><br><small>Escolher carreira, localizar edital e identificar matérias e requisitos.</small></p></div>
  <div class="task"><span class="day">S1</span><p><b>Soldado — Fundamentos</b><br><small>Construir base teórica e rotina sustentável.</small></p></div>
  <div class="task"><span class="day">C1</span><p><b>Cabo — Consolidação</b><br><small>Questões por assunto, revisão e registro de erros.</small></p></div>
@@ -411,31 +628,41 @@ body #rfAccountBtn{background:linear-gradient(135deg,#ff8c42,#e04e00)!important;
  <div class="task"><span class="day">ST</span><p><b>Subtenente — Desempenho</b><br><small>Provas anteriores, simulados completos e acompanhamento de índices.</small></p></div>
  <div class="task"><span class="day">ASP</span><p><b>Aspirante / Tenente — Prontidão</b><br><small>Revisão estratégica e treino das etapas da seleção.</small></p></div>
  <div class="task"><span class="day">CAP+</span><p><b>Capitão em diante — Excelência</b><br><small>Manutenção, refinamento e preparação final.</small></p></div>
+ <div class="task rf-warrior-goal"><span class="day">★</span><p><b>A Aprovação</b><br><small>Meta final — desbloqueie com constância.</small></p></div>
+ <button class="secondary" onclick="go('jornada')">Ver minha patente e progresso</button>
  </div>
 </section>
 <section id="taf" class="tab hidden">
  <div class="panel"><div class="section-head"><h3>Preparação física</h3><span class="pill">TAF • trilhas específicas</span></div><button class="secondary" onclick="go(&quot;cfo&quot;)">Abrir trilha CFO CBMERJ</button></div>
- <div class="panel"><h2>Personal TAF</h2><p class="muted">Cronômetros e registros de treino. Os índices oficiais variam por carreira, edital, sexo/faixa etária quando aplicável e etapa; confirme sempre o documento da sua seleção.</p>
- <label>Exercício</label><select id="tafExercise"><option>Corrida</option><option>Flexão</option><option>Abdominal</option><option>Barra</option><option>Natação</option><option>Outro</option></select>
- <div class="grid"><div class="stat"><strong id="tafClock">00:00</strong><span>cronômetro</span></div><div class="stat"><strong id="restClock">00:00</strong><span>descanso</span></div></div>
- <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button onclick="tafStart()">Iniciar</button><button class="secondary" onclick="tafPause()">Pausar treino</button><button class="secondary" onclick="restPause()">Pausar descanso</button><button class="secondary" onclick="tafReset()">Zerar</button><button class="gold" onclick="restStart()">Iniciar descanso</button></div>
- <label>Resultado / observações</label><input id="tafResult" placeholder="Ex.: 2.000 m em 12 min ou 25 repetições">
- <button class="secondary" onclick="tafSave()">Registrar treino</button><div id="tafHistory" class="feedback">Nenhum treino registrado neste aparelho.</div>
+ <div class="panel rf-taf-panel"><h2><span class="rf-taf-mark" aria-hidden="true">★</span> Personal TAF</h2><p class="muted">Cronômetros e registros de treino. Os índices oficiais variam por carreira, edital, sexo/faixa etária quando aplicável e etapa; confirme sempre o documento da sua seleção.</p>
+ <div class="rf-field-card"><label>Exercício</label><select id="tafExercise"><option>Corrida</option><option>Flexão</option><option>Abdominal</option><option>Barra</option><option>Natação</option><option>Outro</option></select></div>
+ <div class="grid rf-taf-clocks"><div class="stat"><strong id="tafClock">00:00</strong><span>cronômetro</span></div><div class="stat"><strong id="restClock">00:00</strong><span>descanso</span></div></div>
+ <div class="rf-taf-controls"><button onclick="tafStart()">Iniciar</button><button class="secondary" onclick="tafPause()">Pausar treino</button><button class="secondary" onclick="restPause()">Pausar descanso</button><button class="secondary" onclick="tafReset()">Zerar</button><button class="gold" onclick="restStart()">Iniciar descanso</button></div>
+ <div class="rf-field-card"><label>Resultado / observações</label><input id="tafResult" placeholder="Ex.: 2.000 m em 12 min ou 25 repetições"></div>
+ <button class="rf-full-cta" onclick="tafSave()">Registrar treino</button>
+ <h4 class="rf-taf-records-title">MEUS RECORDES</h4><div id="tafHistory" class="feedback">Nenhum treino registrado neste aparelho.</div>
  <p class="muted">Antes de iniciar treinamento intenso, especialmente após sedentarismo ou lesão, procure avaliação profissional. Vídeos e protocolos específicos serão vinculados somente após validação do edital.</p>
  </div>
 </section>
 <section id="confraria" class="tab hidden">
- <div class="panel"><h2>CONFRARIA</h2><p>Organize suas conquistas e rascunhos. A Confraria ainda funciona somente neste aparelho.</p>
- <label>Visibilidade do perfil (preferência local)</label><select id="profilePrivacy"><option value="private">Privado (padrão)</option><option value="public">Público (apenas preferência)</option></select><p class="muted" id="profilePrivacyStatus">Perfil privado neste aparelho.</p>
- <label>Visibilidade desta publicação</label><select id="postPrivacy"><option value="private">Somente eu</option><option value="followers">Seguidores aprovados</option><option value="public">Público</option></select>
- <label>Sua publicação (até 500 caracteres)</label><textarea id="communityPost" maxlength="500" placeholder="Conquista, dúvida ou dica de estudo..."></textarea>
- <button onclick="publishLocal()">Publicar neste aparelho</button><div id="communityFeed"></div>
+ <div class="panel rf-confraria-panel"><h2>CONFRARIA</h2><p class="rf-confraria-sub">A tropa que estuda junta, vence junta</p>
+ <div class="rf-composer"><div class="rf-composer-avatar" aria-hidden="true"></div><div class="rf-composer-main"><label>Sua publicação (até 500 caracteres)</label><textarea id="communityPost" maxlength="500" placeholder="Compartilhe sua vitória com a tropa..."></textarea><div class="rf-composer-row"><label>Visibilidade desta publicação<select id="postPrivacy"><option value="private">Somente eu</option><option value="followers">Seguidores aprovados</option><option value="public">Público</option></select></label><button class="gold" onclick="publishLocal()">Publicar</button></div></div></div>
+ <h3 class="rf-feed-title"><span aria-hidden="true">★</span> Feed da Tropa</h3>
+ <div id="communityFeed"></div>
  <p class="muted"><b>Importante:</b> esta edição inicial guarda publicações apenas neste navegador. Ela não é uma rede social conectada entre pessoas. Login, seguidores, bloqueio, denúncia e feed compartilhado exigem backend seguro e ainda precisam ser configurados antes de ativar a comunidade pública.</p>
+ <div class="rf-privacy-block"><label>Visibilidade do perfil (preferência local)</label><select id="profilePrivacy"><option value="private">Privado (padrão)</option><option value="public">Público (apenas preferência)</option></select><p class="muted" id="profilePrivacyStatus">Perfil privado neste aparelho.</p></div>
  </div>
  <div class="panel"><h3>Privacidade e proteção</h3><p>E-mail, telefone e dados cadastrais não devem ser exibidos em publicações. O padrão é perfil privado e publicação privada. A plataforma deve observar a LGPD. Seus dados ficam no seu aparelho e não são compartilhados.</p></div>
 </section>
-<footer>RUMO À FARDA • VERSÃO 3.7.1 • EDIÇÃO DEFINITIVA • PREPARAÇÃO GRATUITA • PROJETO INDEPENDENTE</footer>
+<footer>RUMO À FARDA • VERSÃO 3.8 • EDIÇÃO DEFINITIVA • PREPARAÇÃO GRATUITA • PROJETO INDEPENDENTE</footer>
 </main>
+<nav class="rf-bottom-nav" aria-label="Navegação principal">
+ <button type="button" onclick="go('inicio')"><span class="rf-bottom-icon" aria-hidden="true">⌂</span><span>INÍCIO</span></button>
+ <button type="button" onclick="go('estudar')"><span class="rf-bottom-icon" aria-hidden="true">▤</span><span>ESTUDOS</span></button>
+ <button type="button" onclick="go('questoes')"><span class="rf-bottom-icon" aria-hidden="true">◎</span><span>SIMULADOS</span></button>
+ <button type="button" onclick="go('jornada')"><span class="rf-bottom-icon" aria-hidden="true">★</span><span>CONQUISTAS</span></button>
+ <button type="button" onclick="go('carreira')"><span class="rf-bottom-icon" aria-hidden="true">⚑</span><span>PERFIL</span></button>
+</nav>
 <script>
 const subjects=[
 {name:"Português e Literatura",icon:"📘",lesson:"Interpretação de texto",body:"<p><b>Objetivo:</b> identificar a ideia central e as informações explícitas de um texto.</p><p><b>Como começar:</b> leia o texto inteiro uma vez. Depois, pergunte: sobre o que ele fala? Qual é a mensagem principal? Volte ao trecho que comprova sua resposta.</p><ul><li><b>Tema:</b> assunto geral.</li><li><b>Ideia central:</b> o que o autor afirma sobre o tema.</li><li><b>Inferência:</b> conclusão apoiada por pistas do texto, não por opinião pessoal.</li></ul><p><b>Prática:</b> ao ler uma notícia curta, resuma em uma frase e sublinhe a informação que sustenta seu resumo.</p>"},

@@ -1,3 +1,13 @@
+VERSÃO 3.8 — RECONSTRUÇÃO DAS TELAS (07/12/2026)
+- Cabeçalho redesenhado: marca centralizada e ampliada, com estrela dourada, no estilo do logo aprovado.
+- Boas-vindas refeita: saudação "Bem-vindo(a), guerreiro(a)!" e lema "Disciplina hoje • conquista amanhã!" no bloco inicial.
+- Painel de desempenho com anel dourado de progresso (valor real da evolução semanal) e três cartões: consistência, tempo investido e aproveitamento.
+- Missão de hoje com botão de ação laranja em largura total; a primeira semana virou o cartão laranja "Desafio da semana", com os dados reais da semana.
+- Acesso operacional com as quatro ações do exemplo: Trilhas de Estudo, Simulados, Desafios e Meu Perfil.
+- Nova barra de navegação inferior fixa (Início, Estudos, Simulados, Conquistas, Perfil); a barra superior de abas continua e foi compactada com rolagem horizontal.
+- Tela de login no padrão épico: título metálico dourado, estrela no card, botão Entrar laranja em largura total e botões secundários em oliva. A lógica de login não foi alterada.
+- Rodapé atualizado para VERSÃO 3.8 e cache do service worker atualizado (v17).
+
 RUMO À FARDA — VERSÃO 3.7 (REPOSITÓRIO DE PRODUÇÃO — GITHUB PAGES)
 
 VERSÃO 3.7.1 (HOTFIX 07/12/2026)

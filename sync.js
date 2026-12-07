@@ -6,10 +6,12 @@
    o painel de login avisa que a autenticação ainda não foi configurada.
    Sincronização: um documento por usuário na coleção "rf_users"
    (doc = uid), com o mesmo payload local de antes (chaves rumoFarda,
-   rf_bancas_v1 e rf_v3_*). O perfil (nome, foto, carreira, estado)
-   fica no mesmo documento, no campo "profile".
-   Versão 3.8: "Meu perfil" no painel da conta — nome, foto (Firebase
-   Storage em avatars/{uid}.jpg), carreira e estado, troca de e-mail
+   rf_bancas_v1 e rf_v3_*). O perfil (nome, carreira, estado)
+   fica no mesmo documento, no campo "profile". A foto fica salva
+   só neste aparelho (localStorage, chave rf_avatar_local) e não
+   vai para a nuvem nem para o documento do perfil.
+   Versão 3.8: "Meu perfil" no painel da conta — nome, foto (só
+   neste aparelho, sem nuvem), carreira e estado, troca de e-mail
    (com confirmação no novo endereço) e troca de senha. Trocas de
    e-mail e senha exigem confirmar a identidade (senha atual, ou
    login com Google de novo para quem entrou com Google). */
@@ -22,9 +24,6 @@ import {
   reauthenticateWithPopup, EmailAuthProvider
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
 import {
-  getStorage, ref as storageRef, uploadBytes, getDownloadURL
-} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-storage.js';
-import {
   getFirestore, doc, getDoc, setDoc, serverTimestamp
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
 
@@ -34,7 +33,7 @@ const ready = ['apiKey', 'authDomain', 'projectId', 'storageBucket', 'messagingS
   .every(k => !isPlaceholder(cfg[k]));
 const APP_URL = 'https://ortsac21-ship.github.io/Rumo-a-Farda/';
 const KEYS = () => Object.keys(localStorage).filter(k => k === 'rumoFarda' || k === 'rf_bancas_v1' || k.startsWith('rf_v3_'));
-let auth = null, db = null, storage = null, user = null, busy = false;
+let auth = null, db = null, user = null, busy = false;
 const el = (tag, attrs = {}, txt = '') => { const n = document.createElement(tag); Object.entries(attrs).forEach(([k, v]) => n.setAttribute(k, v)); if (txt) n.textContent = txt; return n };
 function addStyles() {
   const st = el('style'); st.textContent = `
@@ -93,7 +92,6 @@ function translateError(err) {
   if (code === 'auth/permission-denied' || /permission-denied|PERMISSION_DENIED/i.test(m)) return 'Sem permissão para acessar seus dados na nuvem. Confira as regras do Firestore.';
   if (code === 'auth/email-not-verified' || /email not verified/i.test(m)) return 'E-mail ainda não confirmado. Confira a caixa de entrada e a pasta de spam — ou toque em "Reenviar e-mail de confirmação".';
   if (/email not confirmed/i.test(m)) return 'E-mail ainda não confirmado. Confira a caixa de entrada e a pasta de spam — ou toque em "Reenviar e-mail de confirmação".';
-  if (code.startsWith('storage/')) return 'Não foi possível enviar a foto. Ative o Storage no console do Firebase (Build → Storage → Começar) e tente de novo.';
   return m || 'Erro de autenticação.';
 }
 /* Notificações push (OneSignal) — botão manual no painel "Minha conta".
@@ -141,10 +139,11 @@ async function requestPushNotifications() {
 }
 /* Meu perfil — nome, foto, dados, troca de e-mail e troca de senha.
    O perfil fica no documento do usuário (rf_users/{uid}), campo
-   "profile", sem tocar no "payload" do progresso. A foto vai para o
-   Firebase Storage (avatars/{uid}.jpg) e a URL fica no perfil do
-   Firebase Auth e no Firestore. Quem entrou com Google não tem senha:
-   a confirmação de identidade é feita com o login do Google de novo. */
+   "profile", sem tocar no "payload" do progresso. A foto fica salva
+   só neste aparelho (localStorage, chave rf_avatar_local) e não vai
+   para a nuvem: o Firebase Storage exige o plano Blaze (pago) desde
+   fevereiro de 2026. Quem entrou com Google não tem senha: a
+   confirmação de identidade é feita com o login do Google de novo. */
 async function loadProfile() {
   try {
     const snap = await getDoc(doc(db, 'rf_users', user.uid));
@@ -185,16 +184,23 @@ function downscaleImage(file, max) {
 async function changeAvatarFlow(file) {
   if (!file || !file.type.startsWith('image/')) { status('Escolha uma imagem (foto) para o perfil.'); return; }
   try {
-    status('Enviando foto…');
+    status('Salvando foto…');
     const blob = await downscaleImage(file, 512);
-    const r = storageRef(storage, 'avatars/' + user.uid + '.jpg');
-    await uploadBytes(r, blob, { contentType: 'image/jpeg' });
-    const url = await getDownloadURL(r);
-    await updateProfile(user, { photoURL: url });
-    await saveProfileData({ photoURL: url });
+    const dataUrl = await new Promise((resolve, reject) => {
+      const reader = new FileReader();
+      reader.onload = () => resolve(reader.result);
+      reader.onerror = () => reject(new Error('Não foi possível ler a imagem.'));
+      reader.readAsDataURL(blob);
+    });
+    try {
+      localStorage.setItem('rf_avatar_local', dataUrl);
+    } catch {
+      status('A foto ficou grande demais para salvar neste aparelho. Escolha uma foto menor.');
+      return;
+    }
     const img = document.querySelector('#rfAvatarImg');
-    if (img) img.src = url;
-    status('Foto atualizada.');
+    if (img) img.src = dataUrl;
+    status('Foto atualizada. Ela fica salva só neste aparelho.');
   } catch (e) { status(translateError(e)); }
 }
 async function saveProfileFlow(name, career, state) {
@@ -253,7 +259,6 @@ function panel() {
     const app = initializeApp(cfg);
     auth = getAuth(app);
     db = getFirestore(app);
-    storage = getStorage(app);
   } catch (e) {
     msg.textContent = 'Não foi possível iniciar a autenticação: ' + translateError(e);
     lock(); btn.onclick = () => { wrap.style.display = 'flex'; }; return;
@@ -340,7 +345,7 @@ function panel() {
     const prof = await loadProfile();
     const pTitle = el('h2', {}, 'Meu perfil'); pTitle.style.fontSize = '17px'; syncArea.append(pTitle);
     const avatarWrap = el('div'); avatarWrap.style.display = 'flex'; avatarWrap.style.alignItems = 'center'; avatarWrap.style.gap = '12px'; avatarWrap.style.margin = '8px 0';
-    const photoURL = user.photoURL || (prof && prof.photoURL) || '';
+    const photoURL = localStorage.getItem('rf_avatar_local') || user.photoURL || (prof && prof.photoURL) || '';
     if (photoURL) {
       const img = el('img', { id: 'rfAvatarImg', src: photoURL, alt: 'Foto de perfil' });
       img.style.cssText = 'width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #c6a45b';
@@ -356,7 +361,7 @@ function panel() {
     fileInput.onchange = () => { if (fileInput.files && fileInput.files[0]) changeAvatarFlow(fileInput.files[0]); };
     avatarWrap.append(photoBtn);
     syncArea.append(avatarWrap, fileInput);
-    syncArea.append(el('p', {}, 'A foto fica salva na sua conta e só você vê.'));
+    syncArea.append(el('p', {}, 'A foto fica salva só neste aparelho e só você vê.'));
     const nameInput = el('input', { type: 'text', placeholder: 'Seu nome', autocomplete: 'name' });
     nameInput.value = (prof && prof.displayName) || user.displayName || '';
     const careerInput = el('input', { type: 'text', placeholder: 'Carreira que você quer (ex.: Polícia Militar - SP)' });
